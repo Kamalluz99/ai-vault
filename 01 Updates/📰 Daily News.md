@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-28T19:03
+updated: 2026-11-28T21:11
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,9 @@ unread: true
 
 > [!note]- Science: NASA preps Sunday Cygnus XL cargo launch to ISS aboard SpaceX Falcon 9 (NASA)
 > NASA confirmed preparations are on track for a Northrop Grumman Cygnus XL spacecraft to launch Sunday, November 29, at 10:47 a.m. EST aboard a SpaceX Falcon 9 from Cape Canaveral Space Force Station. The mission will resupply the International Space Station with science experiments, crew supplies, and hardware. It is the latest in a series of commercial cargo flights sustaining ISS operations ahead of the station's planned retirement window. [Source](https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch)
+
+> [!note]- Nike NKE: $37.31 (Fri close, +1.66%) — markets closed Sat; unrealised loss ~$1,581 on 46 shares (Yahoo Finance)
+> Nike closed Friday's abbreviated Black Friday session at $37.31, up $0.61 (+1.66%) from Wednesday's close of $36.70, as retail sector sentiment held firm ahead of the holiday shopping weekend. US equity markets are closed on Saturday. The 46-share position (avg cost $71.69) carries an unrealised loss of approximately $1,581 (portfolio value ~$1,716 vs cost basis ~$3,298). Next major catalyst: Q2 FY2027 earnings December 17. [Source](https://finance.yahoo.com/quote/NKE)
 
 > **Evening update**
 
