@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-28T21:11
+updated: 2026-11-29T05:00
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,7 +60,30 @@ unread: true
 
 ## 2026-11
 
-### [[11-28-26 Sat]]
+### [[11-29-26 Sun]]
+
+> [!note]- AI: New York governor signs AI toy ban — first US state law restricting AI in children's products (NBC)
+> Governor Kathy Hochul signed legislation making New York the first US state to restrict AI features in toys marketed to minors, requiring parental consent and clear disclosure. The law takes effect in 2027 amid growing concerns about AI companions collecting children's data and influencing behaviour. [Source](https://www.nbcnews.com/artificial-intelligence)
+
+> [!note]- Tech: Jensen Huang reinstated as Nvidia CEO after Trump claims he intervened with the board (NBC News)
+> Jensen Huang has been reinstated as Nvidia's CEO following board-level uncertainty, with President Trump claiming credit for personally engaging with the board. The reinstatement cements Huang's return to full control at the world's most valuable AI chipmaker; Trump cited US AI chip dominance and national security in explaining his involvement. CBS's Sunday Morning is also running a feature on the China honey-trap allegation involving Huang. [Source](https://www.nbcnews.com/tech-media)
+
+> [!breaking]- Macro: OPEC+ meets amid Hormuz crisis; oil near $97 Brent; Dec Fed rate hike ~95% priced (Newsquawk)
+> OPEC+ holds its Sunday production meeting as Brent crude sits near $97 following last week's Strait of Hormuz tanker mine strikes. December Fed rate hike expectations stand at ~95% after October PCE printed 3.8%. Markets closed the week with the Dow at 50,774 and S&P 500 at 7,297 — their best weekly gain since October 2022, recovering from November's sell-off. [Source](https://www.newsquawk.com)
+
+> [!note]- World: Spain holds national elections today; Swiss referendum also polling simultaneously (Wikipedia)
+> Spain's Senate and Congress of Deputies are voting today in elections watched as a bellwether for the governing centre-left coalition's strength ahead of economic reform debates. Switzerland simultaneously holds a national referendum. Both results are expected tonight amid broader European debate over Russia policy, immigration, and EU fiscal rules. [Source](https://en.wikipedia.org/wiki/Portal:Current_events/November_2026)
+
+> [!note]- Malaysia/Singapore: Economy Minister Akmal says joint Johor-Singapore SEZ can unlock bigger investment deals (Head Topics)
+> Malaysia Economy Minister Akmal Nasir said both countries can win larger foreign investment deals by presenting unified pitches through the Johor-Singapore Special Economic Zone, calling it "the test of this partnership." The remarks come as both nations manage the Nvidia AI chipset export freeze and US tariff headwinds affecting their data-centre buildout plans. [Source](https://sg.headtopics.com/news/malaysia-singapore-can-win-bigger-deals-together-economy-90231236)
+
+> [!note]- Science: NASA Cygnus XL cargo mission launches to ISS today at 10:47 AM EST aboard SpaceX Falcon 9 (NASA)
+> Northrop Grumman's Cygnus XL spacecraft is scheduled to launch today at 10:47 AM EST from Cape Canaveral Space Force Station on a SpaceX Falcon 9, delivering science experiments, crew supplies, and hardware to the International Space Station. NASA confirmed preparations were on track as of Saturday; the mission continues the commercial cargo programme ahead of ISS's planned retirement window. [Source](https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch)
+
+> [!note]- Nike NKE: $37.32 (Fri close, +1.8%) — Sunday no trading; down 42% YTD; Berenberg slashes target to $27 (247WallSt)
+> Nike ended Friday's abbreviated session at $37.32, up ~1.8%, but remains down roughly 42% year-to-date, one of the worst large-cap performers of 2026. No trading today (Sunday). Berenberg cut its price target to $27 citing market share erosion and weak China demand. The 46-share position (avg cost $71.69) carries an unrealised loss of ~$1,581 (value ~$1,717 vs cost ~$3,298). Next catalyst: Q2 FY2027 earnings December 17. [Source](https://247wallst.com/investing/2026/11/26/nike-stock-is-down-42-in-2026-and-lululemon-is-doing-even-worse/)
+
+> [!note]- [[11-28-26 Sat]]
 
 > [!note]- AI: OpenAI and Anthropic staff doubt unreleased AI models are safe to ship (Axios)
 > More than two dozen insiders at OpenAI and Anthropic have raised doubts about whether some unreleased AI models are safe enough to deploy publicly, per Axios reporting. An OpenAI spokesperson acknowledged new internal safety requirements could slow releases, while Anthropic stated that keeping a model inside the company does not make it safe. The disclosures suggest frontier labs are grappling with increasingly capable systems that outpace current safety evaluations. [Source](https://gagadget.com/en/735603-staff-at-openai-and-anthropic-doubt-their-unreleased-ai-is-safe-to-ship/)
