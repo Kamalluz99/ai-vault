@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-29T21:12
+updated: 2026-11-30T05:14
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,7 +60,27 @@ unread: true
 
 ## 2026-11
 
-### [[11-29-26 Sun]]
+### [[11-30-26 Mon]]
+
+> [!note]- AI: EU AI Act machine-marking deadline looms Dec 2 for legacy generative AI (beri.net)
+> From December 2, all generative AI systems placed on the EU market before August 2026 must machine-mark their AI-generated outputs — text, audio, images and video — under Article 50 of the EU AI Act. The rule requires providers and deployers to implement watermarks or metadata coding so outputs are identifiable as AI-generated. Many legacy system operators are scrambling with compliance uncertainty as the deadline lands mid-week. [Source](https://beri.net/article/eu-ai-act-article-50-2-marking-deadline-december-2-2026-legacy-generative-ai-systems-provider-vs-deployer-watermark-metadata-code-of-practice)
+
+> [!note]- Tech: SAP weighs cutting 10,000+ jobs in AI-driven restructuring (InformationWeek)
+> German enterprise software giant SAP is weighing a restructure that could cut at least 10,000 positions — roughly 10% of its workforce — as it reshapes around AI-first products and services. The reported cuts follow a year in which SAP accelerated its AI strategy and would rank among the largest tech workforce reductions of 2026. November alone has seen 54 tech layoff announcements cutting over 5,381 jobs industry-wide. [Source](https://www.informationweek.com/it-staffing-careers/2026-tech-company-layoffs)
+
+> [!note]- Macro: OPEC+ holds output steady; Brent near $97 as Houthi strikes elevate Gulf risk (Newsquawk)
+> OPEC+ concluded its Sunday meeting maintaining current production levels as Brent crude hovered near $97 per barrel, buoyed by ongoing Middle East supply risk following Houthi strikes on Saudi oil infrastructure and tanker mine incidents in the Strait of Hormuz. December Fed rate-hike odds sit at ~95–99%, anchoring dollar strength. Gold is steadying near $3,570–$3,600 after last week's 15-month low, while Bitcoin holds near $61,000. [Source](https://www.newsquawk.com)
+
+> [!note]- World: Trump says Iran war will end "fairly soon" as Tehran vows to break US blockade (Axios)
+> US President Trump declared the Iran conflict would end "fairly soon" and played down prospects of further US strikes, while simultaneously, Iran's ground forces commander said Tehran has military plans to break the American naval blockade and is awaiting orders should diplomacy fail. The dual signals reflect the unresolved standoff as the Houthis separately threatened further strikes on Saudi ports. No ceasefire talks are scheduled. [Source](https://josephbrucevarner.substack.com/p/geopolitics-daily-29-nov-26)
+
+> [!note]- Malaysia: 800+ flood evacuees in Sabah as Beaufort, Sook and Nabawan districts hit (Free Malaysia Today)
+> More than 800 flood victims have been evacuated across Sabah, with the Beaufort district recording the highest number of displaced residents, followed by Sook and Nabawan. Seasonal flooding has affected multiple districts as end-of-year monsoon rains intensify. Emergency shelters are open and authorities are monitoring water levels as more rain is forecast for the week ahead. [Source](https://www.freemalaysiatoday.com/news)
+
+> [!note]- Science: Mini human brains flown on ISS reveal 7,404 altered genes linked to Alzheimer's (ScienceAlert)
+> UC San Diego researchers sent mini human brain organoids to the International Space Station for 40 days and found 7,404 differentially expressed genes between the space-flown samples and ground controls, with notable changes along Alzheimer's-linked pathways. Space stress — including microgravity and radiation — appears to accelerate the kind of cellular changes seen in neurodegeneration. The researchers say the findings could yield Earth-side insights for slowing or preventing plaque formation. [Source](https://sciencealert.com/scientists-sent-mini-human-brains-into-space-to-study-alzheimers-heres-what-they-discovered)
+
+> [!note]- [[11-29-26 Sun]]
 
 > [!note]- AI: New York governor signs AI toy ban — first US state law restricting AI in children's products (NBC)
 > Governor Kathy Hochul signed legislation making New York the first US state to restrict AI features in toys marketed to minors, requiring parental consent and clear disclosure. The law takes effect in 2027 amid growing concerns about AI companions collecting children's data and influencing behaviour. [Source](https://www.nbcnews.com/artificial-intelligence)
@@ -83,7 +103,7 @@ unread: true
 > [!note]- Nike NKE: $37.32 (Fri close, +1.8%) — Sunday no trading; down 42% YTD; Berenberg slashes target to $27 (247WallSt)
 > Nike ended Friday's abbreviated session at $37.32, up ~1.8%, but remains down roughly 42% year-to-date, one of the worst large-cap performers of 2026. No trading today (Sunday). Berenberg cut its price target to $27 citing market share erosion and weak China demand. The 46-share position (avg cost $71.69) carries an unrealised loss of ~$1,581 (value ~$1,717 vs cost ~$3,298). Next catalyst: Q2 FY2027 earnings December 17. [Source](https://247wallst.com/investing/2026/11/26/nike-stock-is-down-42-in-2026-and-lululemon-is-doing-even-worse/)
 
-**Evening update**
+> **Evening update**
 
 > [!note]- SG & MY: Causeway gridlock after Woodlands blackout; heavy holiday departure traffic (The Star)
 > A power outage at Woodlands triggered traffic gridlock on the Malaysia-Singapore causeway on Sunday, compounding heavy departure traffic that had been building at Woodlands Checkpoint since the morning amid year-end holiday travel. Singapore's LTA urged travellers to check live traffic conditions before heading to the checkpoint. The disruption added to weekend frustration for Singaporeans crossing north into Johor ahead of the school holiday season. [Source](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026)
@@ -103,7 +123,7 @@ unread: true
 > [!note]- Science: COP31 collapses without fossil fuel deal; US absent as 1.5°C limit effectively slips away (NPR)
 > The COP31 climate summit ended without agreement after several countries and the EU rejected a final communiqué that lacked binding language on phasing out fossil fuels, marking consecutive years of failed fossil fuel commitments at UN climate talks. The United States skipped the summit entirely under the current administration, leaving a significant gap in multilateral climate diplomacy. Scientists and observers noted the 1.5°C global warming limit is now effectively out of reach for near-term binding policy. [Source](https://www.npr.org/sections/news/)
 
-**Late update**
+> **Late update**
 
 > [!note]- Tech: SpaceX denies WaPo claim Iran used Starlink against US forces (CNBC)
 > SpaceX called the Washington Post's report that Iran made unauthorized use of Starlink connections in military operations against US forces "patently false," demanding a retraction and noting it had warned the outlet weeks before publication. The Pentagon also denied a key element of the story, while Musk wrote that "Washington Post should get a fiction award." The Post had not retracted the story as of Sunday evening, leaving the dispute unresolved. [Source](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html)
