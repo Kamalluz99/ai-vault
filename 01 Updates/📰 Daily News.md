@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-29T19:03
+updated: 2026-11-29T21:12
 topic: daily news
 frequency: daily
 ongoing: false
@@ -102,6 +102,14 @@ unread: true
 
 > [!note]- Science: COP31 collapses without fossil fuel deal; US absent as 1.5°C limit effectively slips away (NPR)
 > The COP31 climate summit ended without agreement after several countries and the EU rejected a final communiqué that lacked binding language on phasing out fossil fuels, marking consecutive years of failed fossil fuel commitments at UN climate talks. The United States skipped the summit entirely under the current administration, leaving a significant gap in multilateral climate diplomacy. Scientists and observers noted the 1.5°C global warming limit is now effectively out of reach for near-term binding policy. [Source](https://www.npr.org/sections/news/)
+
+**Late update**
+
+> [!note]- Tech: SpaceX denies WaPo claim Iran used Starlink against US forces (CNBC)
+> SpaceX called the Washington Post's report that Iran made unauthorized use of Starlink connections in military operations against US forces "patently false," demanding a retraction and noting it had warned the outlet weeks before publication. The Pentagon also denied a key element of the story, while Musk wrote that "Washington Post should get a fiction award." The Post had not retracted the story as of Sunday evening, leaving the dispute unresolved. [Source](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html)
+
+> [!note]- World: PP leads Spain election; Sánchez coalition may lose power — counts ongoing (CNN)
+> Spain's conservative Popular Party led Pedro Sánchez's ruling Socialists in partial Sunday results, with PP and the far-right Vox on track for a slim combined majority that would end eight years of Sánchez-led government. Turnout exceeded 78%, a modern record, as voters chose between the incumbent centre-left and a right-wing bloc running on immigration curbs and tougher EU fiscal stances. Final seat counts were still being tabulated as of late Sunday evening. [Source](https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl)
 
 > [!note]- [[11-28-26 Sat]]
 
