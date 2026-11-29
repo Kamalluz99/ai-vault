@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-29T05:00
+updated: 2026-11-29T19:03
 topic: daily news
 frequency: daily
 ongoing: false
@@ -82,6 +82,26 @@ unread: true
 
 > [!note]- Nike NKE: $37.32 (Fri close, +1.8%) — Sunday no trading; down 42% YTD; Berenberg slashes target to $27 (247WallSt)
 > Nike ended Friday's abbreviated session at $37.32, up ~1.8%, but remains down roughly 42% year-to-date, one of the worst large-cap performers of 2026. No trading today (Sunday). Berenberg cut its price target to $27 citing market share erosion and weak China demand. The 46-share position (avg cost $71.69) carries an unrealised loss of ~$1,581 (value ~$1,717 vs cost ~$3,298). Next catalyst: Q2 FY2027 earnings December 17. [Source](https://247wallst.com/investing/2026/11/26/nike-stock-is-down-42-in-2026-and-lululemon-is-doing-even-worse/)
+
+**Evening update**
+
+> [!note]- SG & MY: Causeway gridlock after Woodlands blackout; heavy holiday departure traffic (The Star)
+> A power outage at Woodlands triggered traffic gridlock on the Malaysia-Singapore causeway on Sunday, compounding heavy departure traffic that had been building at Woodlands Checkpoint since the morning amid year-end holiday travel. Singapore's LTA urged travellers to check live traffic conditions before heading to the checkpoint. The disruption added to weekend frustration for Singaporeans crossing north into Johor ahead of the school holiday season. [Source](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026)
+
+> [!note]- Malaysia: GPS sweeps Sarawak state election with 76 of 82 seats; Abang Johari sworn in (The Sun)
+> The GPS coalition retained its dominant grip on Sarawak in the 13th state election, winning 76 of 82 assembly seats and securing a landslide mandate for Chief Minister Abang Johari to lead the state for another term. The result cements GPS's status as one of Malaysia's most stable regional political forces and reinforces the coalition's leverage within the Madani federal government. Abang Johari was swiftly sworn in after the Election Commission declared results, mirroring the coalition's emphatic 2021 showing. [Source](https://thesun.my/news/malaysia-news/ec-declares-gps-winner-of-sarawak-election-xa8673066/)
+
+> [!breaking]- World: Houthis claim missile and drone strikes on Riyadh airport and Saudi oil facilities (Daily News Egypt)
+> Yemen's Houthi forces claimed responsibility for strikes targeting King Khalid International Airport in Riyadh along with the Jazan refinery and Hawiyah gas plant, marking a rare direct attack on the Saudi capital. Saudi Arabia's military said it destroyed Houthi launch assets in response to what it called a deliberate provocation. The escalation adds pressure on global oil markets already elevated by earlier Strait of Hormuz incidents, with Brent crude holding near $97 per barrel. [Source](https://africa.dailynewsegypt.com/world-news-today-riyadh-airport)
+
+> [!note]- World: Kremlin strikes Ukraine unabated after Trump-Putin summit; Russia claims 1,246 drones downed (NBC News)
+> Russia's defence ministry reported intercepting 1,246 Ukrainian drones overnight, while Ukraine said it struck three Russian oil facilities in the latest exchange of long-range attacks. US President Trump's direct summit with Vladimir Putin produced no ceasefire commitment, and NATO allies warned Moscow has shown no intent to ease its assault. The escalating drone war threatens energy infrastructure on both sides as winter deepens. [Source](https://www.nbcnews.com/world)
+
+> [!note]- Tech: Neuralink wins FDA approval for expanded human brain-computer interface trials (AI News Roundup)
+> Neuralink received FDA clearance to expand its human clinical trials for brain-computer interface implants, a significant regulatory milestone for the Elon Musk-backed neurotechnology firm. The approval follows the company's first successful human implant earlier this year and allows testing on a broader patient cohort. The expanded trials focus on treating paralysis and severe neurological conditions, with wider commercial applications expected to remain years away. [Source](https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure)
+
+> [!note]- Science: COP31 collapses without fossil fuel deal; US absent as 1.5°C limit effectively slips away (NPR)
+> The COP31 climate summit ended without agreement after several countries and the EU rejected a final communiqué that lacked binding language on phasing out fossil fuels, marking consecutive years of failed fossil fuel commitments at UN climate talks. The United States skipped the summit entirely under the current administration, leaving a significant gap in multilateral climate diplomacy. Scientists and observers noted the 1.5°C global warming limit is now effectively out of reach for near-term binding policy. [Source](https://www.npr.org/sections/news/)
 
 > [!note]- [[11-28-26 Sat]]
 
