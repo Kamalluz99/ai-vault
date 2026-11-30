@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-30T05:14
+updated: 2026-11-30T19:03
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Mini human brains flown on ISS reveal 7,404 altered genes linked to Alzheimer's (ScienceAlert)
 > UC San Diego researchers sent mini human brain organoids to the International Space Station for 40 days and found 7,404 differentially expressed genes between the space-flown samples and ground controls, with notable changes along Alzheimer's-linked pathways. Space stress — including microgravity and radiation — appears to accelerate the kind of cellular changes seen in neurodegeneration. The researchers say the findings could yield Earth-side insights for slowing or preventing plaque formation. [Source](https://sciencealert.com/scientists-sent-mini-human-brains-into-space-to-study-alzheimers-heres-what-they-discovered)
+
+> **Evening update**
+
+> [!note]- SG & MY: Singapore probe into Megaspeed over Nvidia chip exports to China (SCMP)
+> Singapore Prime Minister Lawrence Wong confirmed Singapore is cooperating with US authorities on illicit Nvidia chip transshipments, while a US criminal probe targets Singapore cloud firm Megaspeed for allegedly routing restricted chips to Chinese buyers. The case reflects mounting pressure on Southeast Asian intermediaries as Washington tightens export controls to limit China's access to advanced AI chips. The probe adds scrutiny to Singapore's role as a regional tech hub at a sensitive time for US-Singapore relations. [Source](https://www.scmp.com/topics/singapore)
+
+> [!note]- Malaysia: Anwar calls Beijing 'very reasonable' on South China Sea (SCMP)
+> Prime Minister Anwar Ibrahim described China as "extremely reasonable" in recent South China Sea discussions, signalling Kuala Lumpur's intent to manage territorial sensitivities diplomatically. Malaysia is simultaneously pushing back on US tariff pressure, with Economy Minister Akmal reaffirming that Kuala Lumpur will keep engaging Washington over levies while rejecting claims of structural excess capacity. The dual-track diplomacy reflects Malaysia's careful balance between its two largest trading partners. [Source](https://www.scmp.com/topics/malaysia)
+
+> [!breaking]- World: Spain PP-Vox majority ends Sánchez's eight-year Socialist rule (AA)
+> Spain's conservative Popular Party and far-right Vox secured an absolute parliamentary majority in Sunday's snap general elections, paving the way for the end of Prime Minister Pedro Sánchez's eight-year coalition government. Turnout exceeded 78%, a modern record, as voters backed PP leader Alberto Núñez Feijóo's platform of immigration curbs and tougher EU fiscal stances. The result marks a significant rightward shift in the EU's fourth-largest economy and fourth change of prime minister since 2016. [Source](https://aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481)
+
+> [!note]- World: Iran reports 4th tanker mine strike in Strait of Hormuz (AA)
+> Iran confirmed a fourth oil tanker was struck by a naval mine and caught fire in the Strait of Hormuz, deepening the standoff in the critical shipping lane through which roughly a fifth of global oil supply passes. Tehran separately threatened to target US data centers in the Middle East should hostilities resume, while Israel's security cabinet approved allowing an International Stabilization Force into Gaza. The combined signals further complicate diplomatic efforts to de-escalate the broader regional conflict. [Source](https://aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481)
+
+> [!note]- Tech: OpenAI countersues Apple for trade secret theft (AI News)
+> OpenAI filed a countersuit against Apple in a California court, accusing the company of trade secret theft and coercing shared suppliers to side with Apple over its AI rivals. The legal move escalates a simmering rivalry over AI integration deals, talent pipelines, and supply chain relationships into open litigation. Separately, Nvidia CEO Jensen Huang is expected to testify before Congress this week as lawmakers examine chip access restrictions and the US-China AI gap. [Source](https://farhanaiagents.substack.com/p/ai-news-week-nov-30-2026)
+
+> [!note]- Economy: Dow best week since 2022; China factory output contracts again (CNBC)
+> The Dow Jones Industrial Average rallied nearly 600 points on Friday, closing out its best weekly gain since October 2022 as easing inflation signals buoyed investor sentiment. Brent crude is heading for its first monthly loss since June despite Strait of Hormuz tension, while China's factory activity contracted for a second consecutive month, heightening concerns about the pace of Beijing's economic recovery. The divergence between US market resilience and China's manufacturing slowdown underscores the uneven global picture heading into year-end. [Source](https://www.cnbc.com/world/)
 
 > [!note]- [[11-29-26 Sun]]
 
