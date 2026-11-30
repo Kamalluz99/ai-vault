@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-30T19:03
+updated: 2026-12-01T05:15
 topic: daily news
 frequency: daily
 ongoing: false
@@ -58,9 +58,31 @@ unread: true
 > > A strategic chokepoint deadline expires at 8pm ET. Negotiations have stalled and military action looks imminent. [Source](https://example.com)
 > ```
 
+## 2026-12
+
+### [[12-01-26 Tue]]
+
+> [!note]- AI: Anthropic delays next model; Amodei calls for federal AI speed limit (CNN)
+> Anthropic is pausing release of its next frontier AI model for at least six weeks and pushing back training of the subsequent model from November to January 2027, citing safety concerns. CEO Dario Amodei simultaneously called on Congress to impose federal guardrails on frontier AI, proposing mandatory 60-90 day waiting periods before model releases and third-party government testing that could block a launch. The move marks a significant public stance from one of the top AI labs, though critics argue voluntary restraint by a single company is insufficient without binding regulation. [Source](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns)
+
+> [!note]- Tech: Amazon challenges Nvidia at re:Invent 2026; Google and Microsoft respond with AI platforms (Fox News)
+> At re:Invent 2026 in Las Vegas, Amazon Web Services announced its latest generation AI training chips, targeting Nvidia's dominant share of the AI compute market. Microsoft and Google simultaneously unveiled competing AI software platform updates in an escalating battle for enterprise AI workloads. The parallel announcements signal the most direct competitive pressure yet on Nvidia's near-monopoly over frontier AI training infrastructure. [Source](https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26)
+
+> [!note]- Macro: Bitcoin down 25% in November; Gold third monthly loss; Dec 9 Fed hike ~98% priced (FXStreet)
+> Bitcoin posted its worst monthly fall of 2026 in November — roughly 25% — leaving it down about 32% year-to-date as risk appetite deteriorated into year-end. Gold suffered a third consecutive monthly loss amid stubborn inflation, with markets pricing a ~97-98% probability of a Fed rate hike at the December 9 FOMC meeting. Oil held near $85-97 on supply tightness from Strait of Hormuz disruptions, while equity indices closed November mixed after a brief late-month relief rally. [Source](https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crashes-25-gold-posts-third-monthly-loss-as-markets-brace-for-december-fed-showdown-202611301948)
+
+> [!note]- World: Zelensky signals Ukraine willing to freeze war along current frontlines (Geopolitics Explained)
+> President Zelensky indicated Ukraine would accept a ceasefire that freezes the conflict along its present frontlines, the most explicit Ukrainian openness to a negotiated pause since the war began. The proposal is framed as enabling deeper peace negotiations with Moscow rather than a final settlement, as Trump and NATO's Rutte continue urging the Kremlin not to widen hostilities. No formal talks are yet scheduled, and Russia has not publicly responded to the overture. [Source](https://geopoliticsexplained.substack.com/p/this-week-in-geopolitics-29th-november)
+
+> [!note]- Malaysia: EC declares GPS winner of Sarawak election; coalition retains governing majority (The Sun)
+> The Election Commission declared Gabungan Parti Sarawak (GPS) the winner of the 13th Sarawak state election, with the coalition securing enough seats to form a new state government under Chief Minister Abang Johari. GPS contested all 82 constituencies and maintained its near-total dominance of the state legislature, confirming Sarawak's exceptionally stable political alignment ahead of federal budget debates. The result gives Putrajaya a reliable ally in the Borneo state through to the next federal election cycle. [Source](https://thesun.my/news/malaysia-news/ec-declares-gps-winner-of-sarawak-election-xa8673066)
+
+> [!note]- Science: Medicines survive spaceflight in breakthrough test, opening path to deep-space pharmacy (News-Medical)
+> Researchers from the University of Adelaide and the German Aerospace Center launched experimental medicines on a suborbital rocket and confirmed they withstand radiation, microgravity, and temperature extremes without significant degradation when given a specialised protective coating. The findings, published in Advanced Healthcare Materials, lay groundwork for a viable deep-space pharmacy that could allow astronauts on lunar or Mars missions to preserve or synthesise drugs on demand. The team says the research is a critical step toward medical autonomy for long-duration crewed spaceflight. [Source](https://www.news-medical.net/news/20261124/Rocket-mission-success-brings-space-medicine-a-step-closer.aspx)
+
 ## 2026-11
 
-### [[11-30-26 Mon]]
+> [!note]- [[11-30-26 Mon]]
 
 > [!note]- AI: EU AI Act machine-marking deadline looms Dec 2 for legacy generative AI (beri.net)
 > From December 2, all generative AI systems placed on the EU market before August 2026 must machine-mark their AI-generated outputs — text, audio, images and video — under Article 50 of the EU AI Act. The rule requires providers and deployers to implement watermarks or metadata coding so outputs are identifiable as AI-generated. Many legacy system operators are scrambling with compliance uncertainty as the deadline lands mid-week. [Source](https://beri.net/article/eu-ai-act-article-50-2-marking-deadline-december-2-2026-legacy-generative-ai-systems-provider-vs-deployer-watermark-metadata-code-of-practice)
