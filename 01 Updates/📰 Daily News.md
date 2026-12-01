@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-01T05:15
+updated: 2026-12-01T19:05
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Medicines survive spaceflight in breakthrough test, opening path to deep-space pharmacy (News-Medical)
 > Researchers from the University of Adelaide and the German Aerospace Center launched experimental medicines on a suborbital rocket and confirmed they withstand radiation, microgravity, and temperature extremes without significant degradation when given a specialised protective coating. The findings, published in Advanced Healthcare Materials, lay groundwork for a viable deep-space pharmacy that could allow astronauts on lunar or Mars missions to preserve or synthesise drugs on demand. The team says the research is a critical step toward medical autonomy for long-duration crewed spaceflight. [Source](https://www.news-medical.net/news/20261124/Rocket-mission-success-brings-space-medicine-a-step-closer.aspx)
+
+> **Evening update**
+
+> [!note]- SG & MY: PM Wong rebukes US tariff justification (AsiaOne)
+> Singapore PM Lawrence Wong pushed back against the US justification for tariffs on Singapore, calling the case unjustified and signalling the city-state's intent to defend its trade position with Washington. The rebuke comes as Singapore also prepares to assume the ASEAN chairmanship in 2027, a role analysts say will test Singapore's diplomatic dexterity given the bloc's unresolved divisions over Myanmar and regional trade policy. [Source](https://www.asiaone.com/)
+
+> [!note]- Malaysia: Anwar warns Mossad activity in SEA tripled in recent years (New Arab)
+> Prime Minister Anwar Ibrahim stated that Israeli intelligence activity in Southeast Asia has increased three to four times over the past three to four years, urging the region to remain vigilant. Anwar framed the trend as a growing security concern for Muslim-majority nations in the region, citing the absence of diplomatic ties with Israel. The remarks reflect Malaysia's strongly pro-Palestinian foreign policy stance amid the continuing Gaza conflict. [Source](https://www.newarab.com/news/malaysia-pm-warns-surge-mossad-activity-southeast-asia)
+
+> [!note]- World: Kim Jong Un travels to China on first state visit in years (SBS)
+> North Korean leader Kim Jong Un crossed into China early Tuesday via the Dandong border crossing, beginning his first state visit to Beijing in several years. A meeting with President Xi Jinping is widely anticipated, with analysts expecting the summit to serve as a channel for potential North Korea–US dialogue signals. The Trump administration is closely monitoring the visit for any indication of Pyongyang's diplomatic intentions. [Source](https://news.sbs.co.kr/english/article.do?news_id=N1008871888)
+
+> [!note]- World: Spain's right-wing bloc wins national election (Anadolu Agency)
+> Spain's right-wing parties secured a governing majority in Sunday's general election, ending Pedro Sánchez's left-led government after years of fractious minority rule. World leaders have issued congratulatory messages as the Spanish right prepares to take office and shift domestic policy on immigration and the economy. In a parallel development, Sweden's parliament re-elected conservative PM Ulf Kristersson after a 78-day political deadlock, underscoring a broader rightward shift across European politics. [Source](https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449)
+
+> [!note]- Tech: OpenAI's $20B round stalls; IPO slips to H1 2027 (10 Things News)
+> OpenAI is struggling to close its $20 billion funding round at a $1.25 trillion valuation, with only $11 billion committed so far, pushing the anticipated IPO to the first half of 2027. Separately, Nvidia CEO Jensen Huang testified before the US Congress on Tuesday evening in a session widely expected to focus on AI chip export controls and Nvidia's dominant market position. The twin developments reflect growing regulatory and investor scrutiny of the world's most valuable AI companies. [Source](https://www.10things.news/p/10-things-global-news-1st-december-21e)
+
+> [!note]- Economy: BOJ flags Dec rate hike; US proposes tariffs on 14 nations (Reuters)
+> Bank of Japan Governor Kazuo Ueda signalled a near-certain December rate hike, boosting the yen and reigniting carry-trade unwind concerns heading into year-end. The US simultaneously proposed a fresh wave of tariffs on 14 trading partners including China and the EU, adding to global trade uncertainty. US equities closed November on a modest rebound — Nasdaq up around 1.4% — while oil posted its worst monthly loss since March 2020. [Source](https://investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995)
 
 ## 2026-11
 
