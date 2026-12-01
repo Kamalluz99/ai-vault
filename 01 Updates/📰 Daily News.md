@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-01T19:05
+updated: 2026-12-01T21:11
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,9 @@ unread: true
 
 > [!note]- Science: Medicines survive spaceflight in breakthrough test, opening path to deep-space pharmacy (News-Medical)
 > Researchers from the University of Adelaide and the German Aerospace Center launched experimental medicines on a suborbital rocket and confirmed they withstand radiation, microgravity, and temperature extremes without significant degradation when given a specialised protective coating. The findings, published in Advanced Healthcare Materials, lay groundwork for a viable deep-space pharmacy that could allow astronauts on lunar or Mars missions to preserve or synthesise drugs on demand. The team says the research is a critical step toward medical autonomy for long-duration crewed spaceflight. [Source](https://www.news-medical.net/news/20261124/Rocket-mission-success-brings-space-medicine-a-step-closer.aspx)
+
+> [!note]- Nike (NKE): ~$38, unrealised loss −$1,550; Hold consensus (MarketBeat)
+> Nike (NKE) trades near $38, down approximately 47.5% from its December 2025 52-week high of $69.14. At that price, 46 shares held at avg cost $71.69 carry an unrealised loss of approximately −$1,550 (−$33.69/share). Analyst consensus is "Hold/Reduce" with mean price targets ranging $36–$41; Morgan Stanley called Nike's FY2031 investor day targets — $5B incremental revenue, EPS $3.00–$3.50 — optimistic amid continued 4.3% YoY revenue declines. Dec 1 institutional filings show Worldquant Millennium Advisors reducing its stake while Brookfield Corp grew its position. [Source](https://www.marketbeat.com/instant-alerts/filing-nike-inc-nke-stock-worldquant-millennium-advisors-llc-reduces-stake-2026-12-01/)
 
 > **Evening update**
 
