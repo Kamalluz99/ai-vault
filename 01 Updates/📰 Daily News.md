@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-01T21:11
+updated: 2026-12-02T05:12
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,7 +60,27 @@ unread: true
 
 ## 2026-12
 
-### [[12-01-26 Tue]]
+### [[12-02-26 Wed]]
+
+> [!note]- AI: Allen AI releases Olmicro — 5 fully-open hybrid models up to 2.7B (The Neuron)
+> Allen AI released Olmicro, a suite of five fully-open hybrid models ranging from 275M to 2.7B parameters, available under a permissive open-source licence. The models are designed for edge deployment and on-device inference, targeting applications where large cloud-hosted models are impractical or too costly. The release adds to a growing body of truly open small models as labs compete on efficiency at the sub-3B parameter tier. [Source](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/)
+
+> [!note]- Tech: Snap cuts 1,000 jobs — 16% of staff — in digital-ad slump (Variety)
+> Snap is laying off approximately 1,000 workers, representing about 16% of its global workforce, as the social media platform battles a prolonged digital advertising slowdown and investor pressure to narrow losses. The cuts add to a bruising November for the tech sector, which saw 54 companies announce layoffs totalling over 5,000 jobs — with SAP, Qualcomm and Oracle among those making reductions. The move marks one of the more significant percentage-based workforce reductions of the year at a major consumer tech company. [Source](https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-130925738.html)
+
+> [!note]- Macro: Oil rebounds from worst monthly drop since 2020; AI stocks lift Wall St (Mitrade)
+> Oil prices climbed Wednesday after recording their worst monthly decline since March 2020, with WTI recovering toward $82.50 as renewed Strait of Hormuz shipping attack concerns resurfaced. AI stocks led a broader Wall Street rally while gold remained pressured near $3,639, unable to sustain a push toward $3,700 as the dollar held firm ahead of the December 9 Fed meeting. Bitcoin traded near $60,562 after losing roughly 25% in November. [Source](https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-01)
+
+> [!note]- World: Russia strikes Ukraine energy grid as ceasefire diplomacy stalls (OilPrice)
+> Russia launched fresh strikes on Ukraine's electricity infrastructure as diplomatic efforts around a potential ceasefire continue to stall. While President Zelensky has signalled openness to a frontline freeze, experts warn any ceasefire without credible security guarantees risks allowing Russia to rearm and resume hostilities. No formal talks are yet scheduled and the Trump administration has urged the Kremlin not to widen the conflict. [Source](https://oilprice.com/Geopolitics/Europe/Russia-Targets-Ukraines-Energy-Grid-as-Ceasefire-Diplomacy-Continues.html)
+
+> [!note]- Malaysia: Nine RMAF personnel among 22 arrested in drug syndicate probe (The Sun)
+> Twenty-two people, including nine Royal Malaysian Air Force personnel, were arrested in connection with a drug syndicate suspected of exploiting RMAF assets. Prime Minister Anwar Ibrahim said it is too early to demand resignations over the security breach, calling for a thorough investigation first. The case has prompted scrutiny of internal controls at the air force and broader questions about institutional oversight. [Source](https://thesun.my/news/too-early-to-demand-resignations-over-rmaf-security-breach-anwar)
+
+> [!note]- Science: Microgravity produces purer drug crystals; space-made medicines in trials within 5 years (Newsweek)
+> Companies including Varda Space are manufacturing drug compounds in orbit, where the absence of gravity produces larger, more uniform protein crystals — improving the potency and stability of medicines such as the cancer drug pembrolizumab. Varda's CEO anticipates the first space-manufactured drugs entering clinical trials within five years and reaching market within ten. The race to commercialise space-based manufacturing is accelerating as orbital pharma moves from research proof-of-concept toward commercial scale. [Source](https://www.newsweek.com/next-miracle-drug-for-cancer-is-being-developed-in-space-12759039)
+
+> [!note]- [[12-01-26 Tue]]
 
 > [!note]- AI: Anthropic delays next model; Amodei calls for federal AI speed limit (CNN)
 > Anthropic is pausing release of its next frontier AI model for at least six weeks and pushing back training of the subsequent model from November to January 2027, citing safety concerns. CEO Dario Amodei simultaneously called on Congress to impose federal guardrails on frontier AI, proposing mandatory 60-90 day waiting periods before model releases and third-party government testing that could block a launch. The move marks a significant public stance from one of the top AI labs, though critics argue voluntary restraint by a single company is insufficient without binding regulation. [Source](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns)
