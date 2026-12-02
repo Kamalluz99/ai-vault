@@ -100,6 +100,9 @@ unread: true
 > [!note]- Science: Microgravity produces purer drug crystals; space-made medicines in trials within 5 years (Newsweek)
 > Companies including Varda Space are manufacturing drug compounds in orbit, where the absence of gravity produces larger, more uniform protein crystals — improving the potency and stability of medicines such as the cancer drug pembrolizumab. Varda's CEO anticipates the first space-manufactured drugs entering clinical trials within five years and reaching market within ten. The race to commercialise space-based manufacturing is accelerating as orbital pharma moves from research proof-of-concept toward commercial scale. [Source](https://www.newsweek.com/next-miracle-drug-for-cancer-is-being-developed-in-space-12759039)
 
+> [!note]- Nike (NKE): ~$35.50, unrealised loss −$1,665; RBC raises target to $40 (IG)
+> Nike (NKE) traded near $35.50 on Wednesday, down from the prior close of $35.36. At that price, 46 shares held at avg cost $71.69 carry an unrealised loss of approximately −$1,665 (−$36.19/share). RBC Capital raised its price target to $40 from $39 while maintaining a Neutral rating; Cantor Fitzgerald cut its target to $33 and JPMorgan holds $38 (Underweight). Nike reports Q2 FY2027 earnings on 17 December — analysts describe it as a "low bar" setup and options are pricing in a significant post-earnings move. [Source](https://ig.com/uk/news-and-trade-ideas/nike-q2-earnings-preview---a-low-bar--but-is-the-floor-in--261202)
+
 > **Evening update**
 
 > [!note]- SG & MY: Singapore FM labels US tariff calculations 'sloppy staff work' (SCMP)
