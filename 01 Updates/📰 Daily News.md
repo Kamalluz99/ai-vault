@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-02T05:12
+updated: 2026-12-02T19:05
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Microgravity produces purer drug crystals; space-made medicines in trials within 5 years (Newsweek)
 > Companies including Varda Space are manufacturing drug compounds in orbit, where the absence of gravity produces larger, more uniform protein crystals — improving the potency and stability of medicines such as the cancer drug pembrolizumab. Varda's CEO anticipates the first space-manufactured drugs entering clinical trials within five years and reaching market within ten. The race to commercialise space-based manufacturing is accelerating as orbital pharma moves from research proof-of-concept toward commercial scale. [Source](https://www.newsweek.com/next-miracle-drug-for-cancer-is-being-developed-in-space-12759039)
+
+> **Evening update**
+
+> [!note]- SG & MY: Singapore FM labels US tariff calculations 'sloppy staff work' (SCMP)
+> Singapore Foreign Minister Vivian Balakrishnan publicly criticised the US methodology for calculating trade imbalances, calling it "sloppy staff work" after Washington reportedly confused Singapore's trade position. ASEAN trade ministers simultaneously concluded that negotiating with the US as a bloc is not feasible, leaving each member state to handle tariff disputes bilaterally. Singapore — which runs a merchandise trade deficit with the United States — has been among the most vocal Southeast Asian economies contesting Washington's tariff rationale. [Source](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/asean-news-headlines-at-10pm-on-tuesday-dec-1-2026)
+
+> [!note]- Malaysia: KL accepts US chip export rules, draws line on Chinese investors (The Star)
+> Malaysia agreed to cooperate with new US export licensing requirements governing advanced AI chips sold by American firms, but Prime Minister Anwar Ibrahim firmly rejected any conditions restricting Chinese semiconductor investment in Malaysia. Kuala Lumpur also cited an absence of records needed to enforce broader chip re-export controls, complicating US efforts to close China-linked loopholes via third-country routing. The position reflects Malaysia's tightrope walk between deepening US defence ties and its reliance on Chinese technology capital for its booming data-centre sector. [Source](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/asean-news-headlines-at-10pm-on-tuesday-dec-1-2026)
+
+> [!breaking]- World: Warren Buffett, the 'Oracle of Omaha,' dies peacefully at 96 (CNBC)
+> Warren Buffett, the legendary value investor who built Berkshire Hathaway into a $1 trillion conglomerate over six decades, died peacefully on December 1 at age 96. His net worth at death was estimated at $157.5 billion, ranking him seventh in the world. Tributes poured in from Jamie Dimon, Tim Cook, and former President Obama; Berkshire Hathaway confirmed successor Greg Abel will lead the company as planned. [Source](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)
+
+> [!note]- World: Xi and Kim meet in Beijing; China pledges deeper ties with N. Korea (Euronews)
+> Chinese President Xi Jinping welcomed North Korean leader Kim Jong Un for his first-ever state visit to China, pledging stronger economic cooperation and closer strategic alignment between the two neighbours. The visit is widely seen as a signal of Beijing's intent to reinforce ties with Pyongyang amid ongoing US-South Korea military exercises and North Korea's deepening military partnership with Russia. Western analysts warn the summit may accelerate technology transfers and resource flows to North Korea. [Source](https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/)
+
+> [!note]- Tech: Nvidia CEO Huang denies affair partner was Chinese spy in Congress (CNBC)
+> Nvidia CEO Jensen Huang testified before a closed-door congressional hearing Tuesday, denying he knew that his former affair partner Alice Huang — a Singapore-based tech executive at Megaspeed — was a Chinese intelligence contact, and stating he never shared sensitive or confidential information with her. Huang had resigned as Nvidia's CEO on November 12 after the affairs were reported; Trump said his administration had "exonerated" him of wrongdoing, while some lawmakers described his conduct as "willful blindness." A Senate Banking Committee hearing is scheduled for Thursday as investigators probe whether Nvidia chips were diverted to China via Megaspeed. [Source](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html)
+
+> [!note]- Economy: Greg Abel leads Berkshire as Wall St weighs post-Buffett era (Time)
+> Greg Abel, Buffett's long-designated successor and Berkshire vice-chairman, now leads one of the world's largest corporate portfolios — including Apple, Coca-Cola, Bank of America, and Occidental Petroleum — following Buffett's death Tuesday. Markets are closely watching whether Abel will maintain Buffett's famously patient, low-turnover philosophy or begin reshaping the $300+ billion equity portfolio in a structurally different environment shaped by AI disruption and a potential December 9 Fed rate hike. The transition marks the end of an era for one of the most studied and emulated investment approaches in modern finance. [Source](https://time.com/article/2026/12/02/warren-buffett-dies/)
 
 > [!note]- [[12-01-26 Tue]]
 
