@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-02T19:05
+updated: 2026-12-03T05:13
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,7 +60,27 @@ unread: true
 
 ## 2026-12
 
-### [[12-02-26 Wed]]
+### [[12-03-26 Thu]]
+
+> [!note]- AI: Amazon releases Ergo — 1.1T open-weight model for coding and agents (AI Daily Digest)
+> Amazon released Ergo, a 1.1-trillion-parameter open-weight model designed for coding and agentic tasks, marking Amazon's first internally developed open-weight frontier model. The release coincides with AWS re:Invent 2026 in Las Vegas and positions Amazon directly against Meta's Llama and other open-weight rivals. The model's scale and open licensing could accelerate enterprise adoption at a time when Amazon is simultaneously cutting hundreds of jobs across its consumer divisions. [Source](https://github.com/diclogic/ai-daily-digest/issues/231)
+
+> [!note]- Tech: Amazon cuts hundreds of jobs in Kindle, books, and HR units (Digit.in)
+> Amazon confirmed it cut hundreds of positions across its Kindle, Books, Amazon Business, and human resources divisions — "fewer than 1,000" jobs per a Reuters source — on the same week as AWS re:Invent 2026. The cuts highlight the tension between Amazon's AI-driven growth investments and its ongoing cost rationalisation. The layoffs follow a bruising November for tech employment, in which 54 companies announced cuts totalling over 5,000 jobs, including Snap, SAP, and Oracle. [Source](https://digit.in/news/general/amazon-layoffs-company-cuts-hundreds-of-jobs-across-kindle-books-and-hr-units-here-is-why.html)
+
+> [!note]- Macro: Markets price 96% odds of Dec 9 Fed hike; S&P off 11.6% from Oct peak (FXStreet)
+> Markets price approximately a 96% probability of a 25 bp Federal Reserve rate hike on December 9, lifting the target range to 4.00–4.25%. The S&P 500 sits 11.6% below its October 6 record of 7,818.93 after a bruising November, Bitcoin trades near $59,550 — still down ~25% on the month — and gold hovers near $3,626, unable to reclaim $3,700. Oil holds around $82.50 with renewed Strait of Hormuz shipping-attack concerns providing a floor. [Source](https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crashes-25-gold-posts-third-monthly-loss-as-markets-brace-for-december-fed-showdown-202611301948)
+
+> [!note]- World: Trump signals Iran war to end "fairly soon"; Kuwait strike kills two Italians (CNBC)
+> President Trump stated the ongoing Iran conflict will end "whenever I want it" and "fairly soon," the most direct presidential signal yet of an imminent wind-down. A separate strike in Kuwait killed two Italian nationals, underscoring that fallout from the Iran war continues to spread regionally. Saudi Arabia simultaneously struck Houthi targets in Yemen as the Iran-backed group threatened key Gulf ports, keeping the broader Middle East on edge. [Source](https://www.cnbc.com/world-politics/)
+
+> [!note]- Malaysia: Dewan Rakyat debates medical costs, progressive wages, and social-media age floor (Malay Mail)
+> Malaysia's lower house of parliament convened Thursday with key debates on rising private hospital charges and health insurance premiums, the effectiveness of the Progressive Wage Policy, and a proposed minimum age for social media use. MPs are also tackling counterfeit goods sold through e-commerce platforms as a consumer protection issue. The session comes as Malaysia's manufacturing PMI slipped to exactly 50.0 in November — the boundary between expansion and contraction — flagging a softening industrial outlook. [Source](https://malaymail.com/news/malaysia/2026/12/02/in-dewan-rakyat-today-rising-medical-costs-progressive-wages-and-social-media-age-restrictions/245566)
+
+> [!note]- Science: Spaceflight alters Alzheimer's-linked processes in lab-grown brain tissue (Science Advances)
+> UC San Diego researchers kept brain organoids on the International Space Station for 40 days and found that microgravity altered biological processes associated with Alzheimer's disease — the first study to directly link spaceflight to neurodegeneration-linked changes in human tissue. The findings, published in Science Advances, raise concerns for long-duration astronaut brain health and may reveal how gravity-related stress modifies Alzheimer's disease pathways. The research opens a new avenue for studying neurodegenerative diseases under space-environment conditions. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
+
+> [!note]- [[12-02-26 Wed]]
 
 > [!note]- AI: Allen AI releases Olmicro — 5 fully-open hybrid models up to 2.7B (The Neuron)
 > Allen AI released Olmicro, a suite of five fully-open hybrid models ranging from 275M to 2.7B parameters, available under a permissive open-source licence. The models are designed for edge deployment and on-device inference, targeting applications where large cloud-hosted models are impractical or too costly. The release adds to a growing body of truly open small models as labs compete on efficiency at the sub-3B parameter tier. [Source](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/)
