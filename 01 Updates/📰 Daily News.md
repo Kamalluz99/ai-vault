@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-03T19:04
+updated: 2026-12-04T05:15
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,7 +60,27 @@ unread: true
 
 ## 2026-12
 
-### [[12-03-26 Thu]]
+### [[12-04-26 Fri]]
+
+> [!note]- AI: EU AI Act synthetic-content marking rules take effect (dentro.de/ai)
+> The EU AI Act's Article 50(2) grace period ended December 2, requiring AI systems on the EU market since before August 2026 to implement machine-readable labelling for synthetic content. The deadline marks the first concrete enforcement milestone for synthetic-media transparency under the landmark regulation. AI developers and media platforms operating in the EU now face compliance obligations or risk fines from Brussels regulators. [Source](https://dentro.de/ai/news/)
+
+> [!note]- Tech: Flock Safety lays off 28% of staff in second round of 2026 cuts (Axios)
+> Surveillance tech company Flock Safety told employees it plans to cut approximately 28% of its workforce — more than 350 people — in a second layoff round following an October cut. The company makes AI-powered license plate readers used by law enforcement across the US. The cuts come amid broader tech sector restructuring as AI automation reshapes headcount needs. [Source](https://axios.com/2026/12/02/flock-safety-layoffs)
+
+> [!note]- Macro: Fed Dec 9 hike priced at 94%; Brent near $95 on Hormuz tanker attacks (Investing.com)
+> Markets price a near-certain 25-basis-point Federal Reserve rate hike on December 9, with Polymarket odds at 94%, which would lift the target range to 4.00–4.25%. Brent crude trades near $95 as fresh tanker attacks near the Strait of Hormuz tighten supply, while spot gold rose to around $3,662 on a soft ADP jobs print. The 10-year Treasury yield holds above 5% and Bitcoin sits near $61,180 heading into the FOMC meeting. [Source](https://www.investing.com/analysis/fed-rate-hike-december-2026-what-it-means-for-stocks-ai-and-bitcoin-into-2027-200692511)
+
+> [!note]- World: Russia kills 24 in Ukraine strikes; NATO's Rubio warns of wider war (Tickerline)
+> Russian forces killed at least 24 people across Ukraine and damaged Germany's embassy in Kyiv in strikes reported December 3, one of the worst single-day tolls in recent weeks. At NATO's Brussels foreign ministers meeting, US Secretary of State Marco Rubio warned that the risk of the conflict spreading to neighbouring countries has grown alarmingly. Separately, Kushner said Russia has signalled comfort with NATO-like security guarantees for Ukraine following recent Trump-Putin talks. [Source](https://tickerline.io/last-24-hours-geopolitics-december-3-2026/)
+
+> [!note]- Malaysia: HRW condemns plan to deport 7,000 to Myanmar in December (Human Rights Watch)
+> Human Rights Watch condemned Malaysia's plan to deport nearly 7,000 people to Myanmar this month, calling for greater transparency on whether returns are genuinely voluntary amid ongoing civil conflict and ethnic violence in Myanmar. UNHCR and rights groups warn returnees could face persecution. Meanwhile, MPs in the Dewan Rakyat pressed Putrajaya on cyber scam responses, labour shortages, and the rollback of fuel subsidies. [Source](https://www.hrw.org/news/2026/12/02/malaysia-thousands-face-deportation-to-myanmar)
+
+> [!note]- Science: NASA releases BridgeRNA — AI model for studying human gene expression in space (Universe Magazine)
+> NASA has made its BridgeRNA AI model publicly available, trained on gene activity profiles from humans and mice to predict how microgravity alters gene expression even when data is sparse. The release supports ISS research into how spaceflight accelerates muscle loss, cancer biology and neurodegeneration. Separately, Northrop Grumman's Cygnus XL cargo ship docked at the ISS on December 1 with ~11,000 lbs of supplies including a cancer drug delivery experiment. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+
+> [!note]- [[12-03-26 Thu]]
 
 > [!note]- AI: Amazon releases Ergo — 1.1T open-weight model for coding and agents (AI Daily Digest)
 > Amazon released Ergo, a 1.1-trillion-parameter open-weight model designed for coding and agentic tasks, marking Amazon's first internally developed open-weight frontier model. The release coincides with AWS re:Invent 2026 in Las Vegas and positions Amazon directly against Meta's Llama and other open-weight rivals. The model's scale and open licensing could accelerate enterprise adoption at a time when Amazon is simultaneously cutting hundreds of jobs across its consumer divisions. [Source](https://github.com/diclogic/ai-daily-digest/issues/231)
