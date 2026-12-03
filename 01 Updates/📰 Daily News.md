@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-03T19:04
+updated: 2026-12-03T21:10
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,9 @@ unread: true
 
 > [!note]- Science: Spaceflight alters Alzheimer's-linked processes in lab-grown brain tissue (Science Advances)
 > UC San Diego researchers kept brain organoids on the International Space Station for 40 days and found that microgravity altered biological processes associated with Alzheimer's disease — the first study to directly link spaceflight to neurodegeneration-linked changes in human tissue. The findings, published in Science Advances, raise concerns for long-duration astronaut brain health and may reveal how gravity-related stress modifies Alzheimer's disease pathways. The research opens a new avenue for studying neurodegenerative diseases under space-environment conditions. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
+
+> [!note]- Nike (NKE): ~$35.75, +0.82%; unrealised loss −$1,653; Q2 earnings Dec 17 (Robinhood)
+> Nike (NKE) traded at approximately $35.75 on Thursday, up around 0.82% from Wednesday's close of $35.46. At that price, 46 shares held at an average cost of $71.69 carry an unrealised loss of approximately −$1,653 (−$35.94 per share). Q2 FY2027 earnings remain scheduled for December 17 — analysts describe it as a "low bar" setup with options pricing in a significant move; current targets include RBC at $40 (Neutral), JPMorgan at $38 (Underweight), and Cantor Fitzgerald at $33. [Source](https://robinhood.com/us/en/stocks/NKE/)
 
 > **Evening update**
 
