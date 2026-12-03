@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-03T05:13
+updated: 2026-12-03T19:04
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Spaceflight alters Alzheimer's-linked processes in lab-grown brain tissue (Science Advances)
 > UC San Diego researchers kept brain organoids on the International Space Station for 40 days and found that microgravity altered biological processes associated with Alzheimer's disease — the first study to directly link spaceflight to neurodegeneration-linked changes in human tissue. The findings, published in Science Advances, raise concerns for long-duration astronaut brain health and may reveal how gravity-related stress modifies Alzheimer's disease pathways. The research opens a new avenue for studying neurodegenerative diseases under space-environment conditions. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
+
+> **Evening update**
+
+> [!note]- SG/MY: DayOne severs ties with Malaysian Megaspeed amid Nvidia chip probe (FMT)
+> Data centre operator DayOne Data Centers has terminated contracts with the Malaysian unit of Singapore-based Megaspeed International, becoming the latest landlord to distance itself from the firm after a US government investigation into alleged Nvidia chip smuggling. Bridge Data Centres had already removed Megaspeed from its Malaysian facilities in February when the US probe began. The fallout highlights Malaysia's data centre sector exposure to Washington's tightening chip-export enforcement. [Source](https://www.freemalaysiatoday.com/category/highlight/2026/12/03/dayone-cuts-ties-with-malaysian-megaspeed-unit-following-us-chip-curbs)
+
+> [!note]- Malaysia: Petrol prices fall for fifth straight week as global oil rates ease (AsiaOne)
+> Malaysia's unsubsidised fuel prices have declined for a fifth consecutive week, tracking softer global crude benchmarks. The sustained dip provides some relief to consumers ahead of the year-end holiday season, though the government's managed-float mechanism means pump prices still lag immediate market moves. Analysts expect gradual softness to continue through December unless fresh Middle East supply disruptions emerge. [Source](https://www.asiaone.com/)
+
+> [!note]- World: Russia kills four in Kyiv mall strike; Rubio warns wider war (Euronews)
+> Russian forces struck a shopping mall in Kyiv on Thursday, killing at least four civilians in one of the most high-profile civilian-area strikes in recent weeks. US Secretary of State Marco Rubio separately warned that Russia's war on Ukraine increasingly risks spreading to neighbouring countries, raising pressure on NATO allies ahead of their December foreign ministers meeting. The dual developments keep Western military aid commitments under intense scrutiny. [Source](https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning)
+
+> [!note]- World: 224 migrants die as boat capsizes off Mauritania (10 Things News)
+> At least 224 migrants, predominantly from Senegal, have died after their vessel capsized off the Mauritanian coast while attempting to reach Spain's Canary Islands. The death toll makes it one of the deadliest single Atlantic crossing disasters in recent years, underscoring the deadly consequences of increasingly dangerous migration routes. The tragedy comes as patrols on the central Mediterranean push migrants toward the more treacherous Atlantic passage. [Source](https://www.10things.news/p/10-things-global-news-3rd-december-48b)
+
+> [!breaking]- Tech: Anthropic safety alarm fired; model delayed per SEC filing (AI Weekly)
+> Anthropic reportedly disclosed to the US Securities and Exchange Commission that an internal monitoring system designed to detect AI self-improvement capabilities was triggered, prompting a six-week delay to its next frontier model release. If confirmed, this would mark the first public disclosure of a major AI lab's safety tripwire activating during active model development. OpenAI simultaneously told regulators its latest model meets its "High" self-improvement threshold, intensifying scrutiny of frontier AI development pace globally. [Source](https://aiweekly.co/)
+
+> [!note]- Economy: Dow up 7th day; Nasdaq dips on chips; ADP adds 76K Nov jobs (Mitrade)
+> The Dow Jones Industrial Average gained 0.63% for a seventh consecutive session while the Nasdaq 100 fell 0.57% as chip and AI stocks sold off ahead of Nvidia chief counsel's closed-door congressional testimony on export control risks. ADP reported US private employers added 76,000 jobs in November, below the 80,000 consensus, suggesting some labour market softening before Friday's official payrolls release. Markets remain cautious ahead of the December 9 Federal Reserve rate decision. [Source](https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-03)
 
 > [!note]- [[12-02-26 Wed]]
 
