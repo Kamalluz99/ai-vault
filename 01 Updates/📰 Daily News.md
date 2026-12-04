@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-04T19:03
+updated: 2026-12-05T05:14
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,7 +60,27 @@ unread: true
 
 ## 2026-12
 
-### [[12-04-26 Fri]]
+### [[12-05-26 Sat]]
+
+> [!note]- AI: Anthropic, OpenAI, Google jointly urge Congress for strict AI limits (Axios)
+> Anthropic, OpenAI, and Google DeepMind simultaneously called on Congress for strict frontier AI regulation, including mandatory risk assessments and independent audits before model releases. Anthropic's CEO Dario Amodei proposed a 60–90-day pause before any new model could be used to train the next one. The coordinated plea signals rare alignment among rival labs on slowing unchecked AI development amid growing safety concerns. [Source](https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea)
+
+> [!note]- Tech: Amazon confirms ~300-role cut, Goodreads engineering team among affected (TechCrunch)
+> Amazon confirmed a reduction of approximately 300 roles, with Goodreads' Seattle engineering team among those affected. The cuts reflect a broader tech-sector restructuring wave; Robinhood, Dropbox, and Vimeo also announced layoffs this week. Multiple companies cited AI-driven efficiency as a factor in workforce reductions. [Source](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
+
+> [!breaking]- Macro: Bitcoin crashes to 28-month low near $50K on quantum AI encryption fears (TradingNews)
+> Bitcoin fell to roughly $50,000, its lowest level in 28 months, as traders reacted to warnings about AI-driven encryption vulnerabilities that could threaten crypto security. The selloff dragged crypto-linked equities lower, while S&P 500 and Nasdaq also slipped on the week. Gold hovered around $3,730–$3,765/oz as investors rotated to safe-haven assets; markets remain near-certain pricing a Fed rate hike on December 9. [Source](https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd)
+
+> [!note]- World: Trump says US-Iran war to end "fairly soon" as Houthi attacks intensify (CNBC)
+> President Trump told reporters the US-Israeli war on Iran would conclude "fairly soon," even as Houthi forces escalated strikes on key ports and Saudi infrastructure. Trump and NATO Secretary-General Rutte jointly urged Russia not to widen its attacks on Ukraine's energy grid. The dual-front pressure comes as the US heads into a week of heavy diplomatic activity. [Source](https://www.cnbc.com/world-politics/)
+
+> [!note]- Malaysia: HRW calls on Malaysia to halt deportation of 7,000 to Myanmar (Human Rights Watch)
+> Human Rights Watch called on Malaysia to suspend its plan to deport nearly 7,000 people to Myanmar this month, warning the move coincides with an International Court of Justice ruling and puts deportees at serious risk of persecution amid ongoing civil conflict. Rights groups say the government must demonstrate that returns are genuinely voluntary. The case has drawn sharp international criticism and renewed scrutiny of Malaysia's refugee and asylum policies. [Source](https://www.hrw.org/news/2026/12/02/malaysia-thousands-face-deportation-to-myanmar)
+
+> [!note]- Science: NASA releases BridgeRNA AI model for studying human gene expression in space (Universe Magazine)
+> NASA made its BridgeRNA AI model publicly available, designed to predict how microgravity alters gene expression by combining sparse ISS experiment data with large terrestrial genomic archives. The release supports research into how spaceflight accelerates muscle loss, cancer biology, and neurodegeneration in astronauts. The model could also advance Earth-based therapeutic development by revealing gravity-sensitive gene regulation mechanisms. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+
+> [!note]- [[12-04-26 Fri]]
 
 > [!note]- AI: EU AI Act synthetic-content marking rules take effect (dentro.de/ai)
 > The EU AI Act's Article 50(2) grace period ended December 2, requiring AI systems on the EU market since before August 2026 to implement machine-readable labelling for synthetic content. The deadline marks the first concrete enforcement milestone for synthetic-media transparency under the landmark regulation. AI developers and media platforms operating in the EU now face compliance obligations or risk fines from Brussels regulators. [Source](https://dentro.de/ai/news/)
