@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-04T05:15
+updated: 2026-12-04T19:03
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: NASA releases BridgeRNA — AI model for studying human gene expression in space (Universe Magazine)
 > NASA has made its BridgeRNA AI model publicly available, trained on gene activity profiles from humans and mice to predict how microgravity alters gene expression even when data is sparse. The release supports ISS research into how spaceflight accelerates muscle loss, cancer biology and neurodegeneration. Separately, Northrop Grumman's Cygnus XL cargo ship docked at the ISS on December 1 with ~11,000 lbs of supplies including a cancer drug delivery experiment. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+
+> **Evening update**
+
+> [!note]- SG/MY: JS-SEZ blueprint and RTS Link set for December launch (Mothership)
+> PM Lawrence Wong and Malaysian PM Anwar Ibrahim are expected to officially launch the Johor-Singapore Special Economic Zone blueprint at this month's bilateral leaders' retreat, as the JB-Singapore Rapid Transit System Link simultaneously targets a December service commencement. Singapore's ministerial committee on the SEZ held its inaugural session in November, signalling active implementation is underway. The twin milestones mark a significant new phase in connectivity and economic integration between the two neighbours. [Source](https://mothership.sg/2026/11/johor-spore-special-economic-zone-launch/)
+
+> [!note]- Malaysia: Anwar vows to negotiate US tariffs as friends (The Star)
+> Prime Minister Anwar Ibrahim said Malaysia will approach upcoming trade negotiations with the United States "as friends," signalling Kuala Lumpur intends to seek a cooperative rather than adversarial path on tariff and technology export issues. The remark comes as Washington tightens chip export enforcement and Malaysia's data centre sector faces scrutiny over alleged Nvidia chip smuggling by firms including Megaspeed. Anwar's framing contrasts with Singapore PM Wong's direct rebuttal of the US tariff case, suggesting varying diplomatic postures within ASEAN. [Source](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/asean-news-headlines-at-10pm-on-thursday-dec-3-2026)
+
+> [!note]- World: Nvidia's Huang denies export law breaches at Senate hearing (NPR)
+> Nvidia CEO Jensen Huang testified before the US Senate Banking Committee on December 3 in a session lasting more than six hours, denying that Nvidia broke export control laws or knowingly diverted chips to China through intermediaries. Senators pressed Huang on the Justice Department's criminal investigation of Malaysian-linked firm Megaspeed and other alleged chip smuggling cases. Bipartisan lawmakers are advancing legislation to further restrict AI chip exports, while the Commerce Department has already barred several firms from purchasing restricted technology. [Source](https://www.nprillinois.org/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security)
+
+> [!note]- World: US, South Korea plan to block China-Russia Peninsula intervention (SBS Korea)
+> The US Forces Korea commander confirmed that the United States and South Korea are actively developing contingency plans to prevent China and Russia from intervening should a conflict erupt on the Korean Peninsula. The disclosure signals a significant evolution in alliance strategy as Washington adapts to a more complex multipolar threat environment. The development comes as a South Korean court prepares to deliver a second-trial verdict in the case against former President Yoon Suk Yeol over the "Pyongyang drone infiltration" incident. [Source](https://news.sbs.co.kr/english/article.do?news_id=N1008877817)
+
+> [!note]- Tech: Cognition raises $3B+ at $78B valuation; AI agent VC surge (AI News)
+> AI coding agent startup Cognition reportedly raised over $3 billion in its latest funding round, pushing its valuation to $78 billion and making it one of the most highly valued private AI companies globally. The raise reflects sustained institutional appetite for autonomous AI agents as enterprises accelerate agentic workflow adoption. Separately, Microsoft offered voluntary buyouts to approximately 60,000 employees with a December 9 decision deadline, adding to a year of significant tech workforce restructuring. [Source](https://aienews.org/digest/2026-12-04/)
+
+> [!note]- Economy: NSA warns AI threatens encryption; Bitcoin drops 10% (Daily AI)
+> The US National Security Agency warned that artificial intelligence breakthroughs pose a credible near-term threat to some existing cryptographic systems, urging accelerated migration to post-quantum encryption standards. Bitcoin fell more than 10% to a two-year low on Thursday as the warning renewed investor concerns about long-term blockchain security, with Anthropic, OpenAI, and Cloudflare reportedly backing US guidance to transition. Saxo Bank's December 4 market brief separately noted OpenAI's annualised revenue came in near $50 billion in November — roughly 20% below its internal Q4 target — pressuring AI sector valuations heading into year-end. [Source](https://dailyai.report/archive/2026-12-04)
 
 > [!note]- [[12-03-26 Thu]]
 
