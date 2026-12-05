@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-05T21:11
+updated: 2026-12-06T07:38
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,54 +60,74 @@ unread: true
 
 ## 2026-12
 
-### [[12-05-26 Sat]]
+### [[12-06-26 Sun]]
 
-> [!note]- AI: Anthropic, OpenAI, Google jointly urge Congress for strict AI limits (Axios)
-> Anthropic, OpenAI, and Google DeepMind simultaneously called on Congress for strict frontier AI regulation, including mandatory risk assessments and independent audits before model releases. Anthropic's CEO Dario Amodei proposed a 60–90-day pause before any new model could be used to train the next one. The coordinated plea signals rare alignment among rival labs on slowing unchecked AI development amid growing safety concerns. [Source](https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea)
+> [!note]- AI: Anthropic pauses frontier model releases, calls for 60–90-day regulatory buffer (Infoworld)
+> Anthropic has paused general releases of new frontier models and delayed pretraining of its next model by at least six weeks, while pushing for federal legislation requiring a 60–90-day waiting period before a more capable model can be used to build the next one. The move follows the December 2 joint plea from Anthropic, OpenAI, and Google DeepMind urging Congress for strict AI limits. Dario Amodei separately proposed giving regulators authority to block AI training runs entirely. [Source](https://www.infoworld.com/article/4255107/anthropic-pauses-frontier-model-releases-seeks-ai-regulation-2.html)
 
-> [!note]- Tech: Amazon confirms ~300-role cut, Goodreads engineering team among affected (TechCrunch)
-> Amazon confirmed a reduction of approximately 300 roles, with Goodreads' Seattle engineering team among those affected. The cuts reflect a broader tech-sector restructuring wave; Robinhood, Dropbox, and Vimeo also announced layoffs this week. Multiple companies cited AI-driven efficiency as a factor in workforce reductions. [Source](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
+> [!note]- Tech: Skydance plans broad 2027 layoffs as Warner Bros. merger targets $6B in cuts (Page 21)
+> Skydance is preparing widespread layoffs in early 2027 as it pursues more than $6 billion in cost savings following its Warner Bros. Discovery merger. The company disputed an earlier reported headcount figure but confirmed restructuring is underway across multiple business units. The move signals deep integration challenges after one of the year's most high-profile entertainment deals. [Source](https://pagetwentyone.com/post/skydance-warner-bros-layoffs-explained)
 
-> [!breaking]- Macro: Bitcoin crashes to 28-month low near $50K on quantum AI encryption fears (TradingNews)
-> Bitcoin fell to roughly $50,000, its lowest level in 28 months, as traders reacted to warnings about AI-driven encryption vulnerabilities that could threaten crypto security. The selloff dragged crypto-linked equities lower, while S&P 500 and Nasdaq also slipped on the week. Gold hovered around $3,730–$3,765/oz as investors rotated to safe-haven assets; markets remain near-certain pricing a Fed rate hike on December 9. [Source](https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd)
+> [!note]- Macro: Gold rises 2% as Bitcoin hits 28-month low near $50K ahead of Fed hike (Archyde)
+> Bitcoin slumped to roughly $50,000 — its lowest level in 28 months — as AI-driven encryption vulnerability fears rattled crypto markets and dragged crypto-linked equities lower. Gold rose approximately 2% to $3,734/oz as investors rotated to safe-haven assets, while Brent crude fell below $91 and the Nasdaq declined 2.4%. Markets are pricing a near-certain Fed 25bps rate hike on December 9. [Source](https://www.archyde.com/gold-prices-rose-amid-crypto-sell-off-before-federal-reserve-decision/)
 
-> [!note]- World: Trump says US-Iran war to end "fairly soon" as Houthi attacks intensify (CNBC)
-> President Trump told reporters the US-Israeli war on Iran would conclude "fairly soon," even as Houthi forces escalated strikes on key ports and Saudi infrastructure. Trump and NATO Secretary-General Rutte jointly urged Russia not to widen its attacks on Ukraine's energy grid. The dual-front pressure comes as the US heads into a week of heavy diplomatic activity. [Source](https://www.cnbc.com/world-politics/)
+> [!note]- World: US and European allies declare readiness for multilateral Ukraine talks; await Russia's date (Particle News)
+> The US, EU, E5, NATO, and Ukraine issued a joint statement declaring full alignment and readiness to begin multilateral peace negotiations, calling on Russia to agree on a date for talks. Russia has not confirmed participation and reportedly rejects a ceasefire as a precondition, while Russian missile and drone strikes on Ukrainian regions continued through the weekend. The statement marks the most coordinated Western diplomatic push of the year. [Source](https://particle.news/story/us-and-european-partners-say-they-are-ready-for-multilateral-talks-with-russia)
 
-> [!note]- Malaysia: HRW calls on Malaysia to halt deportation of 7,000 to Myanmar (Human Rights Watch)
-> Human Rights Watch called on Malaysia to suspend its plan to deport nearly 7,000 people to Myanmar this month, warning the move coincides with an International Court of Justice ruling and puts deportees at serious risk of persecution amid ongoing civil conflict. Rights groups say the government must demonstrate that returns are genuinely voluntary. The case has drawn sharp international criticism and renewed scrutiny of Malaysia's refugee and asylum policies. [Source](https://www.hrw.org/news/2026/12/02/malaysia-thousands-face-deportation-to-myanmar)
+> [!note]- Malaysia: Malaysia-Singapore update Johor Strait boundary in first major maritime pact since 1995 (Malay Mail)
+> Malaysia and Singapore signed a supplementary agreement updating coordinates of their Johor Strait territorial waters boundary at the 13th Leaders' Retreat in Tambun, Perak — the first significant maritime update since 1995. The two sides also exchanged a nuclear safety memorandum and advanced energy cooperation, including cross-border electricity trading and a potential second interconnector by 2030. PM Anwar Ibrahim said Malaysia will stand firm on border issues while keeping talks productive. [Source](https://malaymail.com/news/malaysia/2026/12/05/malaysia-singapore-update-johor-strait-boundary-coordinates-in-new-pact-say-anwar-and-wong/246072)
 
-> [!note]- Science: NASA releases BridgeRNA AI model for studying human gene expression in space (Universe Magazine)
-> NASA made its BridgeRNA AI model publicly available, designed to predict how microgravity alters gene expression by combining sparse ISS experiment data with large terrestrial genomic archives. The release supports research into how spaceflight accelerates muscle loss, cancer biology, and neurodegeneration in astronauts. The model could also advance Earth-based therapeutic development by revealing gravity-sensitive gene regulation mechanisms. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+> [!note]- Science: ISS brain organoid study shows spaceflight triggers Alzheimer's-linked molecular changes (Distilinfo)
+> UC San Diego researchers reported that brain organoids grown aboard the ISS for 40 days exhibited distinct molecular changes in Alzheimer's-related biological processes, with different inherited genetic mutations producing varied responses in microgravity. The study, published in Science Advances on November 25, could inform both astronaut health protocols and Earth-based Alzheimer's therapy development. It is part of a broader ISS effort examining how spaceflight accelerates neurodegeneration, muscle loss, and cancer. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
 
-> **Evening update**
-
-> [!note]- SG & Malaysia: Anwar and Wong meet in Ipoh, advance maritime ties (NST)
-> Prime Ministers Anwar Ibrahim and Lawrence Wong co-chaired the 13th Malaysia-Singapore Annual Leaders' Retreat in Tambun, Ipoh. The two leaders reaffirmed commitment to bilateral cooperation on environmental sustainability, education, and social development. Anwar said "significant progress" had been made on longstanding maritime boundary issues. Malaysia will support Singapore's ASEAN chairmanship in 2027. [Source](https://www.nst.com.my/news/regional/2026/12/1592823/anwar-malaysia-singapore-make-progress-longstanding-issues)
-
-> [!note]- Malaysia: Malaysia-Singapore advance ASEAN Power Grid energy cooperation (The Sun)
-> At the leaders' retreat, Malaysia and Singapore deepened energy cooperation with a focus on advancing the ASEAN Power Grid interconnection. The push builds on Malaysia's role as a central node in Southeast Asian electricity infrastructure and accelerates regional energy security goals. The agreement positions both countries ahead of the wider ASEAN energy integration agenda. [Source](https://thesun.my/news/malaysia-singapore-deepen-energy-cooperation-to-advance-asean-power-grid/)
-
-> [!breaking]- World: China tunnel fire kills 26, dozens trapped in vehicles (AA)
-> A fire broke out in a highway tunnel in eastern China, killing at least 26 people and injuring dozens more. Reports indicate a truck ignited inside the tunnel, trapping vehicles and preventing evacuation. Emergency services mounted a large-scale rescue operation. The incident has renewed questions about tunnel safety standards and emergency response capacity in China. [Source](https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543)
-
-> [!note]- World: EU adopts new Russia sanctions; Kyiv missile strike kills 2 (Euronews)
-> The EU approved a fresh package of sanctions targeting Russia over continued attacks on Ukrainian civilians. Separately, a Russian missile strike on Kyiv killed two people and wounded at least 11 others on Saturday. The measures come as Western allies continue to voice support for Ukraine while prospects for a diplomatic resolution remain distant. [Source](https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-morning)
-
-> [!note]- Tech: AI stocks slide on OpenAI revenue miss; Anthropic delays next model (Bloomberg)
-> A Wall Street Journal report that OpenAI is falling behind its internal Q4 revenue targets triggered a broad selloff in AI-linked equities, wiping out the week's gains. Anthropic separately delayed its next model release by six weeks, citing self-improvement safety concerns disclosed to the SEC. DeepSeek also indicated it may curtail open-source releases over safety risks, adding to investor unease across the AI sector. [Source](https://bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report)
-
-> [!note]- Economy: OECD lifts 2026 growth forecast to 3.2% despite energy shock (CNBC)
-> The OECD upgraded its 2026 global growth forecast from 2.9% to 3.2%, crediting resilient US and Chinese economic performance despite an ongoing energy shock. However, the OECD warned that the world's economic "buffers are wearing thin" amid rising sovereign debt, persistent inflation, and an AI-driven market selloff risk. A combined equity correction and high energy price scenario could shave 0.7 percentage points off 2027 global growth. [Source](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
-
-> [!breaking]- Macro: US sheds 6K jobs; Nasdaq −2.4%; Bitcoin tumbles to $45K (Eastern Herald)
-> The November US jobs report released Friday showed employers cut 6,000 positions — the first net monthly job loss in over a year — while unemployment dipped to 4.0%. The Nasdaq Composite fell 2.37% to 24,187 and the S&P 500 dropped 1.47% to 7,297, with Nvidia leading AI-sector losses at −8%. Bitcoin fell further to approximately $45,000 — down ~25% on the month and extending a two-year low — while gold rose to around $3,785/oz on safe-haven demand heading into the December 9 Fed meeting. [Source](https://easternherald.com/market/stock-market-today-december-5-2026/)
-
-> [!breaking]- World: Trump, Putin, Xi hold unprecedented trilateral summit in Shenzhen (The Hawk)
-> US President Trump, Russian President Putin, and Chinese President Xi Jinping held a trilateral summit in Shenzhen on Saturday — the first three-way meeting of these leaders — in what analysts describe as an extraordinary attempt to shape a new global order. Observers say the summit signals reluctance among major powers to accept a genuinely multipolar world, with the three countries instead seeking to carve out a great-power arrangement. The meeting comes against the backdrop of the ongoing Russia-Ukraine war and the US-Iran conflict, raising sharp questions about the future of Western alliances and NATO cohesion. [Source](https://www.thehawk.in/news/world/geopolitics/trump-putin-xi-summit-reflects-reluctance-to-acknowledge-shifting-global-power-dynamics)
-
-> [!note]- Nike (NKE): $34.74, −3.7% Fri; loss −$1,700; Moody's cuts to A3 (CNBC)
-> Nike (NKE) closed at $34.74 on Friday December 4, down 3.7% on the session and roughly 51% below its average acquisition cost of $71.69 — 46 shares carry an unrealised loss of approximately −$1,700 (−$36.95/share). Moody's downgraded Nike's senior unsecured credit rating to A3 from A2 on December 4, maintaining a negative outlook and citing a prolonged brand turnaround and weak free cash flow in Greater China. Wall Street Zen separately upgraded to Hold from Sell on December 5; consensus now stands at 1 Strong Buy, 8 Buy, 22 Hold, 11 Sell with a mean price target of $40.75. [Source](https://cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html)
+> [!note]- [[12-05-26 Sat]]
+>
+> > [!note]- AI: Anthropic, OpenAI, Google jointly urge Congress for strict AI limits (Axios)
+> > Anthropic, OpenAI, and Google DeepMind simultaneously called on Congress for strict frontier AI regulation, including mandatory risk assessments and independent audits before model releases. Anthropic's CEO Dario Amodei proposed a 60–90-day pause before any new model could be used to train the next one. The coordinated plea signals rare alignment among rival labs on slowing unchecked AI development amid growing safety concerns. [Source](https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea)
+>
+> > [!note]- Tech: Amazon confirms ~300-role cut, Goodreads engineering team among affected (TechCrunch)
+> > Amazon confirmed a reduction of approximately 300 roles, with Goodreads' Seattle engineering team among those affected. The cuts reflect a broader tech-sector restructuring wave; Robinhood, Dropbox, and Vimeo also announced layoffs this week. Multiple companies cited AI-driven efficiency as a factor in workforce reductions. [Source](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
+>
+> > [!breaking]- Macro: Bitcoin crashes to 28-month low near $50K on quantum AI encryption fears (TradingNews)
+> > Bitcoin fell to roughly $50,000, its lowest level in 28 months, as traders reacted to warnings about AI-driven encryption vulnerabilities that could threaten crypto security. The selloff dragged crypto-linked equities lower, while S&P 500 and Nasdaq also slipped on the week. Gold hovered around $3,730–$3,765/oz as investors rotated to safe-haven assets; markets remain near-certain pricing a Fed rate hike on December 9. [Source](https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd)
+>
+> > [!note]- World: Trump says US-Iran war to end "fairly soon" as Houthi attacks intensify (CNBC)
+> > President Trump told reporters the US-Israeli war on Iran would conclude "fairly soon," even as Houthi forces escalated strikes on key ports and Saudi infrastructure. Trump and NATO Secretary-General Rutte jointly urged Russia not to widen its attacks on Ukraine's energy grid. The dual-front pressure comes as the US heads into a week of heavy diplomatic activity. [Source](https://www.cnbc.com/world-politics/)
+>
+> > [!note]- Malaysia: HRW calls on Malaysia to halt deportation of 7,000 to Myanmar (Human Rights Watch)
+> > Human Rights Watch called on Malaysia to suspend its plan to deport nearly 7,000 people to Myanmar this month, warning the move coincides with an International Court of Justice ruling and puts deportees at serious risk of persecution amid ongoing civil conflict. Rights groups say the government must demonstrate that returns are genuinely voluntary. The case has drawn sharp international criticism and renewed scrutiny of Malaysia's refugee and asylum policies. [Source](https://www.hrw.org/news/2026/12/02/malaysia-thousands-face-deportation-to-myanmar)
+>
+> > [!note]- Science: NASA releases BridgeRNA AI model for studying human gene expression in space (Universe Magazine)
+> > NASA made its BridgeRNA AI model publicly available, designed to predict how microgravity alters gene expression by combining sparse ISS experiment data with large terrestrial genomic archives. The release supports research into how spaceflight accelerates muscle loss, cancer biology, and neurodegeneration in astronauts. The model could also advance Earth-based therapeutic development by revealing gravity-sensitive gene regulation mechanisms. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+>
+> > **Evening update**
+>
+> > [!note]- SG & Malaysia: Anwar and Wong meet in Ipoh, advance maritime ties (NST)
+> > Prime Ministers Anwar Ibrahim and Lawrence Wong co-chaired the 13th Malaysia-Singapore Annual Leaders' Retreat in Tambun, Ipoh. The two leaders reaffirmed commitment to bilateral cooperation on environmental sustainability, education, and social development. Anwar said "significant progress" had been made on longstanding maritime boundary issues. Malaysia will support Singapore's ASEAN chairmanship in 2027. [Source](https://www.nst.com.my/news/regional/2026/12/1592823/anwar-malaysia-singapore-make-progress-longstanding-issues)
+>
+> > [!note]- Malaysia: Malaysia-Singapore advance ASEAN Power Grid energy cooperation (The Sun)
+> > At the leaders' retreat, Malaysia and Singapore deepened energy cooperation with a focus on advancing the ASEAN Power Grid interconnection. The push builds on Malaysia's role as a central node in Southeast Asian electricity infrastructure and accelerates regional energy security goals. The agreement positions both countries ahead of the wider ASEAN energy integration agenda. [Source](https://thesun.my/news/malaysia-singapore-deepen-energy-cooperation-to-advance-asean-power-grid/)
+>
+> > [!breaking]- World: China tunnel fire kills 26, dozens trapped in vehicles (AA)
+> > A fire broke out in a highway tunnel in eastern China, killing at least 26 people and injuring dozens more. Reports indicate a truck ignited inside the tunnel, trapping vehicles and preventing evacuation. Emergency services mounted a large-scale rescue operation. The incident has renewed questions about tunnel safety standards and emergency response capacity in China. [Source](https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543)
+>
+> > [!note]- World: EU adopts new Russia sanctions; Kyiv missile strike kills 2 (Euronews)
+> > The EU approved a fresh package of sanctions targeting Russia over continued attacks on Ukrainian civilians. Separately, a Russian missile strike on Kyiv killed two people and wounded at least 11 others on Saturday. The measures come as Western allies continue to voice support for Ukraine while prospects for a diplomatic resolution remain distant. [Source](https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-morning)
+>
+> > [!note]- Tech: AI stocks slide on OpenAI revenue miss; Anthropic delays next model (Bloomberg)
+> > A Wall Street Journal report that OpenAI is falling behind its internal Q4 revenue targets triggered a broad selloff in AI-linked equities, wiping out the week's gains. Anthropic separately delayed its next model release by six weeks, citing self-improvement safety concerns disclosed to the SEC. DeepSeek also indicated it may curtail open-source releases over safety risks, adding to investor unease across the AI sector. [Source](https://bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report)
+>
+> > [!note]- Economy: OECD lifts 2026 growth forecast to 3.2% despite energy shock (CNBC)
+> > The OECD upgraded its 2026 global growth forecast from 2.9% to 3.2%, crediting resilient US and Chinese economic performance despite an ongoing energy shock. However, the OECD warned that the world's economic "buffers are wearing thin" amid rising sovereign debt, persistent inflation, and an AI-driven market selloff risk. A combined equity correction and high energy price scenario could shave 0.7 percentage points off 2027 global growth. [Source](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
+>
+> > [!breaking]- Macro: US sheds 6K jobs; Nasdaq −2.4%; Bitcoin tumbles to $45K (Eastern Herald)
+> > The November US jobs report released Friday showed employers cut 6,000 positions — the first net monthly job loss in over a year — while unemployment dipped to 4.0%. The Nasdaq Composite fell 2.37% to 24,187 and the S&P 500 dropped 1.47% to 7,297, with Nvidia leading AI-sector losses at −8%. Bitcoin fell further to approximately $45,000 — down ~25% on the month and extending a two-year low — while gold rose to around $3,785/oz on safe-haven demand heading into the December 9 Fed meeting. [Source](https://easternherald.com/market/stock-market-today-december-5-2026/)
+>
+> > [!breaking]- World: Trump, Putin, Xi hold unprecedented trilateral summit in Shenzhen (The Hawk)
+> > US President Trump, Russian President Putin, and Chinese President Xi Jinping held a trilateral summit in Shenzhen on Saturday — the first three-way meeting of these leaders — in what analysts describe as an extraordinary attempt to shape a new global order. Observers say the summit signals reluctance among major powers to accept a genuinely multipolar world, with the three countries instead seeking to carve out a great-power arrangement. The meeting comes against the backdrop of the ongoing Russia-Ukraine war and the US-Iran conflict, raising sharp questions about the future of Western alliances and NATO cohesion. [Source](https://www.thehawk.in/news/world/geopolitics/trump-putin-xi-summit-reflects-reluctance-to-acknowledge-shifting-global-power-dynamics)
+>
+> > [!note]- Nike (NKE): $34.74, −3.7% Fri; loss −$1,700; Moody's cuts to A3 (CNBC)
+> > Nike (NKE) closed at $34.74 on Friday December 4, down 3.7% on the session and roughly 51% below its average acquisition cost of $71.69 — 46 shares carry an unrealised loss of approximately −$1,700 (−$36.95/share). Moody's downgraded Nike's senior unsecured credit rating to A3 from A2 on December 4, maintaining a negative outlook and citing a prolonged brand turnaround and weak free cash flow in Greater China. Wall Street Zen separately upgraded to Hold from Sell on December 5; consensus now stands at 1 Strong Buy, 8 Buy, 22 Hold, 11 Sell with a mean price target of $40.75. [Source](https://cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html)
 
 > [!note]- [[12-04-26 Fri]]
 
