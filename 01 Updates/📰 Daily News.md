@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-05T05:14
+updated: 2026-12-05T19:04
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: NASA releases BridgeRNA AI model for studying human gene expression in space (Universe Magazine)
 > NASA made its BridgeRNA AI model publicly available, designed to predict how microgravity alters gene expression by combining sparse ISS experiment data with large terrestrial genomic archives. The release supports research into how spaceflight accelerates muscle loss, cancer biology, and neurodegeneration in astronauts. The model could also advance Earth-based therapeutic development by revealing gravity-sensitive gene regulation mechanisms. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Anwar and Wong meet in Ipoh, advance maritime ties (NST)
+> Prime Ministers Anwar Ibrahim and Lawrence Wong co-chaired the 13th Malaysia-Singapore Annual Leaders' Retreat in Tambun, Ipoh. The two leaders reaffirmed commitment to bilateral cooperation on environmental sustainability, education, and social development. Anwar said "significant progress" had been made on longstanding maritime boundary issues. Malaysia will support Singapore's ASEAN chairmanship in 2027. [Source](https://www.nst.com.my/news/regional/2026/12/1592823/anwar-malaysia-singapore-make-progress-longstanding-issues)
+
+> [!note]- Malaysia: Malaysia-Singapore advance ASEAN Power Grid energy cooperation (The Sun)
+> At the leaders' retreat, Malaysia and Singapore deepened energy cooperation with a focus on advancing the ASEAN Power Grid interconnection. The push builds on Malaysia's role as a central node in Southeast Asian electricity infrastructure and accelerates regional energy security goals. The agreement positions both countries ahead of the wider ASEAN energy integration agenda. [Source](https://thesun.my/news/malaysia-singapore-deepen-energy-cooperation-to-advance-asean-power-grid/)
+
+> [!breaking]- World: China tunnel fire kills 26, dozens trapped in vehicles (AA)
+> A fire broke out in a highway tunnel in eastern China, killing at least 26 people and injuring dozens more. Reports indicate a truck ignited inside the tunnel, trapping vehicles and preventing evacuation. Emergency services mounted a large-scale rescue operation. The incident has renewed questions about tunnel safety standards and emergency response capacity in China. [Source](https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543)
+
+> [!note]- World: EU adopts new Russia sanctions; Kyiv missile strike kills 2 (Euronews)
+> The EU approved a fresh package of sanctions targeting Russia over continued attacks on Ukrainian civilians. Separately, a Russian missile strike on Kyiv killed two people and wounded at least 11 others on Saturday. The measures come as Western allies continue to voice support for Ukraine while prospects for a diplomatic resolution remain distant. [Source](https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-morning)
+
+> [!note]- Tech: AI stocks slide on OpenAI revenue miss; Anthropic delays next model (Bloomberg)
+> A Wall Street Journal report that OpenAI is falling behind its internal Q4 revenue targets triggered a broad selloff in AI-linked equities, wiping out the week's gains. Anthropic separately delayed its next model release by six weeks, citing self-improvement safety concerns disclosed to the SEC. DeepSeek also indicated it may curtail open-source releases over safety risks, adding to investor unease across the AI sector. [Source](https://bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report)
+
+> [!note]- Economy: OECD lifts 2026 growth forecast to 3.2% despite energy shock (CNBC)
+> The OECD upgraded its 2026 global growth forecast from 2.9% to 3.2%, crediting resilient US and Chinese economic performance despite an ongoing energy shock. However, the OECD warned that the world's economic "buffers are wearing thin" amid rising sovereign debt, persistent inflation, and an AI-driven market selloff risk. A combined equity correction and high energy price scenario could shave 0.7 percentage points off 2027 global growth. [Source](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
 
 > [!note]- [[12-04-26 Fri]]
 
