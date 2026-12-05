@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-05T19:04
+updated: 2026-12-05T21:11
 topic: daily news
 frequency: daily
 ongoing: false
@@ -99,6 +99,15 @@ unread: true
 
 > [!note]- Economy: OECD lifts 2026 growth forecast to 3.2% despite energy shock (CNBC)
 > The OECD upgraded its 2026 global growth forecast from 2.9% to 3.2%, crediting resilient US and Chinese economic performance despite an ongoing energy shock. However, the OECD warned that the world's economic "buffers are wearing thin" amid rising sovereign debt, persistent inflation, and an AI-driven market selloff risk. A combined equity correction and high energy price scenario could shave 0.7 percentage points off 2027 global growth. [Source](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
+
+> [!breaking]- Macro: US sheds 6K jobs; Nasdaq −2.4%; Bitcoin tumbles to $45K (Eastern Herald)
+> The November US jobs report released Friday showed employers cut 6,000 positions — the first net monthly job loss in over a year — while unemployment dipped to 4.0%. The Nasdaq Composite fell 2.37% to 24,187 and the S&P 500 dropped 1.47% to 7,297, with Nvidia leading AI-sector losses at −8%. Bitcoin fell further to approximately $45,000 — down ~25% on the month and extending a two-year low — while gold rose to around $3,785/oz on safe-haven demand heading into the December 9 Fed meeting. [Source](https://easternherald.com/market/stock-market-today-december-5-2026/)
+
+> [!breaking]- World: Trump, Putin, Xi hold unprecedented trilateral summit in Shenzhen (The Hawk)
+> US President Trump, Russian President Putin, and Chinese President Xi Jinping held a trilateral summit in Shenzhen on Saturday — the first three-way meeting of these leaders — in what analysts describe as an extraordinary attempt to shape a new global order. Observers say the summit signals reluctance among major powers to accept a genuinely multipolar world, with the three countries instead seeking to carve out a great-power arrangement. The meeting comes against the backdrop of the ongoing Russia-Ukraine war and the US-Iran conflict, raising sharp questions about the future of Western alliances and NATO cohesion. [Source](https://www.thehawk.in/news/world/geopolitics/trump-putin-xi-summit-reflects-reluctance-to-acknowledge-shifting-global-power-dynamics)
+
+> [!note]- Nike (NKE): $34.74, −3.7% Fri; loss −$1,700; Moody's cuts to A3 (CNBC)
+> Nike (NKE) closed at $34.74 on Friday December 4, down 3.7% on the session and roughly 51% below its average acquisition cost of $71.69 — 46 shares carry an unrealised loss of approximately −$1,700 (−$36.95/share). Moody's downgraded Nike's senior unsecured credit rating to A3 from A2 on December 4, maintaining a negative outlook and citing a prolonged brand turnaround and weak free cash flow in Greater China. Wall Street Zen separately upgraded to Hold from Sell on December 5; consensus now stands at 1 Strong Buy, 8 Buy, 22 Hold, 11 Sell with a mean price target of $40.75. [Source](https://cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html)
 
 > [!note]- [[12-04-26 Fri]]
 
