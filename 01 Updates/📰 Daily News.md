@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-06T19:03
+updated: 2026-12-06T21:10
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,9 @@ unread: true
 
 > [!note]- Science: ISS brain organoid study shows spaceflight triggers Alzheimer's-linked molecular changes (Distilinfo)
 > UC San Diego researchers reported that brain organoids grown aboard the ISS for 40 days exhibited distinct molecular changes in Alzheimer's-related biological processes, with different inherited genetic mutations producing varied responses in microgravity. The study, published in Science Advances on November 25, could inform both astronaut health protocols and Earth-based Alzheimer's therapy development. It is part of a broader ISS effort examining how spaceflight accelerates neurodegeneration, muscle loss, and cancer. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
+
+> [!note]- Nike (NKE): $34.74 Fri close; unrealised −$1,700; Cantor cuts PT to $33 (MarketBeat)
+> Nike (NKE) closed at $34.74 on Friday December 5 — markets are closed Sunday. At 46 shares versus average cost $71.69, the unrealised loss stands at −$1,700 (−$36.95/share). Cantor Fitzgerald cut its price target to $33 from $38 and keeps a Neutral rating; Zacks and Wall Street Zen both upgraded to Hold ahead of Q2 fiscal earnings due December 17. Analyst consensus: 1 Strong Buy, 8 Buy, 22 Hold, 11 Sell; mean target $40.75. [Source](https://www.marketbeat.com/instant-alerts/analyst-nike-nyse-nke-stock-rating-raised-to-hold-at-wall-street-zen-2026-12-05/)
 
 > **Evening update**
 
