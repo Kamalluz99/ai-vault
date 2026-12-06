@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-06T07:38
+updated: 2026-12-06T19:03
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: ISS brain organoid study shows spaceflight triggers Alzheimer's-linked molecular changes (Distilinfo)
 > UC San Diego researchers reported that brain organoids grown aboard the ISS for 40 days exhibited distinct molecular changes in Alzheimer's-related biological processes, with different inherited genetic mutations producing varied responses in microgravity. The study, published in Science Advances on November 25, could inform both astronaut health protocols and Earth-based Alzheimer's therapy development. It is part of a broader ISS effort examining how spaceflight accelerates neurodegeneration, muscle loss, and cancer. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: JB-Singapore RTS Link clears key hurdles ahead of Feb 2027 opening (AsiaOne)
+> The Johor Bahru-Singapore Rapid Transit System Link has cleared significant operational and regulatory milestones and remains on track to open in February 2027. The cross-border rail link will connect Bukit Chagar in JB to Woodlands North in Singapore, cutting the daily Causeway commute to minutes. It represents the most consequential bilateral transport upgrade in decades and was a highlight of the 13th Leaders' Retreat. [Source](https://www.asiaone.com/)
+
+> [!note]- Malaysia: Malaysia-Singapore advance aviation study as MAS, SIA passenger traffic grows (Malay Mail)
+> Malaysia and Singapore progressed a bilateral aviation study at the Leaders' Retreat, as passenger volumes on Malaysia Airlines and Singapore Airlines routes continue to recover strongly. The study aims to streamline capacity, airspace coordination, and route planning between the two countries. Greater air connectivity is seen as a key pillar of the broader economic integration underpinned by the Johor-Singapore Special Economic Zone. [Source](https://www.malaymail.com/news/world/2026/12/05/malaysia-singapore-advance-aviation-study-as-mas-sia-traffic-grow/246061)
+
+> [!note]- World: Fort Hood shooter Nidal Hasan executed after Supreme Court refuses stay (Euronews)
+> Major Nidal Hasan, who killed 13 people and wounded more than 30 in the 2009 Fort Hood mass shooting, was executed by firing squad on Sunday after the US Supreme Court declined to issue a last-minute stay. The case drew renewed public attention this week amid a broader debate over the military death penalty. It marks one of the most prominent military executions in modern US history. [Source](https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning)
+
+> [!note]- World: Militants seize hostages at Canadian-run Pakistan mine, killing 8 (Newslocker)
+> Armed militants attacked a Canadian-operated gold mine in Pakistan, killing eight people including foreign workers and taking others hostage. Security forces launched a large-scale rescue operation as the standoff extended into Sunday. The attack underscores the persistent security risks facing foreign extraction operations in Pakistan's volatile northwest. [Source](https://www.newslocker.com/en-uk/news/world_news/morning-briefing-dec-6-2026/)
+
+> [!note]- Tech: France voids municipal election over AI deepfake of sitting mayor (AI Weekly)
+> A French municipal election has been annulled after an AI-generated deepfake video of the incumbent mayor circulated widely during the campaign's final days and was ruled to have influenced the outcome. The ruling sets a significant precedent in both European election law and AI governance. It is the first known case of a deepfake directly voiding an election result in a Western democracy. [Source](https://aiweekly.co/)
+
+> [!note]- Economy: Nvidia plunges 7.8% as AI jitters mount ahead of December 9 Fed rate hike (MarketAlleys)
+> Nvidia shares fell 7.81% to $138.81, their steepest single-day drop in weeks, after the company delayed its quarterly 10-Q filing past its deadline. The selloff dragged broader AI-linked equities and the Nasdaq down 2.4%. Markets are now near-certain pricing a 25bps Fed rate hike on December 9, adding to pressure across growth stocks. [Source](https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-06)
 
 > [!note]- [[12-05-26 Sat]]
 >
