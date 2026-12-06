@@ -1,5 +1,9 @@
 ---
+<<<<<<< HEAD
 updated: 2026-12-06T21:10
+=======
+updated: 2026-12-07T05:15
+>>>>>>> dc74058 (chore: daily news digest [12-07-26])
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,48 +64,68 @@ unread: true
 
 ## 2026-12
 
-### [[12-06-26 Sun]]
+### [[12-07-26 Mon]]
 
-> [!note]- AI: Anthropic pauses frontier model releases, calls for 60–90-day regulatory buffer (Infoworld)
-> Anthropic has paused general releases of new frontier models and delayed pretraining of its next model by at least six weeks, while pushing for federal legislation requiring a 60–90-day waiting period before a more capable model can be used to build the next one. The move follows the December 2 joint plea from Anthropic, OpenAI, and Google DeepMind urging Congress for strict AI limits. Dario Amodei separately proposed giving regulators authority to block AI training runs entirely. [Source](https://www.infoworld.com/article/4255107/anthropic-pauses-frontier-model-releases-seeks-ai-regulation-2.html)
+> [!note]- AI: Bill Gates proposes 7 AI safeguards to Congress, urges mandatory pre-release testing (TokenPost)
+> Bill Gates sent Congress an open letter with seven AI regulation proposals, including mandatory pre-release safety assessments for frontier models, standards for minors' chatbot use, and an independent AI safety oversight body. Gates argued that self-regulation by AI labs is insufficient and that bipartisan federal action is needed before capabilities outpace governance. The letter follows a week of coordinated industry calls for AI limits from Anthropic, OpenAI, and Google. [Source](https://www.tokenpost.com/news/regulation/68393)
 
-> [!note]- Tech: Skydance plans broad 2027 layoffs as Warner Bros. merger targets $6B in cuts (Page 21)
-> Skydance is preparing widespread layoffs in early 2027 as it pursues more than $6 billion in cost savings following its Warner Bros. Discovery merger. The company disputed an earlier reported headcount figure but confirmed restructuring is underway across multiple business units. The move signals deep integration challenges after one of the year's most high-profile entertainment deals. [Source](https://pagetwentyone.com/post/skydance-warner-bros-layoffs-explained)
+> [!note]- Tech: Amazon announces new layoffs as AI-driven restructuring accelerates across tech industry (CrowdFund Insider)
+> Amazon confirmed another round of layoffs affecting fewer than 1,000 white-collar employees, framed explicitly around AI-driven efficiency gains reducing demand for certain roles. The move follows Goodreads engineering cuts earlier this month and reflects a broader industry pattern: Microsoft is offering buyouts to up to 7% of its workforce, and Flock is cutting 28% of staff. AI-driven automation is increasingly cited as a structural factor, not just a cost-reduction exercise. [Source](https://www.crowdfundinsider.com/2026/12/327154-amazon-announces-layoffs-as-ai-adoption-fuels-tech-industry-restructuring/)
 
-> [!note]- Macro: Gold rises 2% as Bitcoin hits 28-month low near $50K ahead of Fed hike (Archyde)
-> Bitcoin slumped to roughly $50,000 — its lowest level in 28 months — as AI-driven encryption vulnerability fears rattled crypto markets and dragged crypto-linked equities lower. Gold rose approximately 2% to $3,734/oz as investors rotated to safe-haven assets, while Brent crude fell below $91 and the Nasdaq declined 2.4%. Markets are pricing a near-certain Fed 25bps rate hike on December 9. [Source](https://www.archyde.com/gold-prices-rose-amid-crypto-sell-off-before-federal-reserve-decision/)
+> [!note]- Macro: Markets enter "Fed Week" with Bitcoin near 28-month lows, gold at $3,730 as Dec 9 hike looms (NordFX)
+> Crypto markets head into the pivotal Federal Reserve decision week (Dec 9) with Bitcoin still near $50,000–$52,000 — a 28-month low hit last week after AI-driven quantum encryption fears and ETF outflows. Gold is holding near $3,730/oz, bolstered by safe-haven demand. Analysts warn the anticipated 25bps hike could add further pressure to both crypto and growth stocks this week. [Source](https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-07-11-2026)
 
-> [!note]- World: US and European allies declare readiness for multilateral Ukraine talks; await Russia's date (Particle News)
-> The US, EU, E5, NATO, and Ukraine issued a joint statement declaring full alignment and readiness to begin multilateral peace negotiations, calling on Russia to agree on a date for talks. Russia has not confirmed participation and reportedly rejects a ceasefire as a precondition, while Russian missile and drone strikes on Ukrainian regions continued through the weekend. The statement marks the most coordinated Western diplomatic push of the year. [Source](https://particle.news/story/us-and-european-partners-say-they-are-ready-for-multilateral-talks-with-russia)
+> [!note]- World: EU declares "new era" in Europe-Gulf ties as Iran war reshapes Middle East diplomacy (Euronews)
+> At a weekend summit, EU officials described a "new era" in Europe-Gulf relations as the ongoing US-Israeli war on Iran restructures Middle East alignments. Turkey called for regional security self-reliance, while former US Secretary of State Hillary Clinton urged Gulf states at the Doha Forum to present a united front in pushing Washington toward a Strait of Hormuz resolution. The war, now nearly ten months old, is driving unprecedented diplomatic realignment between Europe and Gulf powers. [Source](https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel)
 
-> [!note]- Malaysia: Malaysia-Singapore update Johor Strait boundary in first major maritime pact since 1995 (Malay Mail)
-> Malaysia and Singapore signed a supplementary agreement updating coordinates of their Johor Strait territorial waters boundary at the 13th Leaders' Retreat in Tambun, Perak — the first significant maritime update since 1995. The two sides also exchanged a nuclear safety memorandum and advanced energy cooperation, including cross-border electricity trading and a potential second interconnector by 2030. PM Anwar Ibrahim said Malaysia will stand firm on border issues while keeping talks productive. [Source](https://malaymail.com/news/malaysia/2026/12/05/malaysia-singapore-update-johor-strait-boundary-coordinates-in-new-pact-say-anwar-and-wong/246072)
+> [!note]- Malaysia: PM Anwar heads to Thailand to advance cross-border trade, transport, and border security (Malay Mail)
+> Prime Minister Anwar Ibrahim is visiting Thailand today to review progress on border security, transport connectivity, and trade cooperation, with both governments aiming for concrete outcomes. The visit follows Anwar's successful Leaders' Retreat with Singapore last week, maintaining Malaysia's bilateral engagement momentum. Cross-border railway and road connectivity between southern Thailand and northern Malaysia is expected to be a key agenda item. [Source](https://malaymail.com/news/malaysia/2026/12/06/anwars-thailand-visit-tomorrow-puts-cross-border-trade-and-transport-connectivity-in-focus/246203)
 
-> [!note]- Science: ISS brain organoid study shows spaceflight triggers Alzheimer's-linked molecular changes (Distilinfo)
-> UC San Diego researchers reported that brain organoids grown aboard the ISS for 40 days exhibited distinct molecular changes in Alzheimer's-related biological processes, with different inherited genetic mutations producing varied responses in microgravity. The study, published in Science Advances on November 25, could inform both astronaut health protocols and Earth-based Alzheimer's therapy development. It is part of a broader ISS effort examining how spaceflight accelerates neurodegeneration, muscle loss, and cancer. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
+> [!note]- Science: Nearby triple-star system 28 light-years away defies orbital stability models (Starlust)
+> Astronomers have identified a triple-star system just 28 light-years from Earth that appears to violate established models of long-term orbital stability — it should gravitationally destabilize over time, yet persists. The discovery raises new questions about the formation and long-term dynamics of multi-star systems at close range. At 28 light-years, it is one of the nearest complex stellar systems known and will be a primary target for follow-up observation. [Source](https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed)
 
-> [!note]- Nike (NKE): $34.74 Fri close; unrealised −$1,700; Cantor cuts PT to $33 (MarketBeat)
-> Nike (NKE) closed at $34.74 on Friday December 5 — markets are closed Sunday. At 46 shares versus average cost $71.69, the unrealised loss stands at −$1,700 (−$36.95/share). Cantor Fitzgerald cut its price target to $33 from $38 and keeps a Neutral rating; Zacks and Wall Street Zen both upgraded to Hold ahead of Q2 fiscal earnings due December 17. Analyst consensus: 1 Strong Buy, 8 Buy, 22 Hold, 11 Sell; mean target $40.75. [Source](https://www.marketbeat.com/instant-alerts/analyst-nike-nyse-nke-stock-rating-raised-to-hold-at-wall-street-zen-2026-12-05/)
-
-> **Evening update**
-
-> [!note]- SG & Malaysia: JB-Singapore RTS Link clears key hurdles ahead of Feb 2027 opening (AsiaOne)
-> The Johor Bahru-Singapore Rapid Transit System Link has cleared significant operational and regulatory milestones and remains on track to open in February 2027. The cross-border rail link will connect Bukit Chagar in JB to Woodlands North in Singapore, cutting the daily Causeway commute to minutes. It represents the most consequential bilateral transport upgrade in decades and was a highlight of the 13th Leaders' Retreat. [Source](https://www.asiaone.com/)
-
-> [!note]- Malaysia: Malaysia-Singapore advance aviation study as MAS, SIA passenger traffic grows (Malay Mail)
-> Malaysia and Singapore progressed a bilateral aviation study at the Leaders' Retreat, as passenger volumes on Malaysia Airlines and Singapore Airlines routes continue to recover strongly. The study aims to streamline capacity, airspace coordination, and route planning between the two countries. Greater air connectivity is seen as a key pillar of the broader economic integration underpinned by the Johor-Singapore Special Economic Zone. [Source](https://www.malaymail.com/news/world/2026/12/05/malaysia-singapore-advance-aviation-study-as-mas-sia-traffic-grow/246061)
-
-> [!note]- World: Fort Hood shooter Nidal Hasan executed after Supreme Court refuses stay (Euronews)
-> Major Nidal Hasan, who killed 13 people and wounded more than 30 in the 2009 Fort Hood mass shooting, was executed by firing squad on Sunday after the US Supreme Court declined to issue a last-minute stay. The case drew renewed public attention this week amid a broader debate over the military death penalty. It marks one of the most prominent military executions in modern US history. [Source](https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning)
-
-> [!note]- World: Militants seize hostages at Canadian-run Pakistan mine, killing 8 (Newslocker)
-> Armed militants attacked a Canadian-operated gold mine in Pakistan, killing eight people including foreign workers and taking others hostage. Security forces launched a large-scale rescue operation as the standoff extended into Sunday. The attack underscores the persistent security risks facing foreign extraction operations in Pakistan's volatile northwest. [Source](https://www.newslocker.com/en-uk/news/world_news/morning-briefing-dec-6-2026/)
-
-> [!note]- Tech: France voids municipal election over AI deepfake of sitting mayor (AI Weekly)
-> A French municipal election has been annulled after an AI-generated deepfake video of the incumbent mayor circulated widely during the campaign's final days and was ruled to have influenced the outcome. The ruling sets a significant precedent in both European election law and AI governance. It is the first known case of a deepfake directly voiding an election result in a Western democracy. [Source](https://aiweekly.co/)
-
-> [!note]- Economy: Nvidia plunges 7.8% as AI jitters mount ahead of December 9 Fed rate hike (MarketAlleys)
-> Nvidia shares fell 7.81% to $138.81, their steepest single-day drop in weeks, after the company delayed its quarterly 10-Q filing past its deadline. The selloff dragged broader AI-linked equities and the Nasdaq down 2.4%. Markets are now near-certain pricing a 25bps Fed rate hike on December 9, adding to pressure across growth stocks. [Source](https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-06)
+> [!note]- [[12-06-26 Sun]]
+>
+> > [!note]- AI: Anthropic pauses frontier model releases, calls for 60–90-day regulatory buffer (Infoworld)
+> > Anthropic has paused general releases of new frontier models and delayed pretraining of its next model by at least six weeks, while pushing for federal legislation requiring a 60–90-day waiting period before a more capable model can be used to build the next one. The move follows the December 2 joint plea from Anthropic, OpenAI, and Google DeepMind urging Congress for strict AI limits. Dario Amodei separately proposed giving regulators authority to block AI training runs entirely. [Source](https://www.infoworld.com/article/4255107/anthropic-pauses-frontier-model-releases-seeks-ai-regulation-2.html)
+>
+> > [!note]- Tech: Skydance plans broad 2027 layoffs as Warner Bros. merger targets $6B in cuts (Page 21)
+> > Skydance is preparing widespread layoffs in early 2027 as it pursues more than $6 billion in cost savings following its Warner Bros. Discovery merger. The company disputed an earlier reported headcount figure but confirmed restructuring is underway across multiple business units. The move signals deep integration challenges after one of the year's most high-profile entertainment deals. [Source](https://pagetwentyone.com/post/skydance-warner-bros-layoffs-explained)
+>
+> > [!note]- Macro: Gold rises 2% as Bitcoin hits 28-month low near $50K ahead of Fed hike (Archyde)
+> > Bitcoin slumped to roughly $50,000 — its lowest level in 28 months — as AI-driven encryption vulnerability fears rattled crypto markets and dragged crypto-linked equities lower. Gold rose approximately 2% to $3,734/oz as investors rotated to safe-haven assets, while Brent crude fell below $91 and the Nasdaq declined 2.4%. Markets are pricing a near-certain Fed 25bps rate hike on December 9. [Source](https://www.archyde.com/gold-prices-rose-amid-crypto-sell-off-before-federal-reserve-decision/)
+>
+> > [!note]- World: US and European allies declare readiness for multilateral Ukraine talks; await Russia's date (Particle News)
+> > The US, EU, E5, NATO, and Ukraine issued a joint statement declaring full alignment and readiness to begin multilateral peace negotiations, calling on Russia to agree on a date for talks. Russia has not confirmed participation and reportedly rejects a ceasefire as a precondition, while Russian missile and drone strikes on Ukrainian regions continued through the weekend. The statement marks the most coordinated Western diplomatic push of the year. [Source](https://particle.news/story/us-and-european-partners-say-they-are-ready-for-multilateral-talks-with-russia)
+>
+> > [!note]- Malaysia: Malaysia-Singapore update Johor Strait boundary in first major maritime pact since 1995 (Malay Mail)
+> > Malaysia and Singapore signed a supplementary agreement updating coordinates of their Johor Strait territorial waters boundary at the 13th Leaders' Retreat in Tambun, Perak — the first significant maritime update since 1995. The two sides also exchanged a nuclear safety memorandum and advanced energy cooperation, including cross-border electricity trading and a potential second interconnector by 2030. PM Anwar Ibrahim said Malaysia will stand firm on border issues while keeping talks productive. [Source](https://malaymail.com/news/malaysia/2026/12/05/malaysia-singapore-update-johor-strait-boundary-coordinates-in-new-pact-say-anwar-and-wong/246072)
+>
+> > [!note]- Science: ISS brain organoid study shows spaceflight triggers Alzheimer's-linked molecular changes (Distilinfo)
+> > UC San Diego researchers reported that brain organoids grown aboard the ISS for 40 days exhibited distinct molecular changes in Alzheimer's-related biological processes, with different inherited genetic mutations producing varied responses in microgravity. The study, published in Science Advances on November 25, could inform both astronaut health protocols and Earth-based Alzheimer's therapy development. It is part of a broader ISS effort examining how spaceflight accelerates neurodegeneration, muscle loss, and cancer. [Source](https://distilinfo.com/2026/12/02/alzheimers-space-research-brain-tissue/)
+>
+> > [!note]- Nike (NKE): $34.74 Fri close; unrealised −$1,700; Cantor cuts PT to $33 (MarketBeat)
+> > Nike (NKE) closed at $34.74 on Friday December 5 — markets are closed Sunday. At 46 shares versus average cost $71.69, the unrealised loss stands at −$1,700 (−$36.95/share). Cantor Fitzgerald cut its price target to $33 from $38 and keeps a Neutral rating; Zacks and Wall Street Zen both upgraded to Hold ahead of Q2 fiscal earnings due December 17. Analyst consensus: 1 Strong Buy, 8 Buy, 22 Hold, 11 Sell; mean target $40.75. [Source](https://www.marketbeat.com/instant-alerts/analyst-nike-nyse-nke-stock-rating-raised-to-hold-at-wall-street-zen-2026-12-05/)
+>
+> > **Evening update**
+>
+> > [!note]- SG & Malaysia: JB-Singapore RTS Link clears key hurdles ahead of Feb 2027 opening (AsiaOne)
+> > The Johor Bahru-Singapore Rapid Transit System Link has cleared significant operational and regulatory milestones and remains on track to open in February 2027. The cross-border rail link will connect Bukit Chagar in JB to Woodlands North in Singapore, cutting the daily Causeway commute to minutes. It represents the most consequential bilateral transport upgrade in decades and was a highlight of the 13th Leaders' Retreat. [Source](https://www.asiaone.com/)
+>
+> > [!note]- Malaysia: Malaysia-Singapore advance aviation study as MAS, SIA passenger traffic grows (Malay Mail)
+> > Malaysia and Singapore progressed a bilateral aviation study at the Leaders' Retreat, as passenger volumes on Malaysia Airlines and Singapore Airlines routes continue to recover strongly. The study aims to streamline capacity, airspace coordination, and route planning between the two countries. Greater air connectivity is seen as a key pillar of the broader economic integration underpinned by the Johor-Singapore Special Economic Zone. [Source](https://www.malaymail.com/news/world/2026/12/05/malaysia-singapore-advance-aviation-study-as-mas-sia-traffic-grow/246061)
+>
+> > [!note]- World: Fort Hood shooter Nidal Hasan executed after Supreme Court refuses stay (Euronews)
+> > Major Nidal Hasan, who killed 13 people and wounded more than 30 in the 2009 Fort Hood mass shooting, was executed by firing squad on Sunday after the US Supreme Court declined to issue a last-minute stay. The case drew renewed public attention this week amid a broader debate over the military death penalty. It marks one of the most prominent military executions in modern US history. [Source](https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning)
+>
+> > [!note]- World: Militants seize hostages at Canadian-run Pakistan mine, killing 8 (Newslocker)
+> > Armed militants attacked a Canadian-operated gold mine in Pakistan, killing eight people including foreign workers and taking others hostage. Security forces launched a large-scale rescue operation as the standoff extended into Sunday. The attack underscores the persistent security risks facing foreign extraction operations in Pakistan's volatile northwest. [Source](https://www.newslocker.com/en-uk/news/world_news/morning-briefing-dec-6-2026/)
+>
+> > [!note]- Tech: France voids municipal election over AI deepfake of sitting mayor (AI Weekly)
+> > A French municipal election has been annulled after an AI-generated deepfake video of the incumbent mayor circulated widely during the campaign's final days and was ruled to have influenced the outcome. The ruling sets a significant precedent in both European election law and AI governance. It is the first known case of a deepfake directly voiding an election result in a Western democracy. [Source](https://aiweekly.co/)
+>
+> > [!note]- Economy: Nvidia plunges 7.8% as AI jitters mount ahead of December 9 Fed rate hike (MarketAlleys)
+> > Nvidia shares fell 7.81% to $138.81, their steepest single-day drop in weeks, after the company delayed its quarterly 10-Q filing past its deadline. The selloff dragged broader AI-linked equities and the Nasdaq down 2.4%. Markets are now near-certain pricing a 25bps Fed rate hike on December 9, adding to pressure across growth stocks. [Source](https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-06)
 
 > [!note]- [[12-05-26 Sat]]
 >
