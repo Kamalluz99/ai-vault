@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-07T19:01
+updated: 2026-12-07T21:11
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,9 @@ unread: true
 
 > [!note]- Science: Nearby triple-star system 28 light-years away defies orbital stability models (Starlust)
 > Astronomers have identified a triple-star system just 28 light-years from Earth that appears to violate established models of long-term orbital stability — it should gravitationally destabilize over time, yet persists. The discovery raises new questions about the formation and long-term dynamics of multi-star systems at close range. At 28 light-years, it is one of the nearest complex stellar systems known and will be a primary target for follow-up observation. [Source](https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed)
+
+> [!note]- Nike (NKE): ~$34.51 Mon close (−0.66%); unrealised −$1,710; RBC raises PT to $40 (247WallSt)
+> Nike (NKE) closed around $34.51 on Monday, down ~0.66% from Friday's $34.74, leaving an unrealised loss of approximately −$1,710 (46 shares vs $71.69 avg cost). RBC Capital kept its Neutral rating and raised its price target to $40; Moody's downgraded Nike's senior unsecured debt from A2 to A3 with a negative outlook on December 3. Analyst consensus is Hold with an average target of ~$36.50; fiscal Q2 earnings are due December 17. [Source](https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/)
 
 > **Evening update**
 
