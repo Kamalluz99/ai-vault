@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
-updated: 2026-12-06T21:10
-=======
-updated: 2026-12-07T05:15
->>>>>>> dc74058 (chore: daily news digest [12-07-26])
+updated: 2026-12-07T19:01
 topic: daily news
 frequency: daily
 ongoing: false
@@ -83,6 +79,26 @@ unread: true
 
 > [!note]- Science: Nearby triple-star system 28 light-years away defies orbital stability models (Starlust)
 > Astronomers have identified a triple-star system just 28 light-years from Earth that appears to violate established models of long-term orbital stability — it should gravitationally destabilize over time, yet persists. The discovery raises new questions about the formation and long-term dynamics of multi-star systems at close range. At 28 light-years, it is one of the nearest complex stellar systems known and will be a primary target for follow-up observation. [Source](https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: SG-MY finalise JS-SEZ Master Plan draft ahead of formal Johor launch (NST)
+> Malaysia and Singapore finalised the draft of the Johor-Singapore Special Economic Zone (JS-SEZ) Master Plan at the 13th Leaders' Retreat, with PM Anwar Ibrahim and PM Lawrence Wong set to formally launch it in Johor in early 2027. The SEZ spans manufacturing, technology, and logistics and is the centrepiece bilateral economic project of the decade. The agreement was confirmed by Johor Economic Planning Unit chief Akmal Nasir and follows the leaders' summit in Ipoh last week. [Source](https://www.nst.com.my/business/economy/2026/12/1593387/malaysia-singapore-agree-final-draft-js-sez-master-plan-%E2%80%93-akmal)
+
+> [!note]- Malaysia: Standard Chartered Malaysia banking services still down as Singapore restored (BusinessToday)
+> Standard Chartered Malaysia's online and mobile banking services remained inaccessible on Monday even after the bank restored services in Singapore, leaving Malaysian customers locked out for several days. Customers criticised the bank's slow and unclear communication throughout the prolonged outage. The incident has renewed scrutiny of banking service resilience and contingency protocols in Malaysia. [Source](https://www.businesstoday.com.my/2026/12/07/standard-chartered-restores-services-in-singapore-malaysia-still-down/)
+
+> [!note]- World: Eisenkot forms Israeli emergency government; Hamas military chief killed in Gaza (GlobeTv)
+> Israeli opposition leader Gadi Eisenkot announced he has formed an emergency unity government to unseat Prime Minister Benjamin Netanyahu. On the same day, the Israeli military confirmed it killed Hamas military wing chief Nafez Sabih in a targeted strike in Gaza City. The twin developments mark a significant political and military shift, with both the coalition's future and battlefield dynamics now in flux. [Source](https://globetv.app/news/world-news-24-hours-december-7-2026)
+
+> [!note]- World: Zelensky says US did not invite him to Miami G20 despite inviting Putin (10Things)
+> Ukrainian President Volodymyr Zelensky said the US failed to invite him to next week's G20 summit in Miami, while Russian President Vladimir Putin received an invitation but declined. The EU simultaneously warned that recent Russian missile and drone strikes on Ukrainian cities could constitute war crimes. The diplomatic slight deepens Ukraine's concerns about waning Western commitment ahead of a critical winter. [Source](https://www.10things.news/p/10-things-global-news-7th-december)
+
+> [!note]- Tech: NSA mulls AI cryptography curbs; FBI warns AI is supercharging cyberattacks (Bloomberg)
+> The NSA is reportedly considering restrictions on AI-powered cryptography research, potentially requiring security clearances for firms probing cryptographic vulnerabilities — a move that could reshape how private AI labs handle encryption work. Separately, the FBI warned that AI is enabling hackers to automate and scale cyberattacks on US targets at an unprecedented rate. Both developments signal growing concern at the highest levels of US government about AI's dual-use risks in national security. [Source](https://bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says)
+
+> [!note]- Economy: US sheds 6K jobs in November shock; Nasdaq −2.4% as Fed hike priced at 97% (Tickmill)
+> US payrolls unexpectedly fell by 6,000 in November — the first net monthly job loss in over a year — badly missing the forecast of +90,000 jobs. The weak report sent the Nasdaq down ~2.4% and the S&P 500 down ~1.5%, with Nvidia extending losses after a delayed 10-Q filing. Markets now price a 97% probability of a Federal Reserve rate hike on Wednesday December 9, while Brent crude holds near $93 and gold trades around $3,773/oz. [Source](https://tickmill.com/blog/daily-market-outlook-december-7-2026)
 
 > [!note]- [[12-06-26 Sun]]
 >
