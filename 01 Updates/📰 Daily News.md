@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-08T05:13
+updated: 2026-12-08T19:04
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: NASA publicly releases BridgeRNA AI model for studying human genes in space (Universe Magazine)
 > NASA has made its BridgeRNA AI model publicly available, designed to analyze human gene expression under spaceflight conditions even when most measurements are missing. The model bridges small orbital datasets with large Earth-based archives to identify genes linked to astronaut health risks and potential cancer treatments. Its release supports ongoing ISS experiments studying muscle and bone loss, organ tissue production in microgravity, and treatment-resistant cancers. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Leaders' Retreat seals maritime boundary deal and nuclear pact in Ipoh (Asia Daily)
+> At the 13th Malaysia-Singapore Leaders' Retreat in Ipoh on December 5, the two countries finalised three landmark agreements: a maritime boundary adjustment in the Johor Strait, a nuclear safety cooperation framework, and a five-year youth and sports plan. Singapore also announced plans to open new consulates in Sabah and Sarawak, extending its diplomatic footprint in East Malaysia. The outcomes build on the two leaders' sustained bilateral momentum throughout 2026. [Source](https://asiadaily.org/news/22247/)
+
+> [!note]- Malaysia: Former PM Ismail Sabri charged with failing to declare assets (Nikkei Asia)
+> Former Malaysian Prime Minister Ismail Sabri Yaakob has been charged with failing to declare significant assets, the latest in a string of accountability actions against opposition-aligned figures under the Anwar administration. Ismail Sabri, who served as PM from 2021 to 2022, has denied wrongdoing, and the case is expected to have political implications as Malaysia moves toward the next general election by February 2028. The charge comes days after the opposition coalition Perikatan Nasional's deregistration saga continues through the courts. [Source](https://asia.nikkei.com/politics/malaysia-de-registers-main-opposition-bloc-as-elections-loom)
+
+> [!note]- World: Nipah virus cluster in Telangana; India deploys outbreak response team (Telangana Today)
+> India's Centre has deployed a 10-member outbreak response team to Telangana after Nipah virus cases were confirmed in Jagtial district, linked to residents who consumed raw palm sap potentially contaminated by fruit bats. The Telangana health department placed multiple districts on high alert, issued advisories against consuming raw palm toddy, and urged precautions during funeral rites for suspected victims. The WHO has been notified, and contact tracing is underway to contain further spread. [Source](https://telanganatoday.com/telangana-on-high-alert-after-nipah-case-centre-deploys-outbreak-response-team)
+
+> [!note]- World: Saudi coalition intercepts Houthi missile toward Riyadh; Iran signals deal appetite (Euronews)
+> The Saudi-led coalition intercepted a Houthi ballistic missile aimed at Riyadh, the latest escalation tied to the broader US-Israel conflict with Iran that has kept Gulf tensions elevated since late 2025. Iran's foreign minister separately signalled that Tehran wants a deal with Washington guaranteeing "real peace," raising guarded hopes for a diplomatic off-ramp. Brent crude remains near $92–93 a barrel amid persistent Strait of Hormuz supply-disruption fears. [Source](https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-morning)
+
+> [!breaking]- Tech: Anthropic tells SEC its AI recursive self-improvement tripwire has been triggered (AI Weekly)
+> Anthropic disclosed in a November amended SEC filing that it has crossed the threshold its own Responsible Scaling Policy sets for "dramatically accelerated progress attributable to AI," based on expectations for future model capabilities. The disclosure is the first time an AI lab has formally notified a financial regulator that it crossed its own self-defined safety threshold — the company clarified that no existing model has achieved full recursive self-improvement, but the declaration signals an inflection point. The news arrived alongside a report that Anthropic has delayed its next model release by six weeks. [Source](https://aiweekly.co/alerts/anthropic-tells-sec-its-self-improvement-tripwire-is-met)
+
+> [!note]- Economy: China's 11-month trade surplus hits $1.16T record as US chip controls loom (Yahoo News)
+> China posted a record $1.16 trillion trade surplus for the first 11 months of 2026, reflecting strong exports of EVs, batteries, and consumer electronics even as domestic consumption remains subdued. The figures arrive as the US Congress considers tighter chip and AI hardware export controls, and one day before the Federal Reserve's expected 25bps rate decision on December 9. Analysts warn the surplus could intensify US-China trade frictions heading into 2027. [Source](https://www.yahoo.com/news/articles/catching-eye-news-roundup-dec-080054491.html)
 
 > [!note]- [[12-07-26 Mon]]
 > 
