@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-08T19:04
+updated: 2026-12-08T21:10
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,9 @@ unread: true
 
 > [!note]- Science: NASA publicly releases BridgeRNA AI model for studying human genes in space (Universe Magazine)
 > NASA has made its BridgeRNA AI model publicly available, designed to analyze human gene expression under spaceflight conditions even when most measurements are missing. The model bridges small orbital datasets with large Earth-based archives to identify genes linked to astronaut health risks and potential cancer treatments. Its release supports ongoing ISS experiments studying muscle and bone loss, organ tissue production in microgravity, and treatment-resistant cancers. [Source](https://universemagazine.com/en/nasa-released-an-ai-model-for-studying-human-genes-in-space)
+
+> [!note]- Nike (NKE): ~$34.38 Tue AM (+0.56%); unrealised −$1,716; Q2 due Dec 17 (Benzinga)
+> Nike (NKE) was trading around $34.38 Tuesday morning, up roughly 0.56% from Monday's close near $34.19, leaving an unrealised loss of approximately −$1,716 on 46 shares at a $71.69 cost basis. A Benzinga Q2 earnings preview flags weak China sales as the key earnings risk ahead of fiscal Q2 results on December 17. The 52-week range is $31.97–$69.14; the stock remains roughly 50% below its annual high. [Source](https://benzinga.com/trading-ideas/movers/26/12/63956189/nike-q2-earnings-preview-weak-china-sales-expected-to-weigh-on-eps)
 
 > **Evening update**
 
