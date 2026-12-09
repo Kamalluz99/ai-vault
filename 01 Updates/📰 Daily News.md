@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-09T05:11
+updated: 2026-12-09T19:04
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: ISS crew advances wound healing and lunar construction research (NASA)
 > Astronauts aboard the International Space Station are studying how cells repair damaged tissue in microgravity — findings applicable to spaceflight medicine and Earth-based wound care. A parallel experiment examines regolith-based materials for lunar habitat construction, testing structural behaviour under vacuum-like conditions. The dual-track research supports NASA's push to build medical and construction capabilities for sustained lunar presence ahead of Artemis surface missions. [Source](https://nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Malaysia-Singapore to ramp up JS-SEZ investment drive in 2027 (The Malaysian Reserve)
+> Both countries will mount a coordinated investment drive to attract businesses into the Johor-Singapore Special Economic Zone (JS-SEZ) next year, with a jointly hosted investment forum planned for early 2027. The JS-SEZ masterplan has been finalised and is expected to be formally launched in Johor, cementing the economic zone as the centrepiece of bilateral cooperation following the December 5 Leaders' Retreat. The push marks a decisive shift from planning to active implementation as both sides race to position the SEZ as Southeast Asia's next major investment hub. [Source](https://themalaysianreserve.com/2026/12/07/malaysia-singapore-to-ramp-up-js-sez-investment-drive-in-2027/)
+
+> [!note]- Malaysia: Malaysia mandates encryption for official secrets under new policy (Malay Mail)
+> Malaysia's Cabinet approved a mandatory encryption policy requiring all federal agencies to secure classified documents and communications digitally, the government confirmed on December 9. The move follows a string of government data-breach incidents in recent years and forms part of a broader cybersecurity modernisation push under the digital economy agenda. Communications Minister Fahmi Fadzil confirmed compliance monitoring mechanisms are being developed alongside the policy rollout. [Source](https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-moves-to-lock-down-official-secrets-with-mandatory-encryption-policy/246512)
+
+> [!breaking]- World: Houthi rebels strike iconic Riyadh skyscraper, injuring 13 (Euronews)
+> Iran-backed Houthi forces struck one of Riyadh's most recognisable skyscrapers in an early-morning attack on December 9, injuring at least 13 people in one of the most dramatic escalations targeting Saudi Arabia since hostilities intensified in late 2025. The Saudi-led coalition confirmed the building was hit by a ballistic or drone strike attributed to Houthi forces operating from Yemen. The attack comes days after the coalition intercepted an earlier Houthi missile approaching Riyadh, underscoring persistent gaps in Saudi airspace defences. [Source](https://www.euronews.com/video/2026/12/09/latest-news-bulletin-december-9th-2026-morning)
+
+> [!note]- World: AfD wins Saxony-Anhalt state leadership in milestone for Germany's far right (Euronews)
+> Germany's far-right Alternative fur Deutschland party claimed the state premiership of Saxony-Anhalt in an election result that Chancellor Friedrich Merz described as a "profound turning point" for German politics. The victory marks a historic milestone for the AfD's growing dominance in eastern German states, where the party has been polling ahead of mainstream rivals. Political analysts say the outcome will intensify pressure on mainstream parties to respond to the AfD's expanding electoral base ahead of federal elections. [Source](https://www.euronews.com/video/2026/12/09/latest-news-bulletin-december-9th-2026-morning)
+
+> [!note]- Tech: US indicts 3 men for smuggling Nvidia AI servers to China via shell companies (BusinessToday)
+> The US Department of Justice unsealed a superseding indictment against three men -- including Chinese national Shuwei (Sam) Shao -- for allegedly diverting Nvidia-equipped AI servers to China in breach of export controls. Prosecutors say the group used a network of shell companies to conceal the destination of hardware capable of training frontier AI models. The case is the latest in a series of federal enforcement actions targeting attempts to circumvent US chip restrictions designed to slow China's AI development. [Source](https://businesstoday.in/technology/news/story/us-indicts-3-men-amid-alleged-nvidia-ai-server-diversion-to-china-chinese-executive-among-accused-572055-2026-12-09)
+
+> [!note]- Science: AI data centres emit NOx pollution detectable from space, MIT study finds (MIT News)
+> A new MIT study published in PNAS found that AI data centres produce enough nitrogen oxide pollution to be detected from space via satellite imagery. Researchers used orbital sensor data to track NOx plumes over major data centre clusters in Virginia, Texas, and Singapore, raising new concerns about the environmental footprint of the global AI infrastructure buildout. The findings add to regulatory pressure on data centre operators ahead of tightening emissions disclosure requirements in the EU and several US states. [Source](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
 
 > [!note]- [[12-08-26 Tue]]
 > ### [[12-08-26 Tue]]
