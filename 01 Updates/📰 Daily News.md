@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-09T19:04
+updated: 2026-12-09T21:10
 topic: daily news
 frequency: daily
 ongoing: false
@@ -99,6 +99,9 @@ unread: true
 
 > [!note]- Science: AI data centres emit NOx pollution detectable from space, MIT study finds (MIT News)
 > A new MIT study published in PNAS found that AI data centres produce enough nitrogen oxide pollution to be detected from space via satellite imagery. Researchers used orbital sensor data to track NOx plumes over major data centre clusters in Virginia, Texas, and Singapore, raising new concerns about the environmental footprint of the global AI infrastructure buildout. The findings add to regulatory pressure on data centre operators ahead of tightening emissions disclosure requirements in the EU and several US states. [Source](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
+
+> [!note]- Nike (NKE): ~$35.32 intraday (+2.73%); unrealised −$1,673; Q2 due Dec 17 (Yahoo Finance)
+> Nike (NKE) was trading around $35.32 intraday on December 9, up approximately 2.73% from Tuesday's close of $34.38, putting the unrealised loss on 46 shares at a $71.69 average cost at approximately −$1,673. The stock remains over 50% below its 52-week high of $69.14, with the next key catalyst being fiscal Q2 earnings on December 17 where weak China sales are flagged as the primary downside risk. Bitcoin recovered sharply to around $50,900 (+7% on the day), and gold held firm near $3,808/oz as markets awaited the Federal Reserve's rate decision. [Source](https://finance.yahoo.com/quote/NKE/)
 
 > [!note]- [[12-08-26 Tue]]
 > ### [[12-08-26 Tue]]
