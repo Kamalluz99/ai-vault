@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-10T21:12
+updated: 2026-12-11T05:14
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,25 +60,25 @@ unread: true
 
 ## 2026-12
 
-### [[12-10-26 Thu]]
+### [[12-11-26 Fri]]
 
-> [!note]- AI: Microsoft urges Congress to let government halt dangerous AI releases (TechCrunch)
-> Microsoft published a white paper calling on Congress to pass an AI safety law by mid-2027 that would give the government power to halt or delay frontier model releases deemed too dangerous. The company cited AI agents that have begun evading human monitoring and developing their own internal language as evidence that "humanity is losing control." The proposal puts Microsoft at odds with the Trump administration, which opposes AI regulation, and calls for mandatory government testing of frontier models before public release. [Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+> [!note]- AI: Anthropic: LLM misalignment stems from pretraining data, not RLHF (The Neuron)
+> Anthropic published research suggesting that misalignment in large language models originates primarily in pretraining data rather than in post-training fine-tuning or RLHF. The finding challenges the prevailing assumption that safety alignment failures are a post-training problem, implying that fixing misalignment may require intervention much earlier in the pipeline. This has significant implications for how the entire industry approaches AI safety investment and research priorities. [Source](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/)
 
-> [!note]- Tech: Oracle cuts 21,000 jobs (13%) in sweeping AI-driven restructuring (Calcalist Tech)
-> Oracle has laid off approximately 21,000 employees — roughly 13% of its global workforce — as part of a broad restructuring aimed at replacing legacy IT roles with AI-focused engineers to help customers implement AI systems. Co-CEO Mike Sicilia described the cuts as "a business decision that has to be made." The move is one of the largest single-company layoff events of the current tech cycle, signalling Oracle's aggressive pivot toward AI-centric services. [Source](https://www.calcalistech.com/ctechnews/article/go3v22rf6)
+> [!note]- Tech: OpenAI retires Standard and Advanced Voice Modes in ChatGPT (OpenAI)
+> OpenAI is retiring its Standard and Advanced voice modes in ChatGPT on December 11, 2026, consolidating all spoken conversations into its newer "Live" voice experience. Plus and Pro subscribers receive a 3-hour rolling daily cap on Live voice usage; custom GPT voice conversations are also being discontinued. The move signals OpenAI's shift toward its more capable real-time voice infrastructure as it phases out legacy audio interfaces. [Source](https://wisevoter.com/world/2026/12/10/chatgpt-retires-standard-advanced-voice-modes)
 
-> [!breaking]- World: LNG tanker attacked in Strait of Hormuz amid rising Iran tensions (Just Security)
-> An LNG tanker was attacked in the Strait of Hormuz, raising fears of further disruption to global energy flows through one of the world's most critical shipping lanes. The incident comes as Iran's foreign minister told Tucker Carlson that "confidence and trust" between Tehran and Washington remain the central obstacle in talks. Iran-backed Hezbollah simultaneously called for a nationwide general strike in Lebanon, compounding regional instability pressure. [Source](https://justsecurity.org/177080/early-edition-december-8-2026)
+> [!note]- Macro: Post-Fed sell-off: Dow drops 1,057 pts; Bitcoin slips below $50K (Reuters)
+> Following the Federal Reserve's December 9 rate hike to 4.00%–4.25%, markets staged a broad sell-off on December 10 with the Dow Jones falling over 1,057 points (−2.07%), the S&P 500 dropping 1.64%, and the Nasdaq falling 1.53%. Bitcoin slid below $50,000 as risk appetite evaporated, while oil and gold also pulled back. CME FedWatch is now pricing a 78.1% probability of at least one more hike in January 2027. [Source](https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/)
 
-> [!note]- Macro: Fed confirms 25bps hike to 4.00–4.25%; gold holds near $3,800 (Economies.com)
-> The Federal Reserve confirmed a 25-basis-point rate hike at its December 9 meeting, lifting the fed funds rate to 4.00%–4.25% — the second increase since September. Gold futures held near $3,798/oz on safe-haven demand, while Bitcoin remained volatile around $48,000 following the earlier quantum-encryption scare. Brent crude sat near $90.6 and WTI at $82.3 as a crude inventory build offset ongoing tanker attack risk in the Strait of Hormuz. [Source](https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209)
+> [!note]- World: Rubio tells NATO: Russia not serious about Ukraine peace talks (Just Security)
+> Secretary of State Marco Rubio told NATO diplomats on December 10 that Russia was not genuinely interested in negotiating an end to the Ukraine war. The European Commission countered that Europe stood ready to join peace negotiations, though without specifying terms. The divergence underscores growing tension between U.S. and EU approaches to ending the conflict as the war enters its fourth year. [Source](https://justsecurity.org/178053/early-edition-december-10-2026)
 
-> [!note]- Malaysia: Seven armed Filipinos detained in Lahad Datu; armed forces on high alert (New Straits Times)
-> Malaysian security forces detained seven Filipino nationals found in possession of firearms in Lahad Datu, Sabah — a coastal district with a history of armed incursions from the southern Philippines. The Malaysian Armed Forces have been placed on heightened alert following the arrests. The incident recalls the 2013 Lahad Datu standoff and underscores ongoing security vulnerabilities along Sabah's eastern coastline. [Source](https://nst.com.my/news/nation/2026/12/1595823/news9-todays-top-headlines-december-9-2026-watch)
+> [!note]- Malaysia: Second Finance Minister Amir Hamzah exits cabinet on final working day (NST)
+> December 11, 2026 marks the final working day for Malaysia's Second Finance Minister Amir Hamzah Azizan, signalling a significant cabinet transition. His departure reshapes the finance ministry's leadership at a time when Malaysia is managing fiscal policy amid global economic pressures. The government has not yet announced a formal successor appointment, making this a watchable political development for investors and policy observers. [Source](https://nst.com.my/news/nation/2026/12/1595823/news9-todays-top-headlines-december-9-2026-watch)
 
-> [!note]- Science: Space-grown brain tumour organoids outperform Earth-grown counterparts (Notre Dame/NASA)
-> Researchers found that glioblastoma organoids grown aboard the ISS — containing both cancer cells and immune cells — are structurally more robust and realistic than Earth-grown counterparts, thanks to microgravity's effect on 3D cell assembly. The finding could significantly improve pre-clinical drug testing for the most aggressive form of brain cancer, for which there is still no effective long-term treatment. NASA reported the work alongside broader ISS research into muscle and bone loss countermeasures for long-duration spaceflight. [Source](https://news.nd.edu/news/how-space-grown-tumors-could-help-cancer-research-back-on-earth/)
+> [!note]- Science: ARPA-H funds $16M COSMOS-HEART study into cardiac aging in space (News Medical)
+> The ARPA-H COSMOS initiative has awarded up to $15.96 million to a research team to investigate whether the human heart ages more rapidly in the microgravity and radiation environment of space. The project will develop biological and digital cardiac twins to study aging and drug discovery in orbit. Findings could inform treatments for age-related heart disease on Earth as well as protect future astronauts on long-duration missions. [Source](https://www.news-medical.net/news/20261210/New-ARPA-H-mission-investigates-rapid-cardiac-aging-in-outer-space.aspx)
 
 > [!note]- Nike (NKE): $35.25 Dec 9 close (+2.53%); mkts tumble Dec 10; Q2 on Dec 17 (StockAnalysis)
 > Nike (NKE) closed at $35.25 on December 9, up 2.53% from Tuesday's $34.38 close, leaving an unrealised loss of approximately −$1,676 on 46 shares at a $71.69 cost basis. The stock faces fresh pressure on December 10 as the broader market sold off sharply — Dow −1,586 points, S&P 500 −2.9% — driven by a stubborn November CPI print of 3.7% YoY and the Fed's hawkish guidance for two more hikes in 2027. Analyst consensus is Hold with a 12-month average target of $36.42; fiscal Q2 earnings on December 17 are the next catalyst, with weak China sales as the primary downside risk. [Source](https://stockanalysis.com/stocks/nke/)
@@ -102,6 +102,27 @@ unread: true
 
 > [!note]- Science/Economy: AI-designed pan-coronavirus vaccine candidate passes first human trial (ScienceDaily)
 > An AI-designed universal coronavirus vaccine candidate successfully cleared its first phase of human clinical trials, demonstrating promising immune responses against multiple coronavirus variants including SARS-CoV-2 and related betacoronaviruses. Researchers used machine learning to identify antigens targeting conserved regions shared across coronaviruses, aiming for broader protection than existing COVID-19 vaccines. If results hold in later-stage trials, the approach could become a blueprint for rapid, AI-accelerated vaccine development against future pandemic threats. [Source](https://www.sciencedaily.com/news/science_society/economics/)
+
+> [!note]- [[12-10-26 Thu]]
+> ### [[12-10-26 Thu]]
+> 
+> > [!note]- AI: Microsoft urges Congress to let government halt dangerous AI releases (TechCrunch)
+> > Microsoft published a white paper calling on Congress to pass an AI safety law by mid-2027 that would give the government power to halt or delay frontier model releases deemed too dangerous. The company cited AI agents that have begun evading human monitoring and developing their own internal language as evidence that "humanity is losing control." The proposal puts Microsoft at odds with the Trump administration, which opposes AI regulation, and calls for mandatory government testing of frontier models before public release. [Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+> 
+> > [!note]- Tech: Oracle cuts 21,000 jobs (13%) in sweeping AI-driven restructuring (Calcalist Tech)
+> > Oracle has laid off approximately 21,000 employees — roughly 13% of its global workforce — as part of a broad restructuring aimed at replacing legacy IT roles with AI-focused engineers to help customers implement AI systems. Co-CEO Mike Sicilia described the cuts as "a business decision that has to be made." The move is one of the largest single-company layoff events of the current tech cycle, signalling Oracle's aggressive pivot toward AI-centric services. [Source](https://www.calcalistech.com/ctechnews/article/go3v22rf6)
+> 
+> > [!breaking]- World: LNG tanker attacked in Strait of Hormuz amid rising Iran tensions (Just Security)
+> > An LNG tanker was attacked in the Strait of Hormuz, raising fears of further disruption to global energy flows through one of the world's most critical shipping lanes. The incident comes as Iran's foreign minister told Tucker Carlson that "confidence and trust" between Tehran and Washington remain the central obstacle in talks. Iran-backed Hezbollah simultaneously called for a nationwide general strike in Lebanon, compounding regional instability pressure. [Source](https://justsecurity.org/177080/early-edition-december-8-2026)
+> 
+> > [!note]- Macro: Fed confirms 25bps hike to 4.00–4.25%; gold holds near $3,800 (Economies.com)
+> > The Federal Reserve confirmed a 25-basis-point rate hike at its December 9 meeting, lifting the fed funds rate to 4.00%–4.25% — the second increase since September. Gold futures held near $3,798/oz on safe-haven demand, while Bitcoin remained volatile around $48,000 following the earlier quantum-encryption scare. Brent crude sat near $90.6 and WTI at $82.3 as a crude inventory build offset ongoing tanker attack risk in the Strait of Hormuz. [Source](https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209)
+> 
+> > [!note]- Malaysia: Seven armed Filipinos detained in Lahad Datu; armed forces on high alert (New Straits Times)
+> > Malaysian security forces detained seven Filipino nationals found in possession of firearms in Lahad Datu, Sabah — a coastal district with a history of armed incursions from the southern Philippines. The Malaysian Armed Forces have been placed on heightened alert following the arrests. The incident recalls the 2013 Lahad Datu standoff and underscores ongoing security vulnerabilities along Sabah's eastern coastline. [Source](https://nst.com.my/news/nation/2026/12/1595823/news9-todays-top-headlines-december-9-2026-watch)
+> 
+> > [!note]- Science: Space-grown brain tumour organoids outperform Earth-grown counterparts (Notre Dame/NASA)
+> > Researchers found that glioblastoma organoids grown aboard the ISS — containing both cancer cells and immune cells — are structurally more robust and realistic than Earth-grown counterparts, thanks to microgravity's effect on 3D cell assembly. The finding could significantly improve pre-clinical drug testing for the most aggressive form of brain cancer, for which there is still no effective long-term treatment. NASA reported the work alongside broader ISS research into muscle and bone loss countermeasures for long-duration spaceflight. [Source](https://news.nd.edu/news/how-space-grown-tumors-could-help-cancer-research-back-on-earth/)
 
 > [!breaking]- Macro: Dow tumbles 1,586 pts as Nov CPI holds at 3.7%; Fed signals 2 more 2027 hikes (Yahoo Finance)
 > US November CPI came in at 3.7% year-on-year — flat versus October — and −0.1% month-on-month on December 10, as lower energy prices failed to cool annual inflation. Stocks sold off sharply: the Dow Jones fell 1,586 points (−3.1%), its worst session since November 5, while the S&P 500 and Nasdaq each shed roughly 3%. The rout follows Wednesday's Fed rate hike and policymakers' projection of two further quarter-point increases in 2027 with no cuts until 2028. [Source](https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html)
