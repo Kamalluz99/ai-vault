@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-10T05:14
+updated: 2026-12-10T19:03
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Space-grown brain tumour organoids outperform Earth-grown counterparts (Notre Dame/NASA)
 > Researchers found that glioblastoma organoids grown aboard the ISS — containing both cancer cells and immune cells — are structurally more robust and realistic than Earth-grown counterparts, thanks to microgravity's effect on 3D cell assembly. The finding could significantly improve pre-clinical drug testing for the most aggressive form of brain cancer, for which there is still no effective long-term treatment. NASA reported the work alongside broader ISS research into muscle and bone loss countermeasures for long-duration spaceflight. [Source](https://news.nd.edu/news/how-space-grown-tumors-could-help-cancer-research-back-on-earth/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Singapore accepts South Korean minister nominee's apology for racist remarks (Borneo Bulletin)
+> Singapore's ambassador to South Korea accepted an apology from Seoul's ministerial nominee Han over derogatory remarks made about Singapore's ethnic communities. The Singapore Embassy in Seoul confirmed it received Han's written apology on December 6, with the matter considered resolved. The incident had drawn sharp criticism in Singapore when the remarks surfaced, putting the nominee's appointment at risk during a period of active bilateral engagement between the two countries. [Source](https://borneobulletin.com.bn/singapore-accepts-south-korean-nominees-apology-over-racist-remarks)
+
+> [!note]- Malaysia: Transport Minister Loke resumes duties, makes ECRL and RTS Link top priorities (The Star)
+> Malaysian Transport Minister Anthony Loke has returned to work and declared the East Coast Rail Link (ECRL) and the Malaysia-Singapore Rapid Transit System (RTS) Link his immediate priorities. The RTS Link, which will connect Johor Bahru and Woodlands by rail, remains on track for completion within the near-term timeline. Loke's statement signals continued momentum on both megaprojects amid sustained interest from investors eyeing the Johor-Singapore Special Economic Zone corridor. [Source](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/asean-news-headlines-at-10pm-on-wednesday-dec-9-2026)
+
+> [!note]- World: US Senate fails to advance funding bill as Dec 11 government shutdown looms (Anadolu Agency)
+> The US Senate failed to pass a continuing resolution to fund the federal government beyond December 11, raising the prospect of a partial government shutdown as early as Saturday midnight. Republicans and Democrats remained deadlocked over spending levels and border provisions, with the White House urging Congress to reach a deal before the deadline. A shutdown would furlough hundreds of thousands of non-essential federal workers and disrupt a range of government services heading into the holiday period. [Source](https://aa.com.tr/en/world/morning-briefing-dec-10-2026/4153846)
+
+> [!note]- World: Drone attack on Colombian President's helicopter kills one (10 Things Global News)
+> A drone attack on a helicopter carrying Colombian President Gustavo Petro De la Espriella killed one person, underscoring the persistent threat from armed groups operating in the country's interior. Colombian authorities launched an investigation into the attack and deployed additional security around the presidency. The incident raises alarm about the durability of Colombia's ongoing peace negotiations with armed factions, with critics warning that the government's dialogue strategy is leaving state officials exposed. [Source](https://www.10things.news/p/10-things-global-news-10th-december-cf4)
+
+> [!note]- Tech: UK CMA opens antitrust probe into Meta over WhatsApp lockout of rival AI agents (AI Weekly)
+> Britain's Competition and Markets Authority launched a formal antitrust investigation into Meta for allegedly blocking third-party AI agents from accessing WhatsApp, potentially entrenching Meta's own AI assistant at the expense of competitors. The probe marks one of the first major regulatory actions targeting AI ecosystem access, as regulators globally assess whether Big Tech firms are leveraging dominant messaging platforms to foreclose the emerging AI agent market. Meta has not commented publicly on the investigation. [Source](https://aiweekly.co/ai-news-today)
+
+> [!note]- Science/Economy: AI-designed pan-coronavirus vaccine candidate passes first human trial (ScienceDaily)
+> An AI-designed universal coronavirus vaccine candidate successfully cleared its first phase of human clinical trials, demonstrating promising immune responses against multiple coronavirus variants including SARS-CoV-2 and related betacoronaviruses. Researchers used machine learning to identify antigens targeting conserved regions shared across coronaviruses, aiming for broader protection than existing COVID-19 vaccines. If results hold in later-stage trials, the approach could become a blueprint for rapid, AI-accelerated vaccine development against future pandemic threats. [Source](https://www.sciencedaily.com/news/science_society/economics/)
 
 > [!note]- [[12-09-26 Wed]]
 > ### [[12-09-26 Wed]]
