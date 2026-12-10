@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-10T19:03
+updated: 2026-12-10T21:12
 topic: daily news
 frequency: daily
 ongoing: false
@@ -80,6 +80,9 @@ unread: true
 > [!note]- Science: Space-grown brain tumour organoids outperform Earth-grown counterparts (Notre Dame/NASA)
 > Researchers found that glioblastoma organoids grown aboard the ISS — containing both cancer cells and immune cells — are structurally more robust and realistic than Earth-grown counterparts, thanks to microgravity's effect on 3D cell assembly. The finding could significantly improve pre-clinical drug testing for the most aggressive form of brain cancer, for which there is still no effective long-term treatment. NASA reported the work alongside broader ISS research into muscle and bone loss countermeasures for long-duration spaceflight. [Source](https://news.nd.edu/news/how-space-grown-tumors-could-help-cancer-research-back-on-earth/)
 
+> [!note]- Nike (NKE): $35.25 Dec 9 close (+2.53%); mkts tumble Dec 10; Q2 on Dec 17 (StockAnalysis)
+> Nike (NKE) closed at $35.25 on December 9, up 2.53% from Tuesday's $34.38 close, leaving an unrealised loss of approximately −$1,676 on 46 shares at a $71.69 cost basis. The stock faces fresh pressure on December 10 as the broader market sold off sharply — Dow −1,586 points, S&P 500 −2.9% — driven by a stubborn November CPI print of 3.7% YoY and the Fed's hawkish guidance for two more hikes in 2027. Analyst consensus is Hold with a 12-month average target of $36.42; fiscal Q2 earnings on December 17 are the next catalyst, with weak China sales as the primary downside risk. [Source](https://stockanalysis.com/stocks/nke/)
+
 > **Evening update**
 
 > [!note]- SG & Malaysia: Singapore accepts South Korean minister nominee's apology for racist remarks (Borneo Bulletin)
@@ -99,6 +102,12 @@ unread: true
 
 > [!note]- Science/Economy: AI-designed pan-coronavirus vaccine candidate passes first human trial (ScienceDaily)
 > An AI-designed universal coronavirus vaccine candidate successfully cleared its first phase of human clinical trials, demonstrating promising immune responses against multiple coronavirus variants including SARS-CoV-2 and related betacoronaviruses. Researchers used machine learning to identify antigens targeting conserved regions shared across coronaviruses, aiming for broader protection than existing COVID-19 vaccines. If results hold in later-stage trials, the approach could become a blueprint for rapid, AI-accelerated vaccine development against future pandemic threats. [Source](https://www.sciencedaily.com/news/science_society/economics/)
+
+> [!breaking]- Macro: Dow tumbles 1,586 pts as Nov CPI holds at 3.7%; Fed signals 2 more 2027 hikes (Yahoo Finance)
+> US November CPI came in at 3.7% year-on-year — flat versus October — and −0.1% month-on-month on December 10, as lower energy prices failed to cool annual inflation. Stocks sold off sharply: the Dow Jones fell 1,586 points (−3.1%), its worst session since November 5, while the S&P 500 and Nasdaq each shed roughly 3%. The rout follows Wednesday's Fed rate hike and policymakers' projection of two further quarter-point increases in 2027 with no cuts until 2028. [Source](https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html)
+
+> [!note]- Tech/AI: Broadcom Q4 AI chip revenue hits $22.3B (+245%), guides FY27 to $125B (The Inference)
+> Broadcom reported fiscal Q4 2026 results on December 9 with AI semiconductor revenue surging 245% year-on-year to $22.3 billion — 62.9% of total quarterly revenue of $35.4 billion (+97% YoY). CEO Hock Tan guided Q1 FY27 AI chip revenue at $26 billion and raised full-year FY27 AI guidance to $125 billion, up from $115 billion, citing the near-certainty of in-house custom chip development by all frontier model labs. The result cements Broadcom alongside Nvidia as the dominant infrastructure beneficiaries of the ongoing AI capital expenditure cycle. [Source](https://theinference.org/article/broadcom-guides-26-billion-of-ai-chip-revenue-for-next-quarter)
 
 > [!note]- [[12-09-26 Wed]]
 > ### [[12-09-26 Wed]]
