@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-11T05:14
+updated: 2026-12-11T19:01
 topic: daily news
 frequency: daily
 ongoing: false
@@ -102,6 +102,26 @@ unread: true
 
 > [!note]- Science/Economy: AI-designed pan-coronavirus vaccine candidate passes first human trial (ScienceDaily)
 > An AI-designed universal coronavirus vaccine candidate successfully cleared its first phase of human clinical trials, demonstrating promising immune responses against multiple coronavirus variants including SARS-CoV-2 and related betacoronaviruses. Researchers used machine learning to identify antigens targeting conserved regions shared across coronaviruses, aiming for broader protection than existing COVID-19 vaccines. If results hold in later-stage trials, the approach could become a blueprint for rapid, AI-accelerated vaccine development against future pandemic threats. [Source](https://www.sciencedaily.com/news/science_society/economics/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: PM Wong calls US tariff case on Singapore 'disappointing and unjustified' (The Star)
+> Singapore PM Lawrence Wong pushed back publicly against a US argument for imposing tariffs on Singapore, calling the case "disappointing and unjustified." The rebuke follows ongoing US-Singapore trade friction amid Washington's broader tariff campaign, with Wong emphasising that Singapore's entrepôt-driven trade surplus with the US does not justify punitive measures. The statement signals that even close US allies are unwilling to accept tariff rationales without challenge. [Source](https://thestar.com.my/aseanplus/aseanplus-news/2026/12/10/asean-news-headlines-as-at-10pm-on-thursday-dec-10)
+
+> [!note]- Malaysia: New Covid-19 Perijove subvariant detected; WHO assesses global risk as low (Bernama)
+> Malaysia's Health Ministry confirmed on December 9 that the PJ.2.1 subvariant, dubbed "Perijove," has been detected through clinical genomic surveillance, with the sample confirmed by whole-genome sequencing at the National Public Health Laboratory on November 5. The subvariant has spread to at least 24 countries, and airport wastewater surveillance at KLIA found traces from aircraft arriving from three different countries. No additional travel restrictions are imposed; high-risk groups are advised to stay current with COVID-19 vaccinations. [Source](https://www.bernama.com/en/news.php?id=2646097)
+
+> [!breaking]- World: Eisenkot sworn in as Israeli PM after 58-50 Knesset confidence vote (Globe TV)
+> Gadi Eisenkot was sworn in as Israel's new prime minister on December 11 after winning a 58-50 confidence vote in the Knesset, ending Benjamin Netanyahu's long tenure in power. Eisenkot had announced a minority government on December 7, backed by centrist, left-leaning, and Arab factions, pledging to reverse several of Netanyahu's key policies. Netanyahu, still leading the Knesset's largest party, immediately vowed to bring down the new coalition. [Source](https://globetv.app/news/world-news-24-hours-december-11-2026)
+
+> [!note]- World: Putin declares conquest of eastern Ukraine inevitable at annual press conference (Reuters)
+> Russian President Vladimir Putin declared at his annual year-end press conference that Russia's takeover of eastern Ukraine is inevitable and vowed to press on with the military campaign. He also confirmed plans to reinforce Russian defences in the Baltic exclave of Kaliningrad amid NATO's eastern flank buildup. Russian strikes this week killed six in Ukraine and hit a bridge in Kyiv. [Source](https://globetv.app/news/world-news-24-hours-december-11-2026)
+
+> [!note]- Tech: Amazon moves to build own AI chip business to challenge Nvidia's data centre dominance (Bloomberg)
+> Amazon is reportedly expanding its own end-to-end AI chip programme, aiming to compete directly with Nvidia's stranglehold on data centre AI compute. The push mirrors similar efforts by Google and Microsoft to develop proprietary silicon and reduce costly dependence on Nvidia GPUs. The move comes as Fitch warned that the AI debt boom — driven by massive GPU financing — risks creating systemic financial contagion if sentiment turns. [Source](https://www.bloomberg.com/ai)
+
+> [!note]- Science/Economy: WHO demands 6-month Congo ceasefire as Ebola death toll passes 6,200 (Al Jazeera)
+> WHO Director-General Tedros Adhanom called on the UN Security Council to demand a minimum six-month humanitarian truce in conflict-hit eastern Congo, warning that ongoing fighting is making Ebola containment "nearly impossible." The Bundibugyo strain outbreak has killed 6,209 of 12,550 confirmed cases, with no approved vaccine or treatment. Al Jazeera reported on December 8 that escalating hostilities threaten a new surge in infections even as cases had been declining in Ituri province. [Source](https://aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns)
 
 > [!note]- [[12-10-26 Thu]]
 > ### [[12-10-26 Thu]]
