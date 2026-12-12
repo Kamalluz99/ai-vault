@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-12T05:16
+updated: 2026-12-12T19:03
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Exercise cuts time spent in atrial fibrillation by 45% in yearlong cardiac trial (SciTechDaily)
 > A yearlong clinical trial found that adding supervised exercise to standard treatment for atrial fibrillation reduced the time patients spent in the irregular heart rhythm by 45%, significantly outperforming medication alone. Participants who exercised also reported better quality of life, fewer symptom episodes, and reduced hospitalisation rates over the study period. The findings bolster calls for exercise prescription to become a standard component of AF management alongside pharmacotherapy and ablation. [Source](https://scitechdaily.com/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Singapore vehicles with unpaid MY fines barred from exit Jan 4 (SCMP)
+> Malaysia's road transport department will begin stopping Singapore-registered vehicles carrying unresolved traffic summonses from leaving the country starting January 4, 2027. Affected drivers can still enter Malaysia but must settle their outstanding fines before being permitted to exit. The enforcement targets a persistent backlog of unresolved summonses issued to foreign-registered vehicles and was announced on December 11. [Source](https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia)
+
+> [!breaking]- World: Serbia munitions factory blast kills several workers, injures hundreds (BBC)
+> A large explosion at a munitions factory in Serbia on December 12 killed at least several workers and injured hundreds of others, with local officials confirming fatalities and deploying emergency services to the blast site. The explosion was audible across a wide radius and caused significant structural damage to the facility. The incident has prompted immediate calls for a review of Serbia's industrial safety regulations for facilities handling explosive materials. [Source](https://kiosknews.app/briefing/2026-12-12)
+
+> [!note]- Malaysia: Indonesia arrests alleged leader of Malaysian military drug ring in Kalimantan (SCMP)
+> Indonesian authorities arrested the suspected ringleader of a Malaysian military-linked drug-smuggling network from a house in North Kalimantan, with Malaysian police confirming the detention of Devid Udin. The bust follows PM Anwar Ibrahim's declaration this week of an "all-out war" against crime and drug trafficking, and his acknowledgement of calls for a Royal Commission of Inquiry into the alleged RMAF drug case. The cross-border arrest underscores the regional dimension of Malaysia's narcotics challenge. [Source](https://www.scmp.com/topics/malaysia)
+
+> [!note]- World: Ukraine and Russia both signal support for Trump-brokered holiday ceasefires (BBC)
+> Both Ukraine and Russia have expressed openness to US-backed Christmas and New Year holiday ceasefires, in what would mark the first temporary pause in fighting since hostilities intensified. Trump's team proposed the ceasefires as a stepping stone toward broader peace negotiations, though terms and monitoring arrangements remain to be agreed. Separately, Russian strikes this week killed two people in Odesa and Dnipro, while a car bomb in Kyiv killed four others. [Source](https://kiosknews.app/briefing/2026-12-12)
+
+> [!note]- Tech: OpenAI launches GPT-6.3 Astra with 24-hour persistent memory mode (AI Weekly)
+> OpenAI unveiled GPT-6.3 Astra, featuring a 24-hour persistent conversation mode that retains context across extended sessions without resetting. The launch comes alongside Microsoft shipping MAI Code 2.1 and Google steering all new AI work to Keras and JAX after moving TensorFlow 2.22 into maintenance mode. US prosecutors separately charged three people for conspiring to smuggle Nvidia AI chips to China through shell companies. [Source](https://aiweekly.co/)
+
+> [!note]- Science/Economy: OECD warns global economy's 'buffers wearing thin' as tech sell-off deepens (CNBC)
+> The OECD warned in its latest assessment that the world economy's ability to absorb fresh shocks is diminishing, flagging high debt, persistent inflation, and geopolitical disruption as compounding risks. Global stocks fell Friday as a tech sell-off extended weekly losses, with oil sliding to multi-month lows and Treasury yields easing as investors sought safety. The IEA also cut its 2027 oil supply outlook, citing tanker attacks in the Middle East and Ukrainian strikes on Russian refineries as threats to market recovery. [Source](https://www.cnbc.com/economy/)
 
 > [!note]- [[12-11-26 Fri]]
 > ### [[12-11-26 Fri]]
