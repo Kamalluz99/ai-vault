@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-12T19:03
+updated: 2026-12-12T21:08
 topic: daily news
 frequency: daily
 ongoing: false
@@ -100,6 +100,8 @@ unread: true
 > [!note]- Science/Economy: OECD warns global economy's 'buffers wearing thin' as tech sell-off deepens (CNBC)
 > The OECD warned in its latest assessment that the world economy's ability to absorb fresh shocks is diminishing, flagging high debt, persistent inflation, and geopolitical disruption as compounding risks. Global stocks fell Friday as a tech sell-off extended weekly losses, with oil sliding to multi-month lows and Treasury yields easing as investors sought safety. The IEA also cut its 2027 oil supply outlook, citing tanker attacks in the Middle East and Ukrainian strikes on Russian refineries as threats to market recovery. [Source](https://www.cnbc.com/economy/)
 
+> [!note]- Nike (NKE): ~$34.25 Dec 12 (+0.26%); unrealised −$1,722; Q2 on Dec 17 (Zacks)
+> Nike (NKE) traded around $34.25 on December 12 — intraday range $34.08–$34.91 — marginally above Thursday's close of $34.16, leaving an unrealised loss of approximately −$1,722 on 46 shares at a $71.69 cost basis. A Zacks analysis published December 11 flagged that the stock's current valuation multiples look stretched relative to near-term earnings expectations despite a 50%-plus drawdown from its 52-week high of $69.14. Fiscal Q2 earnings on December 17 remain the next major catalyst, with weak China sales still the primary downside risk. [Source](https://zacks.com/stock/news/3044779/nikes-premium-valuation-raises-concerns-buy-now-or-stay-away)
 > [!note]- [[12-11-26 Fri]]
 > ### [[12-11-26 Fri]]
 > 
