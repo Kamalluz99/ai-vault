@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-13T19:01
+updated: 2026-12-13T21:08
 topic: daily news
 frequency: daily
 ongoing: false
@@ -80,6 +80,7 @@ unread: true
 > [!note]- Science: ARPA-H backs $15M Rochester study on brain ageing in space via organoids and tissue chips (Univ. of Rochester)
 > The University of Rochester received roughly $15 million through ARPA-H's COSMOS initiative to study whether brain tissue ages faster in microgravity and radiation aboard the ISS. Using brain organoids and tissue chips, the team will probe accelerated neurological ageing alongside a parallel Stanford COSMOS-HEART project on cardiac ageing in orbit. Findings could point toward new treatments for Alzheimer's and other age-related brain diseases on Earth while protecting future long-duration astronauts. [Source](https://www.rochester.edu/newscenter/arpa-h-cosmos-initiative-outer-space-tissue-chips-brain-cells-737252/)
 
+
 > **Evening update**
 
 > [!note]- SG & Malaysia: Chinese firms keep Singapore HQ, shift factories to SE Asia amid US chip curbs (SCMP)
@@ -99,6 +100,13 @@ unread: true
 
 > [!note]- Science/Economy: Trump signs stopgap funding bill; OECD warns global growth buffers 'wearing thin' (Euronews)
 > President Trump signed a short-term continuing resolution averting a US government shutdown and giving lawmakers three more months to negotiate full-year appropriations. The stopgap measure passed with bipartisan support but leaves unresolved a deeper standoff over discretionary spending levels. The OECD separately warned that the world economy's resilience is diminishing, with high debt, persistent inflation, and geopolitical disruption compounding as risks heading into 2027. [Source](https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-morning)
+
+
+> [!breaking]- World: Deal reached to end Iran war; Trump orders halt to US naval blockade (PBS NewsHour)
+> A deal has been reached to end the Iran war, with President Trump ordering a stop to the US naval blockade of the Strait of Hormuz. The agreement follows months of on-and-off ceasefire talks, a two-week April ceasefire, and Iranian sea-mine attacks on tankers despite US military escorts. Key outstanding issues including Iran's nuclear programme are expected to be addressed in follow-on negotiations. If confirmed, this marks the most significant US diplomatic resolution of 2026. [Source](https://www.pbs.org/newshour/world/deal-is-reached-to-end-iran-war-and-trump-orders-stop-to-us-naval-blockade)
+
+> [!note]- Nike (NKE): ~$34.25 Dec 12 close (mkt closed Sun); unrealised −$1,722; Q2 Dec 17 (Benzinga)
+> Nike (NKE) closed at approximately $34.25 on Friday December 12 — markets are closed Sunday — leaving an unrealised loss of approximately −$1,722 on 46 shares at a $71.69 cost basis (46 × ($34.25 − $71.69)). The 52-week range is $31.97–$69.14; Morningstar recently cut Nike's moat rating to narrow with a revised fair value of $52.50. Analyst consensus is Hold with an average target of $36.42; fiscal Q2 earnings due December 17 are the next major catalyst, with the Street expecting EPS ~$0.36–$0.38 on revenue ~$11.1B, down ~28% and ~11% year-over-year with Greater China weakness the primary watch item. [Source](https://www.benzinga.com/trading-ideas/movers/26/12/63956189/nike-q2-earnings-preview-weak-china-sales-expected-to-weigh-on-eps)
 
 > [!note]- [[12-12-26 Sat]]
 > ### [[12-12-26 Sat]]
