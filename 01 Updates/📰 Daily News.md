@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-13T05:11
+updated: 2026-12-13T19:01
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: ARPA-H backs $15M Rochester study on brain ageing in space via organoids and tissue chips (Univ. of Rochester)
 > The University of Rochester received roughly $15 million through ARPA-H's COSMOS initiative to study whether brain tissue ages faster in microgravity and radiation aboard the ISS. Using brain organoids and tissue chips, the team will probe accelerated neurological ageing alongside a parallel Stanford COSMOS-HEART project on cardiac ageing in orbit. Findings could point toward new treatments for Alzheimer's and other age-related brain diseases on Earth while protecting future long-duration astronauts. [Source](https://www.rochester.edu/newscenter/arpa-h-cosmos-initiative-outer-space-tissue-chips-brain-cells-737252/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Chinese firms keep Singapore HQ, shift factories to SE Asia amid US chip curbs (SCMP)
+> More Chinese companies are maintaining headquarters in Singapore while relocating manufacturing to lower-cost neighbours such as Vietnam and Indonesia, as US semiconductor export restrictions tighten. The strategy preserves access to Singapore's financial infrastructure and bilateral trade agreements while helping firms sidestep American chip curbs. The trend reflects broader corporate restructuring as Washington's technology containment measures continue to reshape regional supply chains. [Source](https://www.scmp.com/news/asia/southeast-asia)
+
+> [!note]- Malaysia: Malaysia repatriates nearly 1,500 Myanmar nationals amid rights concerns (SCMP)
+> Malaysia has deported nearly 1,500 Myanmar nationals in a move that has drawn sharp criticism from human rights groups, who warn returnees face a risk of persecution under Myanmar's military government. UNHCR said it was not consulted before the repatriation flights, and rights organisations including Fortify Rights have called for an immediate halt. The deportations come amid growing domestic pressure on the government to curb irregular migration following a series of high-profile incidents. [Source](https://www.scmp.com/news/asia/southeast-asia)
+
+> [!breaking]- World: Belgian PM De Wever resigns after coalition budget talks collapse (Anadolu Agency)
+> Belgian Prime Minister Bart De Wever resigned on December 13 after negotiations to form a stable coalition government around a shared budget programme broke down. The collapse plunges Belgium into renewed political uncertainty less than a year after De Wever was sworn in following an extended post-election stalemate. The country now faces the prospect of snap elections or an extended caretaker administration at a time of mounting fiscal pressure across the eurozone. [Source](https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159)
+
+> [!note]- World: Iran's IRGC shoots down US MQ-9 Reaper drone near Bushehr nuclear site (Euronews)
+> Iran's Islamic Revolutionary Guard Corps announced it shot down a US MQ-9 Reaper surveillance drone after it entered Iranian airspace near the Bushehr nuclear facility. The incident marks the latest in a series of drone confrontations in the region and comes as indirect US-Iran nuclear negotiations remain stalled. The US military had not publicly confirmed the shoot-down at time of reporting. [Source](https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-morning)
+
+> [!note]- Tech: UK pushes US and China toward AI safety inspection accord (TechXplore)
+> The UK government is pressing Washington and Beijing to agree to an inspection-style international framework for monitoring the development of frontier AI models, modelled loosely on nuclear non-proliferation arrangements. The proposal is being advanced ahead of an upcoming multilateral AI safety summit and would create mutual transparency obligations for the world's two dominant AI powers. Diplomats acknowledge significant hurdles given the depth of US-China technology rivalry. [Source](https://techxplore.com/machine-learning-ai-news/)
+
+> [!note]- Science/Economy: Trump signs stopgap funding bill; OECD warns global growth buffers 'wearing thin' (Euronews)
+> President Trump signed a short-term continuing resolution averting a US government shutdown and giving lawmakers three more months to negotiate full-year appropriations. The stopgap measure passed with bipartisan support but leaves unresolved a deeper standoff over discretionary spending levels. The OECD separately warned that the world economy's resilience is diminishing, with high debt, persistent inflation, and geopolitical disruption compounding as risks heading into 2027. [Source](https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-morning)
 
 > [!note]- [[12-12-26 Sat]]
 > ### [[12-12-26 Sat]]
