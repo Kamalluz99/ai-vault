@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-14T05:11
+updated: 2026-12-14T19:01
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: NASA Roman Space Telescope reveals 1.3-billion-pixel Carina Nebula panorama with 2.5 million stars (NASA)
 > NASA released the first images from the Nancy Grace Roman Space Telescope on December 7, including a sweeping 1.3-billion-pixel panorama of the Carina Nebula Complex — 7,500 light-years away — showing over 2.5 million stars, the largest high-resolution view of this star-forming region ever captured. Roman covers wide fields at Hubble-level resolution, enabling surveys that would take decades with existing telescopes. The images signal Roman's readiness for flagship programs including a dark energy survey and an exoplanet census. [Source](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: S'pore vehicles with unpaid fines to be barred from leaving Malaysia (SCMP)
+> Malaysia's road transport department will begin checking foreign-registered vehicles for outstanding traffic summonses from January 4, 2027, with Singapore-registered cars potentially barred from leaving the country until fines are settled. Authorities recorded 14,280 outstanding summonses tied to Singapore-registered vehicles between 2014 and September 2026. The move is Malaysia's latest push to enforce cross-border traffic law compliance amid the high daily volume of vehicles crossing the Causeway and Second Link. [Source](https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia)
+
+> [!note]- Malaysia: Parliament to debate frozen accounts and AI misuse risks (The Sun)
+> Malaysia's Parliament is set to discuss the growing problem of frozen bank accounts — a source of mounting public frustration — alongside proposed guardrails against AI misuse in financial crimes and scams. The debate reflects increasing pressure on lawmakers to address digital financial vulnerabilities following a surge in scam-related account freezes. The session is expected to bring forward proposals on clearer protocols for victims to appeal account restrictions and enhanced obligations on platforms hosting AI-powered fraud tools. [Source](https://thesun.my/local_news)
+
+> [!breaking]- World: Gadi Eisenkot sworn in as Israeli PM after coalition ousts Netanyahu (NBC News)
+> Gadi Eisenkot was sworn in as Israel's new prime minister after a coalition government won a confidence vote in the Knesset, ending Benjamin Netanyahu's latest tenure. The transition marks a major political realignment in Israel, with Eisenkot — a former IDF chief of staff — taking the helm amid ongoing security challenges and international pressure over Gaza. Netanyahu's departure ends decades of near-continuous political dominance, with the new government expected to shift Israeli foreign policy toward a more multilateral posture. [Source](https://www.nbcnews.com/world)
+
+> [!note]- World: Trump and Xi to meet again as Nvidia chip ban strains US-China relations (NBC News)
+> US President Trump and Chinese President Xi Jinping are preparing for another direct meeting as tensions over Nvidia's expanded chip export ban continue to rattle relations between the two countries. The ban, which restricted advanced AI chip sales to Chinese customers, has prompted retaliatory moves from Beijing and triggered market volatility. The planned summit is seen as an effort to prevent the technology dispute from triggering a broader economic decoupling heading into 2027. [Source](https://www.nbcnews.com/world)
+
+> [!note]- Tech: OpenAI launches GPT-6.3 Astra; Time names Anthropic CEO Dario Amodei Person of Year (The Neuron)
+> OpenAI released GPT-6.3 Astra — its second major model update in under a month — with native sound and video input capabilities, putting further pressure on rivals in the rapidly accelerating AI race. Separately, Time magazine named Anthropic CEO Dario Amodei as its 2026 Person of the Year, citing his leadership in AI safety during a period when frontier models crossed new capability thresholds. The dual announcements underscore a deepening public reckoning with AI power, speed, and safety governance. [Source](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/)
+
+> [!note]- Science/Economy: World billionaire count tops 3,000 for first time; combined wealth hits record $19.7T (NPR)
+> The global billionaire population has crossed 3,000 for the first time, rising 13% this year, while their combined wealth climbed nearly 25% to a record $19.7 trillion, according to UBS data. The surge reflects strong equity markets and AI-driven wealth concentration, with tech billionaires accounting for a disproportionate share of the gains. The milestone arrives as the OECD separately warns that the global economy's resilience buffers are wearing thin heading into 2027. [Source](https://www.npr.org/sections/world/)
 
 > [!note]- [[12-13-26 Sun]]
 > ### [[12-13-26 Sun]]
