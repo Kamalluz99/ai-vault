@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-14T19:01
+updated: 2026-12-14T21:08
 topic: daily news
 frequency: daily
 ongoing: false
@@ -99,6 +99,12 @@ unread: true
 
 > [!note]- Science/Economy: World billionaire count tops 3,000 for first time; combined wealth hits record $19.7T (NPR)
 > The global billionaire population has crossed 3,000 for the first time, rising 13% this year, while their combined wealth climbed nearly 25% to a record $19.7 trillion, according to UBS data. The surge reflects strong equity markets and AI-driven wealth concentration, with tech billionaires accounting for a disproportionate share of the gains. The milestone arrives as the OECD separately warns that the global economy's resilience buffers are wearing thin heading into 2027. [Source](https://www.npr.org/sections/world/)
+
+> [!note]- World: Earthquake kills 62 in northwestern China; G20 opens in Miami (NPR)
+> A strong earthquake struck northwestern China early Monday, killing at least 62 people and injuring more than 100, with rescue teams working in near-freezing conditions. The G20 summit opened in Miami the same day with AI governance among the top agenda items; Saudi Crown Prince Mohammed bin Salman was notably absent. Iran's IRGC separately announced a strike on Kuwait's Ali Al Salem Air Base, compounding regional instability. [Source](https://havanatimes.org/news/international-news-briefs-for-monday-december-14-2026/)
+
+> [!note]- Nike (NKE): ~$34.25 (Dec 12 close); mkt weak Dec 14; unrealised −$1,722; Q2 on Dec 17 (Benzinga)
+> Nike (NKE) last closed at approximately $34.25 on Friday December 12, leaving an unrealised loss of −$1,722 on 46 shares at a $71.69 cost basis (46 × ($34.25 − $71.69)). Monday's broad equity retreat — Dow −0.8%, Nasdaq −1.1%, Bitcoin slipping to ~$46,000 — added fresh headwinds ahead of fiscal Q2 earnings on December 17. Benzinga's "Fallen Angel" preview flags weak Greater China sales as the primary downside risk; analyst consensus expects EPS ~$0.36–$0.38 on revenue ~$11.1B, down ~28% and ~11% year-over-year. [Source](https://www.benzinga.com/markets/equities/26/12/64105684/nike-has-become-a-fallen-angel-will-its-earnings-boost-the-stock)
 
 > [!note]- [[12-13-26 Sun]]
 > ### [[12-13-26 Sun]]
