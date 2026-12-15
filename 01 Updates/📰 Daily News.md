@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-15T05:10
+updated: 2026-12-15T19:01
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Widely prescribed osteoarthritis drug fails major clinical trial for knee pain (ScienceDaily)
 > A widely prescribed osteoarthritis drug showed no meaningful improvement in knee pain or joint inflammation in a major clinical trial, raising doubts about one of the most common treatment approaches for the condition. The results, reported December 13, could prompt a reassessment of prescribing guidelines for millions of patients worldwide who currently use the drug. Researchers said the findings underscore the urgent need for new, evidence-based osteoarthritis therapies. [Source](https://www.sciencedaily.com/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: SG and MY agree to deepen online safety cooperation against scams (The Star)
+> Malaysia and Singapore agreed on 14 December to strengthen cooperation on online safety, shielding the public from cyber threats and scams. Communications Minister Fahmi Fadzil met Singapore counterpart Josephine Teo and said Malaysia would study Singapore's dedicated government phone numbers that help citizens verify official calls. The move builds on the December 5 Leaders' Retreat in Ipoh where PM Wong and PM Anwar exchanged several bilateral agreements. [The Star](https://www.thestar.com.my/news/nation/2026/12/14/malaysia-singapore-to-strengthen-cooperation-on-online-safety-says-fahmi)
+
+> [!note]- Malaysia: Singapore envoy testifies in KL court over clinic robbery injury (Malay Mail)
+> Singapore's ambassador to Malaysia appeared in a Kuala Lumpur court to give testimony about a clinic robbery in which they were injured, a case drawing diplomatic attention at a time of active bilateral engagement. The hearing is part of ongoing criminal proceedings highlighting the security environment for foreign missions in Malaysia. [Malay Mail](https://www.malaymail.com)
+
+> [!breaking]- World: IRGC confirms 8 oil tankers hit by naval mines in Strait of Hormuz since dawn (Anadolu Agency)
+> The IRGC Navy confirmed that eight oil tankers caught fire and were immobilised after striking naval mines in the eastern Strait of Hormuz since dawn on 15 December, with a Qatar-linked LNG carrier also struck by an unidentified object in the strait. The incidents disrupt one of the world's most critical energy corridors — handling roughly 20% of global oil trade — just days after a reported deal to end the Iran war, raising doubts about its durability. Oil markets moved sharply higher on the news, compounding supply-disruption risks already elevated by earlier tanker attacks this month. [Anadolu Agency](https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308)
+
+> [!note]- World: G20: Ukraine-Russia agree to three holiday truces; EU-Trump split over Putin exposed (10 Things Global News)
+> Ukraine and Russia agreed to three holiday ceasefires in late December and early January on the sidelines of the G20 in Miami, where European leaders pressed Putin over war responsibility in a visible split with Trump. Trump meanwhile made "positive progress" with Erdogan on Turkey's request for a large number of F-35 jets. Separately, Israel struck Hezbollah underground facilities in Lebanon's Bekaa Valley despite the ceasefire agreement there. [10 Things Global News](https://www.10things.news/p/10-things-global-news-15th-december-b1b)
+
+> [!note]- Tech: Google overhauls Gemini AI agent to rival Muse and Dots; launches camera-equipped smart glasses (AI Weekly)
+> Google unveiled a major Gemini AI agent overhaul designed to compete with Meta's Muse and Apple's Dots, with improved multi-step reasoning and persistent memory across consumer and enterprise tiers. The company simultaneously launched smart glasses with integrated cameras and microphones for hands-free photo capture and voice AI interaction. The dual launches represent Google's most significant push to recapture ground in both AI-agent software and AI wearables. [AI Weekly](https://aiweekly.co/)
+
+> [!note]- Science/Economy: India and US agree trade deal targeting $500B in bilateral trade by 2030 (Anadolu Agency)
+> India and the United States agreed to pursue a bilateral trade deal targeting $500 billion in two-way trade by 2030, announced on the sidelines of the G20 in Miami. The deal reflects India's strategy of converting US tariff pressure into constructive agreements, with New Delhi also committing to increased American energy and defence purchases. Finalised terms are yet to be published, with follow-on negotiations expected in early 2027. [Anadolu Agency](https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308)
 
 > [!note]- [[12-14-26 Mon]]
 > ### [[12-14-26 Mon]]
