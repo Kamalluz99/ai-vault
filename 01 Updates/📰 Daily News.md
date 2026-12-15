@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-15T19:01
+updated: 2026-12-15T21:08
 topic: daily news
 frequency: daily
 ongoing: false
@@ -99,6 +99,12 @@ unread: true
 
 > [!note]- Science/Economy: India and US agree trade deal targeting $500B in bilateral trade by 2030 (Anadolu Agency)
 > India and the United States agreed to pursue a bilateral trade deal targeting $500 billion in two-way trade by 2030, announced on the sidelines of the G20 in Miami. The deal reflects India's strategy of converting US tariff pressure into constructive agreements, with New Delhi also committing to increased American energy and defence purchases. Finalised terms are yet to be published, with follow-on negotiations expected in early 2027. [Anadolu Agency](https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308)
+
+> [!note]- AI: Magic rejects $10B valuation, cuts third of staff, pivots to Longrun alignment lab (The Next Web)
+> AI startup Magic turned down a venture investment at a $10 billion valuation — 3.6× its last $2.75 billion round — and laid off roughly a third of its staff, fully exiting the frontier model race. CEO Eric Steinberger announced the pivot to safety alignment research under a new spinout called Longrun, to be funded by licensing Magic's IP and GPU tooling sales. The move is one of the most dramatic safety-first pivots by a venture-backed lab to date, arriving as the AI coding market Magic targeted has filled with OpenAI Codex, Anthropic Claude Code, and Cognition. [Source](https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger)
+
+> [!note]- Nike (NKE): ~$33.71 Dec 15 (−2.35%); unrealised −$1,747; Q2 in 2 days Dec 17 (Investing.com)
+> Nike (NKE) fell approximately 2.35% on December 15, trading around $33.71 versus a previous close of $34.52, deepening the unrealised loss on 46 shares at a $71.69 cost basis to roughly −$1,747 (46 × ($33.71 − $71.69)). Fiscal Q2 results are due after the close on December 17, with Wall Street consensus at EPS ~$0.38 on revenue ~$11.24B; analyst sentiment skews heavily bearish with nine Strong Sell ratings and an average target of $36.51 — just 2% above today's price. Greater China sales weakness and the broad macro headwind from the ongoing rate-hike cycle remain the primary watch items. [Source](https://www.investing.com/equities/nike)
 
 > [!note]- [[12-14-26 Mon]]
 > ### [[12-14-26 Mon]]
