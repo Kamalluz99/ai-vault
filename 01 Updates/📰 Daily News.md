@@ -120,6 +120,9 @@ unread: true
 >
 > > [!note]- Economy: Global stocks near wiping out 2026 gains as AI trade unravels; EM index in bear market (Bloomberg)
 > > Global equities are on the verge of erasing all their 2026 gains as the AI-driven rally reverses sharply. Bloomberg reports the MSCI All Country World Index has fallen to within 1% of its year-start level, while emerging-market stocks have entered a bear market with declines exceeding 20%. The selloff is concentrated in AI-exposed names, with Nvidia at a 52-week low and broader tech indices retreating as investors reassess growth expectations. [Bloomberg](https://bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels)
+>
+> > [!note]- Nike (NKE): ~$33.80 Dec 16 (flat); unrealised −$1,743; Q2 earnings tomorrow Dec 17 (Yahoo Finance)
+> > Nike (NKE) traded around $33.80 on December 16 — roughly flat from December 15's close of $33.71 — leaving an unrealised loss of approximately −$1,743 on 46 shares at a $71.69 cost basis (46 × ($33.80 − $71.69)). Fiscal Q2 results are due after the close on December 17, with Wall Street consensus at EPS ~$0.37 on revenue ~$11.12B — down ~28% and ~11% year-over-year respectively. Options traders are pricing in an 8.29% move in either direction post-earnings, with the primary downside risk centred on Greater China weakness; Moody's also recently downgraded Nike's senior unsecured notes from A2 to A3. [Source](https://finance.yahoo.com/markets/options/articles/nike-q2-earnings-preview-options-194202559.html)
 
 > [!note]- [[12-15-26 Tue]]
 > ### [[12-15-26 Tue]]
