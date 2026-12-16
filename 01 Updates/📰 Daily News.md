@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-16T05:10
+updated: 2026-12-16T19:01
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: GLP-1 diabetes drugs found to protect the heart far beyond blood sugar and weight loss (ScienceDaily)
 > New research confirms that GLP-1 receptor agonists — the drug class behind Ozempic and Wegovy — provide cardiovascular protection through mechanisms entirely independent of their blood-sugar and weight-loss effects, including reducing arterial inflammation and stabilising vulnerable plaque. The findings strengthen the case for prescribing GLP-1 drugs to heart patients who may not have diabetes or obesity, potentially broadening one of the most commercially successful drug classes in decades. Researchers say the results open a new chapter in preventive cardiology. [Source](https://www.sciencedaily.com/news/health_medicine/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: SG vehicles with unpaid fines barred from leaving Malaysia from Jan 4 (The Star)
+> Malaysia will begin barring Singapore-registered vehicles with outstanding traffic fines from exiting the country starting 4 January, as part of a crackdown on foreign motorists who ignore summonses. Checks will be conducted at all major border crossings, and unpaid fines must be settled before departure. The move follows repeated complaints from Malaysian traffic enforcement about the difficulty of collecting fines from non-resident drivers. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/asean-news-headlines-at-10pm-on-tuesday-dec-15-2026)
+
+> [!note]- Malaysia: MCMC to audit social media platforms over compliance with under-16 age restrictions (NST)
+> Malaysia's communications regulator MCMC will audit major social media platforms to verify compliance with the government's ban on users under 16, enforced under the Communications and Multimedia Act. Platforms failing to implement adequate age-verification mechanisms face regulatory action. The audit follows growing concern over online harms affecting young users and Malaysia's broader push to tighten digital safeguards for minors. [NST](https://www.nst.com.my/news)
+
+> [!breaking]- World: Russia-Ukraine execute largest prisoner swap of the war — 500 each, 3,000+ expected (Globe TV)
+> Russia and Ukraine began their largest prisoner exchange since the war started, with 500 captives freed on each side in Belarus as the first stage of a swap expected to exceed 3,000. The deal was brokered on the G20 sidelines in Doral, Florida, and represents a rare humanitarian breakthrough amid stalled peace talks. Zelensky also said he would be willing to step down if it would end the war, though Ukrainian law bars elections under martial law. [Globe TV](https://globetv.app/news/world-news-24-hours-december-16-2026)
+
+> [!note]- World: Iran orders military to break US naval blockade, threatens to strike American warships (Euronews)
+> Iran has ordered its military to breach the US naval blockade, sharply escalating its confrontation with Washington a day after eight tankers were struck in the Strait of Hormuz. Tehran threatened to strike American warships if they enforce the blockade, raising fears of open hostilities between US and Iranian naval forces. The standoff casts serious doubt on the durability of a temporary deal announced last week. [Euronews](https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-morning)
+
+> [!note]- Tech: Nvidia halts China shipments of US-compliant AI chips, closing key export loophole (CNBC)
+> Nvidia has suspended deliveries to China of AI chips specifically designed to comply with US export rules, in what appears to be a tightening of the technology embargo. The halt closes a loophole that Chinese firms had been using to access cutting-edge AI hardware, and adds pressure on Nvidia stock, which hit a 52-week low this week. The move follows further guidance from US authorities limiting even export-compliant chip sales to Chinese buyers. [CNBC](https://www.cnbc.com)
+
+> [!note]- Economy: Global stocks near wiping out 2026 gains as AI trade unravels; EM index in bear market (Bloomberg)
+> Global equities are on the verge of erasing all their 2026 gains as the AI-driven rally reverses sharply. Bloomberg reports the MSCI All Country World Index has fallen to within 1% of its year-start level, while emerging-market stocks have entered a bear market with declines exceeding 20%. The selloff is concentrated in AI-exposed names, with Nvidia at a 52-week low and broader tech indices retreating as investors reassess growth expectations. [Bloomberg](https://bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels)
 
 > [!note]- [[12-15-26 Tue]]
 > ### [[12-15-26 Tue]]
