@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-17T05:01
+updated: 2026-12-17T19:10
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,29 @@ unread: true
 
 > [!note]- Science: OSIRIS-REx asteroid samples contain life-critical phosphorus formed naturally in space (Space.com)
 > Analysis of samples returned by NASA's OSIRIS-REx mission from asteroid Bennu found phosphorus-containing compounds critical to life — including precursors used in DNA, RNA, and cell membranes — that formed through natural chemistry in space. The findings strengthen the hypothesis that life's key building blocks were delivered to early Earth by asteroid and comet impacts. Separately, astronomers detected methanimine, a prebiotic molecule, in Titan's atmosphere using ALMA. [Source](https://www.space.com/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: 55,000 Malaysians renounced citizenship for Singapore since 2022, 94% of all renunciations (Yahoo News SG)
+> Malaysia's Home Ministry confirmed in a parliamentary reply that nearly 55,000 Malaysians renounced their citizenship between 2022 and November 2026, with Singapore the destination for almost 94% of all renunciations — highlighting a persistent wage and quality-of-life gap. The disclosure arrives as Singapore separately announced it will raise vehicle entry permit fees from January 1, 2027. Singapore police also reported at least 188 BTS concert ticket scams since June, costing victims at least S$175,000. [Yahoo News Singapore](https://sg.news.yahoo.com/live/nearly-55000-malaysians-renounced-citizenship-for-singapore-since-2022-ministry-says-bts-ticket-scams-cost-victims-at-least-s175000-in-about-six-months-police-say-singapore-live-news-020000372.html)
+
+> [!note]- Malaysia: Anwar says plots to topple his government have been "put on hold" (WORLD Radio)
+> Prime Minister Anwar Ibrahim declared at a press conference that attempts to topple his unity government have been "put on hold," in remarks flagging persistent but currently stalled coalition-destabilisation pressure from opposition factions. Anwar has repeatedly linked such plots to ongoing MACC corruption probes, and his approval rating holds at 56% per the latest Merdeka Centre survey. Coalition fractures remain a background risk as the country heads toward the next general election by February 2028. [WORLD Radio](https://wng.org/podcasts/thursday-morning-news-december-17-2026-1797444939)
+
+> [!note]- World: EU-India landmark FTA signed in Brussels — 2 billion-person market, 93% tariff coverage (Brussels Times)
+> The EU and India signed their landmark Free Trade Agreement in Brussels on December 16, creating a combined market covering a third of global trade and 2 billion people. India will liberalise 93% of the current value of EU imports, with dairy and cereals excluded; the deal is described as the "mother of all deals." The pact is expected to enter provisional force in mid-2027, cementing a deepening partnership as both sides navigate US tariff pressure. [Brussels Times](https://www.brusselstimes.com/2444678/eu-council-greenlights-singing-of-e180-billion-trade-pact-with-india)
+
+> [!note]- World: Israel kills 4 Nepalese UN peacekeepers in Syria; Iran widens Hormuz shipping attacks (WORLD Radio)
+> An Israeli artillery shell struck a United Nations Disengagement Observer Force facility in southern Syria, killing four Nepalese peacekeepers and drawing immediate condemnation from Kathmandu and calls for a full UN investigation. Separately, Iran widened its attacks on oil tankers and support vessels around the Strait of Hormuz, deepening the shipping disruption that has weighed on global energy markets. The UN Security Council also remains deadlocked over the next Secretary-General ahead of Guterres's departure on December 31. [WORLD Radio](https://wng.org/podcasts/thursday-morning-news-december-17-2026-1797444939)
+
+> [!note]- Tech: Senate probes Lutnick over Nvidia chip diversion to China; Trump tells Xi US open to easing curbs (Outlook India)
+> US senators grilled Commerce Secretary Howard Lutnick at the Senate Banking Committee on Thursday over how advanced Nvidia AI chips were diverted to Chinese buyers in breach of export controls, with Senator Kennedy warning Congress could strip Commerce of export oversight authority. The hearing follows Nvidia's own suspension of compliant chip shipments to China and earlier DoJ indictments for chip-smuggling via shell companies. Separately, Trump told Xi at the G20 dinner that the US is "willing to export more chips to China," raising questions about policy coherence. [Outlook India](https://www.outlookindia.com/international/nvidia-china-chip-export-scandal-howard-lutnick-us-lawmakers-jensen-huang)
+
+> [!note]- Science: China CO2 emissions on track to fall in 2026 for first time since 2016 as clean energy surges (Carbon Brief)
+> China's annual CO2 emissions are projected to fall roughly 0.9% in 2026 — the country's first full-year decline since 2016 — driven by record solar and wind buildout, an oil consumption drop linked to the Hormuz shipping crisis, and steel demand weakness from the property sector slowdown. Q3 2026 alone saw a 3.1% year-on-year emissions drop, the largest quarterly fall since COVID. Carbon Brief cautions that one down-year does not confirm a structural peak in Chinese emissions. [Carbon Brief](https://www.carbonbrief.org/analysis-chinas-co2-emissions-fall-in-q2-2026-due-to-plummeting-oil-use)
+
+> [!note]- Nike (NKE): Q2 FY27 earnings due after close today; EPS est ~$0.38 on ~$11.11B rev; unrealised −$1,743 (Benzinga)
+> Nike releases fiscal Q2 2027 results after the close on December 17, with Wall Street consensus at EPS ~$0.38 on revenue ~$11.11B — consistent with the company's own full-year guidance for a high-single-digit revenue decline and adjusted EPS of $1.15–$1.35. Shares closed around $33.80 on December 16, leaving an unrealised loss of approximately −$1,743 on 46 shares at a $71.69 cost basis. Greater China weakness and the rate-hike cycle are the primary downside watch items; options are pricing an 8.29% move in either direction post-print. [Benzinga](https://www.benzinga.com/node/63956189)
 
 > [!note]- [[12-16-26 Wed]]
 > ### [[12-16-26 Wed]]
