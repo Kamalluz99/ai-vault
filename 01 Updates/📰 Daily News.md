@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-18T19:07
+updated: 2026-12-19T05:05
 topic: daily news
 frequency: daily
 ongoing: false
@@ -60,45 +60,65 @@ unread: true
 
 ## 2026-12
 
-### [[12-18-26 Fri]]
+### [[12-19-26 Sat]]
 
-> [!note]- AI: DeepMind's Gemini Titanium finds 100+ zero-days in 48 hrs (AI Weekly)
-> Google DeepMind released Gemini Titanium, a frontier cybersecurity model it is withholding from public release. External red teams used the model to discover over 100 previously unknown zero-day vulnerabilities in under 48 hours. The release marks the first time a major AI lab has explicitly built and withheld a frontier model for internal offensive security research, raising significant policy questions about dual-use AI and what governments should require labs to disclose about unreleased high-risk models. [Source](https://aiweekly.co/ai-news-today)
+> [!note]- AI: Anthropic backs bill requiring independent AI safety watchdogs (Fox News)
+> Anthropic is backing legislation that would force large AI companies to bring in independent safety watchdogs. Separately, OpenAI said it is "not pursuing full recursive self-improvement" in developing its models, with critics accusing Anthropic of hypocrisy on the same issue. The debate sharpens as state attorneys general push for pre-release testing. Note: newest indexed coverage is from Dec 15. [Source](https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26.amp)
 
-> [!note]- Tech: Amazon and Microsoft sign White House AI safety pact (Yahoo News)
-> Amazon and Microsoft have joined a voluntary White House AI safety agreement, completing a roster alongside Google, Anthropic, Meta, OpenAI, Nvidia, and SpaceX. President Trump called the agreement "morally binding," though it carries no legal penalties, requires no published audit findings, and creates no federal AI regulator. Critics say the pact is effectively toothless, demanding only internal assessments without external transparency. [Source](https://www.yahoo.com/news/politics/articles/microsoft-amazon-join-trumps-ai-025813202.html)
+> [!note]- Tech: Google suspends work with AI vendor Mercor after cyberattack (Fox News)
+> Google has reportedly paused work with AI data partner Mercor while it investigates a cyberattack. It is the startup's second major security incident this year, raising questions about supply-chain security across AI labs that rely on contractors for training data. Note: reported Dec 15. [Source](https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26.amp)
 
-> [!note]- Macro: Nasdaq jumps 4% as chip rally ends 5-session slump (EurasiaBusinessNews)
-> The Nasdaq surged nearly 4% on December 17 as chip stocks rallied, led by Nvidia, lifting major indexes after five straight sessions of losses that had erased the Dow's 2026 gains. The recovery came even as the ECB and BoE both hiked 25bps the same day, with the S&P 500 climbing back toward 7,000. Bitcoin firmed above $45,000 from extreme-fear lows, and gold held near $3,667/oz. [Source](https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/)
+> [!note]- Macro: Oil sits near four-month lows on supply-glut fears (Swissinfo)
+> Oil edged higher after falling sharply to close to four-month lows the prior week, as concerns over a global supply glut weighed. The move comes amid a rate-hike cycle, with the Fed lifting to 4.00-4.25% earlier in December and the ECB and BoE following, keeping risk assets volatile. Note: no Dec 18 close was indexed. [Source](https://www.swissinfo.ch/eng/tech-rebound-drives-asian-stocks-higher%2c-oil-rises%3a-markets-wrap/92535621)
 
-> [!note]- World: EU approves largest Russia sanctions package to date (Kyiv Independent)
-> The EU formally endorsed its largest-ever sanctions expansion against Russia, adding over 1,650 new listings covering military combatants and shadow fleet tankers evading oil price caps. A landmark change extends the renewal cycle for all Russia sanctions from one year to 36 months. Denmark expressed disappointment the package didn't go further, while Ukraine welcomed the measures as the war continues into its fourth year. [Source](https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/)
+> [!note]- World: UN finds Russia broke law by moving Ukrainian children into its schools (Reuters)
+> A UN investigation concluded Russia violated international law by forcing hundreds of thousands of Ukrainian children into its education system in occupied territory since the 2022 invasion. Separately, Ukraine and Russia exchanged 500 POWs each in the first day of a larger swap. Note: reported Dec 15. [Source](https://www.devdiscourse.com/article/international/4022124-reuters-world-news-summary)
 
-> [!note]- Malaysia: Police hunt 3 fugitives in RMAF drug syndicate probe (The Star)
-> Malaysian police are hunting three masterminds — including a politician and businessman — believed to have fled overseas after the Royal Malaysian Air Force drug-smuggling bust. The syndicate exploited RMAF military flights to transport methamphetamine across Peninsular Malaysia, Sabah, and Sarawak; 26 people have been arrested and RM56.8 million in drugs seized since November. Investigators uncovered a second cell using private shipping firms, with PM Anwar calling the scheme an act of treason. [Source](https://www.thestar.com.my/news/nation/2026/12/07/air-force-prisons-and-customs-personnel-among-26-arrested-in-drug-ops)
+> [!note]- Malaysia: Economy projected to grow 5.3-6.5% in 2027 (NST)
+> Malaysia's economy is projected to expand between 5.3 and 6.5 per cent in 2027, making it the second-fastest growing among key ASEAN economies. The outlook gives the Anwar government a supportive backdrop going into the new year. [Source](https://www.nst.com.my/newssummary/1586253)
 
-> [!note]- Science: ISS organoids reveal CIRBP as a neuroprotection target (SciTechDaily)
-> UC San Diego researchers sent lab-grown Alzheimer's brain organoids to the ISS for 40 days, finding that microgravity altered toxic protein buildup in ways that varied sharply by genetic mutation. The study, published in *Science Advances*, identified a stress-response pathway involving the CIRBP gene that may protect neurons and point toward new treatment targets. Researchers are now working to replicate the space-driven protective effects on Earth. [Source](https://scitechdaily.com/alzheimers-experiment-in-space-reveals-hidden-complexities-of-the-disease/)
+> [!note]- Science: Rare immune disorder traced to faulty cells, treatable with existing drug (ScienceDaily)
+> Researchers traced a rare, potentially life-threatening inflammatory disorder to malfunctioning immune cells and suggested repurposing an existing medication; one severely affected infant has improved. Note: no fresher science story could be verified; item dates from mid-November. [Source](https://sciencedaily.com/rss)
 
-> **Evening update**
-
-> [!note]- SG & Malaysia: Maritime boundary talks make "substantial progress" after Ipoh retreat (The Star)
-> Prime Minister Lawrence Wong said Malaysia and Singapore have made substantial progress on maritime boundary talks following the 13th Leaders' Retreat in Ipoh on 5 December. He added that the two neighbours need new ways to cooperate in an uncertain world. Note: latest dated bilateral item surfaced today; no fresher story could be verified. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-saturday-dec-5-2026)
-
-> [!note]- Malaysia: Government removed 56,000+ false-content items and 13,000 hate-speech posts (The Star)
-> Malaysian authorities reported taking down more than 56,000 pieces of false content and about 13,000 hate-speech posts, according to The Star's regional headline roundup. The figures come as the government pushes online-safety enforcement ahead of 2027. Date of the underlying announcement is early December. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/asean-news-headlines-at-10pm-on-tuesday-dec-1-2026)
-
-> [!note]- World: IRGC claims four tankers on fire in Strait of Hormuz; Iran ties reopening to US commitments (Daily News Egypt)
-> Iran's Revolutionary Guards said explosions and fires hit four tankers in the Strait of Hormuz on 16 December, a claim not independently verified. Tehran's foreign minister separately said the strait would reopen "tomorrow" if Washington returns to its commitments under the Islamabad memorandum. Mine-strike claims earlier in the week were denied by the US. [Daily News Egypt](https://africa.dailynewsegypt.com/world-news-today-hormuz-un/)
-
-> [!note]- World: Belgian government collapses as quake death toll in northwest China hits 62 (The Star)
-> The Star's world feed reports Belgian parties are divided over the way forward after the government's collapse. It also reports medical teams rushing to quake-hit northwest China as the death toll reached 62, and Putin saying Russia is ready to work with Ukraine, the US and Europe on a peace settlement. Dates in the feed could not be fully verified. [The Star](https://www.thestar.com.my/News/latest?pgno=3&tag=World)
-
-> [!note]- Tech: Singapore won't be a conduit to skirt US chip curbs, PM says (SGP Business)
-> Singapore's leadership has said the city-state will not serve as a conduit for circumventing US semiconductor export controls. The stance follows the Nvidia chip-diversion scandal drawing US Senate scrutiny this week. [SGP Business](https://www.sgpbusiness.com/Singapore-Businesses-in-the-News/2026-11/government)
-
-> [!note]- Economy: Singapore unlikely to import Indonesian power at proposed price (The Star)
-> Singapore's energy ministry said it is unlikely to import Indonesian electricity at the price Jakarta has proposed, a setback for cross-border green-power plans. Separately, Jetstar said it will end its Singapore flights from mid-2027. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-saturday-dec-5-2026)
+> [!note]- [[12-18-26 Fri]]
+>
+> > [!note]- AI: DeepMind's Gemini Titanium finds 100+ zero-days in 48 hrs (AI Weekly)
+> > Google DeepMind released Gemini Titanium, a frontier cybersecurity model it is withholding from public release. External red teams used the model to discover over 100 previously unknown zero-day vulnerabilities in under 48 hours. The release marks the first time a major AI lab has explicitly built and withheld a frontier model for internal offensive security research, raising significant policy questions about dual-use AI and what governments should require labs to disclose about unreleased high-risk models. [Source](https://aiweekly.co/ai-news-today)
+>
+> > [!note]- Tech: Amazon and Microsoft sign White House AI safety pact (Yahoo News)
+> > Amazon and Microsoft have joined a voluntary White House AI safety agreement, completing a roster alongside Google, Anthropic, Meta, OpenAI, Nvidia, and SpaceX. President Trump called the agreement "morally binding," though it carries no legal penalties, requires no published audit findings, and creates no federal AI regulator. Critics say the pact is effectively toothless, demanding only internal assessments without external transparency. [Source](https://www.yahoo.com/news/politics/articles/microsoft-amazon-join-trumps-ai-025813202.html)
+>
+> > [!note]- Macro: Nasdaq jumps 4% as chip rally ends 5-session slump (EurasiaBusinessNews)
+> > The Nasdaq surged nearly 4% on December 17 as chip stocks rallied, led by Nvidia, lifting major indexes after five straight sessions of losses that had erased the Dow's 2026 gains. The recovery came even as the ECB and BoE both hiked 25bps the same day, with the S&P 500 climbing back toward 7,000. Bitcoin firmed above $45,000 from extreme-fear lows, and gold held near $3,667/oz. [Source](https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/)
+>
+> > [!note]- World: EU approves largest Russia sanctions package to date (Kyiv Independent)
+> > The EU formally endorsed its largest-ever sanctions expansion against Russia, adding over 1,650 new listings covering military combatants and shadow fleet tankers evading oil price caps. A landmark change extends the renewal cycle for all Russia sanctions from one year to 36 months. Denmark expressed disappointment the package didn't go further, while Ukraine welcomed the measures as the war continues into its fourth year. [Source](https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/)
+>
+> > [!note]- Malaysia: Police hunt 3 fugitives in RMAF drug syndicate probe (The Star)
+> > Malaysian police are hunting three masterminds — including a politician and businessman — believed to have fled overseas after the Royal Malaysian Air Force drug-smuggling bust. The syndicate exploited RMAF military flights to transport methamphetamine across Peninsular Malaysia, Sabah, and Sarawak; 26 people have been arrested and RM56.8 million in drugs seized since November. Investigators uncovered a second cell using private shipping firms, with PM Anwar calling the scheme an act of treason. [Source](https://www.thestar.com.my/news/nation/2026/12/07/air-force-prisons-and-customs-personnel-among-26-arrested-in-drug-ops)
+>
+> > [!note]- Science: ISS organoids reveal CIRBP as a neuroprotection target (SciTechDaily)
+> > UC San Diego researchers sent lab-grown Alzheimer's brain organoids to the ISS for 40 days, finding that microgravity altered toxic protein buildup in ways that varied sharply by genetic mutation. The study, published in *Science Advances*, identified a stress-response pathway involving the CIRBP gene that may protect neurons and point toward new treatment targets. Researchers are now working to replicate the space-driven protective effects on Earth. [Source](https://scitechdaily.com/alzheimers-experiment-in-space-reveals-hidden-complexities-of-the-disease/)
+>
+> > **Evening update**
+>
+> > [!note]- SG & Malaysia: Maritime boundary talks make "substantial progress" after Ipoh retreat (The Star)
+> > Prime Minister Lawrence Wong said Malaysia and Singapore have made substantial progress on maritime boundary talks following the 13th Leaders' Retreat in Ipoh on 5 December. He added that the two neighbours need new ways to cooperate in an uncertain world. Note: latest dated bilateral item surfaced today; no fresher story could be verified. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-saturday-dec-5-2026)
+>
+> > [!note]- Malaysia: Government removed 56,000+ false-content items and 13,000 hate-speech posts (The Star)
+> > Malaysian authorities reported taking down more than 56,000 pieces of false content and about 13,000 hate-speech posts, according to The Star's regional headline roundup. The figures come as the government pushes online-safety enforcement ahead of 2027. Date of the underlying announcement is early December. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/asean-news-headlines-at-10pm-on-tuesday-dec-1-2026)
+>
+> > [!note]- World: IRGC claims four tankers on fire in Strait of Hormuz; Iran ties reopening to US commitments (Daily News Egypt)
+> > Iran's Revolutionary Guards said explosions and fires hit four tankers in the Strait of Hormuz on 16 December, a claim not independently verified. Tehran's foreign minister separately said the strait would reopen "tomorrow" if Washington returns to its commitments under the Islamabad memorandum. Mine-strike claims earlier in the week were denied by the US. [Daily News Egypt](https://africa.dailynewsegypt.com/world-news-today-hormuz-un/)
+>
+> > [!note]- World: Belgian government collapses as quake death toll in northwest China hits 62 (The Star)
+> > The Star's world feed reports Belgian parties are divided over the way forward after the government's collapse. It also reports medical teams rushing to quake-hit northwest China as the death toll reached 62, and Putin saying Russia is ready to work with Ukraine, the US and Europe on a peace settlement. Dates in the feed could not be fully verified. [The Star](https://www.thestar.com.my/News/latest?pgno=3&tag=World)
+>
+> > [!note]- Tech: Singapore won't be a conduit to skirt US chip curbs, PM says (SGP Business)
+> > Singapore's leadership has said the city-state will not serve as a conduit for circumventing US semiconductor export controls. The stance follows the Nvidia chip-diversion scandal drawing US Senate scrutiny this week. [SGP Business](https://www.sgpbusiness.com/Singapore-Businesses-in-the-News/2026-11/government)
+>
+> > [!note]- Economy: Singapore unlikely to import Indonesian power at proposed price (The Star)
+> > Singapore's energy ministry said it is unlikely to import Indonesian electricity at the price Jakarta has proposed, a setback for cross-border green-power plans. Separately, Jetstar said it will end its Singapore flights from mid-2027. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-saturday-dec-5-2026)
 
 > [!note]- [[12-17-26 Thu]]
 >
