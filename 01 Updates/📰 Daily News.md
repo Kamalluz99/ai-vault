@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-18T05:03
+updated: 2026-12-18T19:07
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: ISS organoids reveal CIRBP as a neuroprotection target (SciTechDaily)
 > UC San Diego researchers sent lab-grown Alzheimer's brain organoids to the ISS for 40 days, finding that microgravity altered toxic protein buildup in ways that varied sharply by genetic mutation. The study, published in *Science Advances*, identified a stress-response pathway involving the CIRBP gene that may protect neurons and point toward new treatment targets. Researchers are now working to replicate the space-driven protective effects on Earth. [Source](https://scitechdaily.com/alzheimers-experiment-in-space-reveals-hidden-complexities-of-the-disease/)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Maritime boundary talks make "substantial progress" after Ipoh retreat (The Star)
+> Prime Minister Lawrence Wong said Malaysia and Singapore have made substantial progress on maritime boundary talks following the 13th Leaders' Retreat in Ipoh on 5 December. He added that the two neighbours need new ways to cooperate in an uncertain world. Note: latest dated bilateral item surfaced today; no fresher story could be verified. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-saturday-dec-5-2026)
+
+> [!note]- Malaysia: Government removed 56,000+ false-content items and 13,000 hate-speech posts (The Star)
+> Malaysian authorities reported taking down more than 56,000 pieces of false content and about 13,000 hate-speech posts, according to The Star's regional headline roundup. The figures come as the government pushes online-safety enforcement ahead of 2027. Date of the underlying announcement is early December. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/asean-news-headlines-at-10pm-on-tuesday-dec-1-2026)
+
+> [!note]- World: IRGC claims four tankers on fire in Strait of Hormuz; Iran ties reopening to US commitments (Daily News Egypt)
+> Iran's Revolutionary Guards said explosions and fires hit four tankers in the Strait of Hormuz on 16 December, a claim not independently verified. Tehran's foreign minister separately said the strait would reopen "tomorrow" if Washington returns to its commitments under the Islamabad memorandum. Mine-strike claims earlier in the week were denied by the US. [Daily News Egypt](https://africa.dailynewsegypt.com/world-news-today-hormuz-un/)
+
+> [!note]- World: Belgian government collapses as quake death toll in northwest China hits 62 (The Star)
+> The Star's world feed reports Belgian parties are divided over the way forward after the government's collapse. It also reports medical teams rushing to quake-hit northwest China as the death toll reached 62, and Putin saying Russia is ready to work with Ukraine, the US and Europe on a peace settlement. Dates in the feed could not be fully verified. [The Star](https://www.thestar.com.my/News/latest?pgno=3&tag=World)
+
+> [!note]- Tech: Singapore won't be a conduit to skirt US chip curbs, PM says (SGP Business)
+> Singapore's leadership has said the city-state will not serve as a conduit for circumventing US semiconductor export controls. The stance follows the Nvidia chip-diversion scandal drawing US Senate scrutiny this week. [SGP Business](https://www.sgpbusiness.com/Singapore-Businesses-in-the-News/2026-11/government)
+
+> [!note]- Economy: Singapore unlikely to import Indonesian power at proposed price (The Star)
+> Singapore's energy ministry said it is unlikely to import Indonesian electricity at the price Jakarta has proposed, a setback for cross-border green-power plans. Separately, Jetstar said it will end its Singapore flights from mid-2027. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-saturday-dec-5-2026)
 
 > [!note]- [[12-17-26 Thu]]
 >
