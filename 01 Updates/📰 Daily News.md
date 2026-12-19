@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-19T05:05
+updated: 2026-12-19T19:06
 topic: daily news
 frequency: daily
 ongoing: false
@@ -79,6 +79,26 @@ unread: true
 
 > [!note]- Science: Rare immune disorder traced to faulty cells, treatable with existing drug (ScienceDaily)
 > Researchers traced a rare, potentially life-threatening inflammatory disorder to malfunctioning immune cells and suggested repurposing an existing medication; one severely affected infant has improved. Note: no fresher science story could be verified; item dates from mid-November. [Source](https://sciencedaily.com/rss)
+
+> **Evening update**
+
+> [!note]- SG & Malaysia: Jetstar to end flights out of Singapore from mid-2027 (The Star)
+> Budget carrier Jetstar Airways will stop flying out of Singapore from mid-2027, according to The Star's regional headline roundup. The move affects budget routes into Malaysia and the wider region. Note: item surfaced in an early-December roundup; no fresher bilateral story could be verified today. [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/asean-news-headlines-at-10pm-on-saturday-dec-5-2026)
+
+> [!note]- Malaysia: Anwar says Perak, Pahang polls should coincide with GE16 (NST)
+> Prime Minister Anwar Ibrahim said state elections in Perak and Pahang should be held alongside the 16th general election, adding there is no urgency to call them early. He has also yet to name a successor to Amir Hamzah as Finance Minister II. Note: reported Dec 17. [NST](https://www.nst.com.my/news)
+
+> [!note]- World: Over $700m in Ebola aid reported unaccounted for in Congo (TIME/aggregators)
+> Africa's top public health agency and Congolese officials said more than $700 million in Ebola response funding cannot be accounted for, as the outbreak the WHO declared a global health emergency continues. Note: undated search result; date unverified. [Source](https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx1YlY4U0FtRnlHZ0pCUlNnQVAB)
+
+> [!note]- World: India and EU finalise landmark trade deal (Euronews)
+> India and the European Union have finalised a major trade agreement as both hedge against US trade policy. Note: undated search result; date unverified. [Source](https://www.euronews.com/index.php/news/international)
+
+> [!note]- Tech: Google reportedly agrees record $1bn FTC settlement over Gemini and children's privacy (goremy.ai)
+> Google reportedly agreed to a record $1 billion settlement with the FTC over Gemini and children's privacy, announced around Dec 16. Details come from an AI-news aggregator and should be checked against primary sources. [Source](https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17)
+
+> [!note]- Economy: Malaysia cuts unsubsidised fuel prices for Dec 17-23 (Malay Mail)
+> Malaysia lowered prices for unsubsidised fuel for the weekly pricing period of Dec 17 to 23, alongside a 50 per cent highway toll discount announced for Christmas, Chinese New Year and Hari Raya. [Malay Mail](https://www.malaymail.com/news/malaysia)
 
 > [!note]- [[12-18-26 Fri]]
 >
